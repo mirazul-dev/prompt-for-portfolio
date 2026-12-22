@@ -1,0 +1,2465 @@
+
+Mirazul_Portfolio_Guide_and_Content_Checklist.pdf
+PDF
+https://app.notion.com/p/Mirazul-Portfolio-Content-43daf4ea720280de9290c22a2710aee2?source=copy_link
+
+
+akhon portfolio website build korar jonno ki ki korte hobe amake, ki ki promt dite hobe, bistarito amake bolo
+
+তোমার Portfolio Website তৈরি করার জন্য আমি তোমাকে একটা complete development roadmap দিচ্ছি। আমরা এমনভাবে কাজ করব যেন শেষ পর্যন্ত তোমার portfolio শুধু সুন্দর একটা website না হয়ে Recruiter, International Clients এবং Software Companies-এর কাছে তোমার skills, experience ও real projects উপস্থাপনের একটি professional platform হয়।
+
+আমার পরামর্শ হলো, পুরো website একবারে AI দিয়ে generate না করে ধাপে ধাপে তৈরি করবে। এতে code বুঝতে পারবে, নিজের মতো পরিবর্তন করতে পারবে এবং project-এর quality ভালো হবে।
+
+তোমার দেওয়া Portfolio Guide PDF-এর ৮ পৃষ্ঠার পরিকল্পনা অনুসারে আমরা Home, About, Skills, Projects, Experience, Learning Journey, Blog, Resume এবং Contact—এই sections রাখব।
+
+১. প্রথমে Portfolio-এর technology stack ঠিক করো
+Recommended technology stack
+
+Recommended
+Next.js 16.2 acelera o desenvolvimento com melhorias drásticas no desempenho e na gestão de erros | TugaTech
+Next.js
+
+Framework
+
+TypeScript - never타입?
+TypeScript
+
+Programming language
+
+let's learn container queries and how to do them in tailwind. - DEV Community
+Tailwind CSS
+
+Styling
+
+Enhance Your Workflow with Shadcn Extensions and Plugins
+shadcn/ui
+
+UI components
+
+Framer Motion API for React - DEV Community
+Motion
+
+Animations
+
+Lucide Icons Merch
+Lucide React
+
+Icons
+
+Additional tools
+
+React Hook Form + Zod — Contact form validation
+
+EmailJS বা Resend — Contact message delivery
+
+Vercel — Deployment
+
+Git + GitHub — Version control
+
+কেন Next.js?
+
+SEO এবং metadata management ভালোভাবে করা যায়।
+
+Project details এবং blog-এর জন্য আলাদা dynamic routes তৈরি করা যায়।
+
+React ও TypeScript ব্যবহার করতে পারবে।
+
+Future-এ portfolio expand করা সহজ হবে।
+
+তবে Next.js শেখার জন্য যদি এখনই অতিরিক্ত চাপ নিতে না চাও, React + Vite দিয়েও শুরু করা সম্ভব। আমার recommendation Next.js।
+
+২. Website-এর সম্পূর্ণ structure
+তোমার PDF-এর recommended pages অনুসারে এই structure রাখব।
+
+Portfolio website sitemap
+Home /
+
+About
+
+/about
+
+Skills
+
+/skills
+
+Projects
+
+/projects
+
+Experience
+
+/experience
+
+Learning Journey
+
+/journey
+
+Blog
+
+/blog
+
+Resume
+
+/resume
+
+Contact
+
+/contact
+
+Project details
+
+/projects/zap-shift
+
+/projects/eventhive-api
+
+/projects/eventhive-db
+
+Blog details
+
+/blog/where-vs-having
+
+/blog/sql-joins
+
+/blog/postgresql-constraints
+
+এই URL structure তোমার PDF-এর page 4-এর suggested URL structure অনুসরণ করে।
+
+কোন Page-এ কী থাকবে?
+Page
+
+কী কী থাকবে
+
+Home
+
+Hero, profile, featured projects, CTA
+
+About
+
+Development journey, career goals
+
+Skills
+
+Frontend, Backend, Database, Tools
+
+Projects
+
+Project cards, filters, details
+
+Experience
+
+WebAppick experience
+
+Journey
+
+Frontend থেকে Backend শেখার timeline
+
+Blog
+
+SQL, PostgreSQL, React, Node.js
+
+Resume
+
+CV preview ও PDF download
+
+Contact
+
+Contact form ও social links
+
+এই structure-এর মূল উদ্দেশ্য হলো visitor যেন কয়েক সেকেন্ডের মধ্যে বুঝতে পারে তুমি কে, কী কাজ করো এবং তোমার কাজ কোথায় দেখতে পারবে। 
+Mirazul_Portfolio_Guide_and_Content_Checklist.pdf
+
+৩. Design কেমন হবে?
+তোমার আগের design preference অনুযায়ী আমি এই direction recommend করছি।
+
+Design direction
+
+Dark default
+Mirazul.
+Home
+
+Projects
+
+Contact
+
+ASPIRING SOFTWARE ENGINEER
+
+Building digital experiences with code.
+Hi, I'm Mirazul Islam. I build modern web applications and continuously improve my skills in frontend and backend development.
+
+View Projects →
+
+Download Resume
+
+CURRENT FOCUS
+
+Frontend → Backend
+TypeScript · Node.js · PostgreSQL
+
+Design rules
+
+Default: Dark mode
+
+Optional: Light mode
+
+Accent: Cyan / Blue
+
+Background: Deep navy
+
+Typography: Inter অথবা Geist
+
+Animation: Subtle, smooth
+
+Layout: Clean, minimal, professional
+
+একটা গুরুত্বপূর্ণ বিষয়: portfolio-তে অতিরিক্ত animation, glowing effects, gradient এবং unnecessary cards ব্যবহার করবে না। তোমার actual projects যেন design-এর চেয়ে বেশি গুরুত্ব পায়।
+
+৪. এখন AI-কে কী কী Prompt দিতে হবে?
+এটাই সবচেয়ে গুরুত্বপূর্ণ অংশ।
+
+তুমি Cursor, Claude Code অথবা GitHub Copilot-এর মতো coding assistant ব্যবহার করতে পারো। নিচের prompts একটার পর একটা ব্যবহার করবে।
+
+নিয়ম: একবারে সব prompt দেবে না। প্রতিটি ধাপ শেষ হলে code review করবে, তারপর পরবর্তী prompt দেবে।
+
+Prompt 1 — Project Planning & Architecture
+প্রথমে AI-কে website তৈরি করতে বলবে না। আগে পুরো project-এর plan তৈরি করাবে।
+
+Act as a senior frontend architect and experienced UI/UX designer.
+
+I want to build a professional personal portfolio website for Mirazul Islam, an aspiring software engineer.
+
+My goal is to present my professional identity, frontend development experience, backend learning journey, real-world projects, technical skills, and career goals.
+
+Recommended technology stack:
+
+Next.js
+
+TypeScript
+
+Tailwind CSS
+
+shadcn/ui
+
+Motion for animations
+
+Lucide React for icons
+
+Design preferences:
+
+Dark mode as the default theme.
+
+Light mode toggle.
+
+Cyan/blue accent colors.
+
+Clean, minimal, modern, professional design.
+
+Fully responsive.
+
+Subtle animations.
+
+Excellent accessibility.
+
+Required pages:
+Home, About, Skills, Projects, Project Details, Experience, Learning Journey, Blog, Resume, Contact, and Custom 404.
+
+Before writing any code:
+
+Analyze the project requirements.
+
+Propose the complete application architecture.
+
+Suggest a scalable folder structure.
+
+Define the routing strategy.
+
+Identify reusable components.
+
+Suggest a design system.
+
+Explain the implementation phases.
+
+Identify any missing content or assets.
+
+Important:
+Do not generate the complete application yet.
+Do not invent personal information, work experience, achievements, or project details.
+Ask for clarification when important information is missing.
+
+First, give me a complete development plan.
+
+Expected result: AI তোমাকে project architecture, folder structure, routing এবং development roadmap দেবে।
+
+Prompt 2 — Project Setup & Folder Structure
+Planning approve করার পরে এই prompt দেবে।
+
+Now initialize the portfolio project based on the approved architecture.
+
+Requirements:
+
+Use Next.js with TypeScript.
+
+Use the App Router.
+
+Configure Tailwind CSS.
+
+Integrate shadcn/ui.
+
+Install and configure Lucide React.
+
+Install Motion for animations.
+
+Configure ESLint and proper TypeScript settings.
+
+Create a clean, scalable folder structure.
+
+Organize the project into:
+
+app
+
+components
+
+components/ui
+
+components/layout
+
+components/sections
+
+data
+
+hooks
+
+lib
+
+types
+
+public/images
+
+public/projects
+
+public/resume
+
+Requirements:
+
+Use reusable components.
+
+Keep data separate from UI components.
+
+Use meaningful file and variable names.
+
+Avoid unnecessary dependencies.
+
+Follow modern Next.js conventions.
+
+Ensure the project runs without errors.
+
+Do not build all website sections yet.
+
+After implementation:
+
+Explain the folder structure.
+
+Explain important configuration files.
+
+Show how to run the project.
+
+List the installed dependencies.
+
+Check for TypeScript and lint errors.
+
+Prompt 3 — Design System & Global UI
+এবার website-এর design system তৈরি করবে।
+
+Create a professional design system for my personal developer portfolio.
+
+Design direction:
+
+Modern developer portfolio.
+
+Minimal and elegant.
+
+Dark mode as default.
+
+Light mode support.
+
+Cyan/blue accent color.
+
+Deep navy background.
+
+Clean typography.
+
+Consistent spacing and border radius.
+
+Implement:
+
+Global CSS variables.
+
+Color tokens for dark and light themes.
+
+Typography system.
+
+Button variants.
+
+Card styles.
+
+Container and spacing utilities.
+
+Reusable section headings.
+
+Consistent responsive breakpoints.
+
+Accessible focus states.
+
+Theme provider and theme toggle.
+
+Use a consistent design language throughout the application.
+
+Avoid excessive gradients, glassmorphism, neon effects, and unnecessary animations.
+
+Do not build the individual pages yet.
+
+Make sure all components support both themes.
+
+Prompt 4 — Navbar & Footer
+Build a professional responsive Navbar and Footer for my portfolio.
+
+Navbar requirements:
+
+Personal logo/text: Mirazul.
+
+Navigation links: Home, About, Skills, Projects, Experience, Blog, Contact.
+
+Resume button.
+
+Dark/light theme toggle.
+
+Mobile responsive menu.
+
+Active navigation state.
+
+Smooth navigation.
+
+Sticky header with subtle styling.
+
+Footer requirements:
+
+Short professional introduction.
+
+Quick navigation links.
+
+GitHub, LinkedIn, and Upwork links.
+
+Professional email.
+
+Copyright year should be dynamic.
+
+Back-to-top button.
+
+Use reusable components and accessible navigation.
+
+Ensure the navbar and footer work correctly on desktop, tablet, and mobile.
+
+Do not invent social URLs. Use the verified profile URLs supplied in the project content.
+
+Prompt 5 — Home Page
+এই page-টাই visitor প্রথম দেখবে। তাই সবচেয়ে বেশি গুরুত্ব দেবে।
+
+Build a premium, modern and professional Home page for my personal developer portfolio.
+
+Personal identity:
+Name: Mirazul Islam
+Professional title: Aspiring Software Engineer
+Tagline: Building modern web applications and growing as a software engineer.
+
+My development background:
+
+Frontend development experience.
+
+React and JavaScript.
+
+TypeScript.
+
+Currently learning backend development.
+
+Node.js, Express.js, PostgreSQL.
+
+Sections:
+
+Hero:
+
+Professional introduction.
+
+Profile photo.
+
+Short description.
+
+View Projects button.
+
+Download Resume button.
+
+Contact Me button.
+
+Technology highlights.
+
+Featured Projects:
+
+Zap Shift.
+
+EventHive API.
+
+EventHive Database.
+
+Short About section.
+
+Professional experience highlight.
+
+Current learning focus.
+
+Contact CTA.
+
+Design:
+
+Strong visual hierarchy.
+
+Professional typography.
+
+Balanced spacing.
+
+Subtle entrance animations.
+
+Responsive layout.
+
+Dark/light mode compatibility.
+
+Do not create fake statistics, fake client counts, fake achievements, or invented experience.
+
+Use reusable components and separate data from presentation.
+
+Prompt 6 — About Page
+Build a professional About page for Mirazul Islam.
+
+The page should communicate my development journey naturally and honestly.
+
+Include:
+
+Personal introduction.
+
+How I started learning web development.
+
+My frontend development experience.
+
+Why I enjoy building web applications.
+
+My transition from frontend toward backend development.
+
+My approach to writing maintainable code.
+
+My interest in solving practical problems.
+
+My professional values.
+
+My future career goals.
+
+A contact call-to-action.
+
+Writing style:
+
+Natural and human-written.
+
+Simple, clear English.
+
+Professional but not overly formal.
+
+Avoid generic AI-generated phrases.
+
+Do not exaggerate my experience.
+
+Use a clean timeline or storytelling layout where appropriate.
+
+Keep all content in a separate data file so I can update it easily.
+
+Prompt 7 — Skills Page
+Create a professional Skills page for my portfolio.
+
+Organize my technologies into these categories:
+
+Frontend:
+HTML, CSS, JavaScript, React.
+
+Modern Frontend:
+TypeScript, Tailwind CSS, Vite.
+
+Data Fetching and State:
+TanStack Query, Axios.
+
+Backend:
+Node.js, Express.js, REST APIs.
+
+Database:
+PostgreSQL, MongoDB.
+
+Authentication:
+Firebase Authentication, JWT.
+
+Tools and UI:
+Git, GitHub, VS Code, DaisyUI, shadcn/ui.
+
+Requirements:
+
+Display skills in clean categories.
+
+Use recognizable technology icons.
+
+Distinguish between professionally used, project-used, and currently learning technologies.
+
+Do not use fake percentage-based skill bars.
+
+Make the page responsive.
+
+Use subtle hover interactions.
+
+Keep skill information in a separate data file.
+
+Do not claim professional experience with technologies unless verified.
+
+Prompt 8 — Projects Page
+এখানে তোমার real projects সবচেয়ে বেশি গুরুত্ব পাবে।
+
+Build a professional Projects page for Mirazul Islam.
+
+My portfolio will initially showcase these three projects:
+
+Zap Shift
+A courier and parcel delivery platform with user, admin, and rider workflows.
+
+EventHive API
+An event management and ticket booking backend with authentication and role-based access control.
+
+EventHive Database
+A PostgreSQL relational database project demonstrating schema design, table relationships, constraints, SQL queries, and ERD.
+
+Project card requirements:
+
+Real project thumbnail.
+
+Project name.
+
+Short description.
+
+Technology stack.
+
+Project category.
+
+Live demo link, if available.
+
+GitHub repository link.
+
+View Details button.
+
+Features:
+
+Filter by category.
+
+Responsive project grid.
+
+Smooth hover interactions.
+
+Featured project designation.
+
+Reusable project card component.
+
+Important:
+
+Never invent URLs.
+
+Never use fake screenshots.
+
+Do not display unavailable live demos.
+
+Keep project information in a separate data file.
+
+Make the page visually impressive but professional.
+
+Prompt 9 — Individual Project Details / Case Study
+প্রতিটি project-এর জন্য আলাদা details page তৈরি করবে। যেমন /projects/zap-shift।
+
+Create a reusable project case study page template.
+
+Each project detail page should contain:
+
+Project overview.
+
+Problem statement.
+
+Project objectives.
+
+Main features.
+
+Technology stack.
+
+My role and contributions.
+
+Important implementation details.
+
+Architecture or folder structure, where relevant.
+
+Real project screenshots.
+
+Challenges and solutions.
+
+Lessons learned.
+
+Future improvements.
+
+Live demo link.
+
+GitHub repository link.
+
+Design requirements:
+
+Professional case study layout.
+
+Clear content hierarchy.
+
+Screenshot gallery.
+
+Responsive design.
+
+Code snippets where useful.
+
+Related projects section.
+
+Use dynamic routes and reusable components.
+
+Important:
+Never invent project features, implementation details, achievements, or technical challenges. Use only the verified project information I provide. Ask me for missing details.
+
+Prompt 10 — Experience Page
+Build a professional Experience page.
+
+My verified professional experience:
+
+Company: WebAppick
+Role: Frontend Developer
+Employment period: 15 September 2024 – 15 August 2025.
+
+Requirements:
+
+Display employment history in a clean timeline.
+
+Include company name, role, and dates.
+
+Include responsibilities and technologies only when verified.
+
+Separate professional employment from personal projects and academic assignments.
+
+Do not invent achievements, metrics, or responsibilities.
+
+Use a professional and responsive layout.
+
+Also provide a reusable structure for adding future freelance or professional experiences.
+
+Prompt 11 — Learning Journey
+Create a Learning Journey page that presents my growth as a developer.
+
+My journey should explain:
+
+Starting with frontend development.
+
+Learning HTML, CSS, JavaScript, and React.
+
+Building practical frontend applications.
+
+Gaining professional frontend experience.
+
+Learning TypeScript.
+
+Moving toward backend development.
+
+Learning Node.js and Express.js.
+
+Learning PostgreSQL and relational database design.
+
+Building backend and database projects.
+
+My future software engineering goals.
+
+Design:
+
+Interactive vertical timeline.
+
+Clear milestones.
+
+Technology highlights.
+
+Related project links.
+
+Current learning section.
+
+Future goals section.
+
+Use a natural storytelling approach.
+
+Do not invent dates or claim that I have mastered technologies that I am still learning.
+
+Prompt 12 — Blog / Articles Page
+তোমার LinkedIn-এর technical posts-গুলো portfolio-তে article হিসেবে ব্যবহার করতে পারবে।
+
+Build a professional technical Blog page.
+
+My blog topics will include:
+
+JavaScript.
+
+React.
+
+TypeScript.
+
+Node.js.
+
+Express.js.
+
+PostgreSQL.
+
+SQL.
+
+Database design.
+
+Backend development.
+
+Initial article ideas:
+
+WHERE vs HAVING in SQL.
+
+Understanding SQL JOINs.
+
+PostgreSQL Constraints Explained.
+
+Building an Event Management API.
+
+My Journey from Frontend to Backend Development.
+
+Requirements:
+
+Blog listing page.
+
+Individual article pages.
+
+Search or category filtering.
+
+Article title and publication date.
+
+Reading time.
+
+Code syntax highlighting.
+
+Related articles.
+
+LinkedIn sharing link.
+
+Use Markdown or MDX for article content.
+
+Keep the blog architecture easy to maintain.
+
+Do not generate fake personal experiences or claim that an article has been published on LinkedIn unless I provide the link.
+
+Prompt 13 — Resume & Contact Page
+Build professional Resume and Contact pages.
+
+Resume page:
+
+Resume preview.
+
+Download PDF button.
+
+Education.
+
+Professional experience.
+
+Technical skills.
+
+Selected projects.
+
+Certifications, only if verified.
+
+Contact page:
+
+Name.
+
+Email.
+
+Subject.
+
+Message.
+
+Form validation using Zod.
+
+Success and error feedback.
+
+Loading state.
+
+Accessible form labels.
+
+Use React Hook Form and Zod.
+
+For message delivery, prepare a clean integration with a suitable email service such as Resend.
+
+Never expose private API keys or environment variables in frontend code.
+
+Add spam protection where appropriate.
+
+Do not pretend a message was sent if the email service is not configured.
+
+Make everything responsive and accessible.
+
+Prompt 14 — Dark/Light Mode & Animations
+Review and improve the theme and animation system across the entire portfolio.
+
+Requirements:
+
+Dark mode should be the default.
+
+Light mode must be fully supported.
+
+Theme selection should persist across navigation and page refreshes.
+
+Avoid hydration mismatch.
+
+Use smooth but subtle transitions.
+
+Add appropriate page and section entrance animations.
+
+Respect prefers-reduced-motion.
+
+Avoid excessive motion and distracting effects.
+
+Ensure proper text contrast in both themes.
+
+Test all reusable components in both themes.
+
+Maintain a consistent professional visual identity.
+
+Prompt 15 — SEO, Performance & Accessibility
+Perform a professional SEO, performance, and accessibility optimization of my portfolio.
+
+SEO:
+
+Unique page titles.
+
+Meta descriptions.
+
+Open Graph metadata.
+
+Twitter card metadata.
+
+Canonical URLs.
+
+Sitemap.
+
+Robots.txt.
+
+Favicon.
+
+Appropriate semantic HTML.
+
+Performance:
+
+Optimize images.
+
+Use Next.js Image where appropriate.
+
+Avoid unnecessary JavaScript.
+
+Optimize fonts.
+
+Reduce layout shifts.
+
+Use lazy loading where appropriate.
+
+Accessibility:
+
+Keyboard navigation.
+
+Proper heading hierarchy.
+
+Accessible buttons and forms.
+
+Alt text for meaningful images.
+
+Visible focus states.
+
+Good color contrast.
+
+Screen reader-friendly navigation.
+
+Do not add fake structured data or fake professional ratings.
+
+Explain every important optimization.
+
+Prompt 16 — Final Testing & Code Review
+Act as a senior software engineer performing a production-readiness review.
+
+Review my entire portfolio project.
+
+Check:
+
+TypeScript errors.
+
+ESLint errors.
+
+Broken routes.
+
+Broken internal and external links.
+
+Responsive layout issues.
+
+Dark and light theme consistency.
+
+Mobile navigation.
+
+Contact form validation.
+
+Image loading and optimization.
+
+SEO metadata.
+
+Accessibility.
+
+Performance.
+
+Console errors.
+
+Unused dependencies.
+
+Security issues and exposed secrets.
+
+Test at:
+
+Mobile.
+
+Tablet.
+
+Desktop.
+
+Fix genuine issues without unnecessarily rewriting working code.
+
+Do not add features outside the requirements.
+
+At the end, provide:
+
+Issues found.
+
+Fixes applied.
+
+Remaining issues.
+
+Final production readiness checklist.
+
+Do not claim a test passed unless it was actually performed.
+
+৫. তোমার তিনটি Project-এর জন্য কী কী প্রস্তুত করতে হবে?
+এই অংশটি খুব গুরুত্বপূর্ণ। Website-এর design যত সুন্দরই হোক, project details দুর্বল হলে portfolio-এর মূল উদ্দেশ্য পূরণ হবে না।
+
+Parcel Delivery Dashboard by Delisas: UX/UI & SaaS Agency on Dribbble
+1. Zap Shift
+
+Home page screenshot
+
+User dashboard
+
+Admin dashboard
+
+Rider dashboard
+
+Parcel tracking workflow
+
+GitHub repository
+
+Live website
+
+তোমার strongest full-stack project হিসেবে showcase করতে পারো।
+
+🚀 Projeto: Gerenciador de Eventos 🚀
+
+Gerenciador de Eventos é uma plataforma desenvolvida em Node.js e TypeScript, utilizando MongoDB para o armazenamento de dados. O sistema, encapsulado em Docker… | Fernando Mercado
+2. EventHive API
+
+API architecture
+
+Authentication flow
+
+JWT implementation
+
+Role-based authorization
+
+Events and bookings endpoints
+
+PostgreSQL integration
+
+API testing screenshots
+
+তোমার backend development skills দেখাবে।
+
+PgDesigner — Visual PostgreSQL Schema Designer
+3. EventHive Database
+
+ERD diagram
+
+Database schema
+
+Table relationships
+
+Primary and foreign keys
+
+SQL queries
+
+Constraints
+
+Viva/demo video link
+
+তোমার PostgreSQL এবং database design knowledge দেখাবে।
+
+তোমার PDF-এর page 3-এ project case study-তে problem statement, features, technology stack, challenges, learning এবং screenshots রাখার নির্দেশনা রয়েছে। 
+Mirazul_Portfolio_Guide_and_Content_Checklist.pdf
+
+৬. Project-এর assets ও content কোথায় রাখবে?
+একটা organized asset structure রাখবে।
+
+public/
+├── images/
+│   ├── profile.png
+│   └── og-image.png
+│
+├── projects/
+│   ├── zap-shift/
+│   │   ├── home.png
+│   │   ├── user-dashboard.png
+│   │   ├── admin-dashboard.png
+│   │   └── rider-dashboard.png
+│   │
+│   ├── eventhive-api/
+│   │   ├── architecture.png
+│   │   └── api-testing.png
+│   │
+│   └── eventhive-db/
+│       ├── erd.png
+│       ├── schema.png
+│       └── queries.png
+│
+└── resume/
+    └── mirazul-islam-resume.pdf
+খেয়াল রাখবে:
+
+Screenshot অবশ্যই তোমার real project থেকে নিতে হবে।
+
+অন্যের project screenshot ব্যবহার করবে না।
+
+GitHub repository এবং live demo URL পরীক্ষা করবে।
+
+Private information বা API secret screenshot-এ রাখবে না।
+
+৭. কোন order-এ development করবে?
+আমি তোমাকে ৭টি phase-এ কাজ ভাগ করে দিচ্ছি।
+
+Phase 1 — Planning & Setup
+
+
+AI architecture approve করা
+
+Next.js project setup
+
+Folder structure
+
+Dependencies
+
+GitHub repository তৈরি
+Phase 2 — Design & Layout
+
+
+Color system
+
+Typography
+
+Navbar
+
+Footer
+
+Dark/Light theme
+
+Responsive layout
+Phase 3 — Main Pages
+
+
+Home
+
+About
+
+Skills
+
+Experience
+
+Learning Journey
+Phase 4 — Projects
+
+
+Projects listing
+
+Project filtering
+
+Zap Shift details
+
+EventHive API details
+
+EventHive Database details
+Phase 5 — Blog & Contact
+
+
+Blog listing
+
+Blog details
+
+Resume page
+
+Contact form
+
+Email integration
+Phase 6 — Optimization
+
+
+SEO
+
+Accessibility
+
+Performance
+
+Mobile testing
+
+Broken link testing
+
+Final code review
+Phase 7 — Deployment
+
+
+GitHub push
+
+Vercel deployment
+
+Custom domain
+
+HTTPS
+
+Final portfolio testing
+
+LinkedIn launch post
+এই roadmap তোমার PDF-এর development roadmap এবং launch checklist-এর ভিত্তিতে সাজানো। 
+Mirazul_Portfolio_Guide_and_Content_Checklist.pdf
+
+৮. প্রতিটি কাজ শেষে Git Commit করবে
+তোমার workflow-তে প্রতিটি completed task-এর পরে commit রাখা ভালো।
+
+কাজ
+
+Commit message
+
+Initial setup
+
+chore: initialize portfolio project
+
+Design system
+
+feat: add portfolio design system
+
+Navbar/Footer
+
+feat: build responsive layout
+
+Home
+
+feat: build portfolio homepage
+
+About/Skills
+
+feat: add about and skills pages
+
+Projects
+
+feat: add project showcase and case studies
+
+Experience
+
+feat: add professional experience page
+
+Blog
+
+feat: add technical blog pages
+
+Contact
+
+feat: add contact form
+
+SEO
+
+feat: optimize SEO and accessibility
+
+Final fixes
+
+fix: resolve responsive and UI issues
+
+এভাবে প্রতিটি কাজের history পরিষ্কার থাকবে।
+
+৯. AI দিয়ে ভালো ফলাফল পাওয়ার ৬টি নিয়ম
+একবারে সম্পূর্ণ website generate করতে বলবে না।
+
+প্রতিটি prompt-এর আগে AI-কে project context বুঝিয়ে দেবে।
+
+AI code লেখার পরে নিজে বুঝে review করবে।
+
+কোনো error হলে পুরো project rewrite না করে error-specific prompt দেবে।
+
+AI-কে fake project details, experience কিংবা statistics তৈরি করতে নিষেধ করবে।
+
+প্রতিটি milestone শেষে Git commit করবে।
+
+আরেকটি গুরুত্বপূর্ণ বিষয়: AI-কে শুধু code generator হিসেবে ব্যবহার করবে না। তাকে senior developer-এর মতো code explain, review এবং improve করতে বলবে।
+
+১০. আমার Recommended Final Portfolio
+Mirazul Islam
+Aspiring Software Engineer
+
+Building modern web applications and growing as a software engineer.
+
+Frontend Development
+
+React · TypeScript · Tailwind
+
+Backend Development
+
+Node.js · Express · PostgreSQL
+
+Real Projects
+
+Zap Shift · EventHive
+
+Professional Experience
+
+WebAppick · Frontend Developer
+
+Let's work together
+
+Open to opportunities
+শেষের Open to opportunities status কেবল তখনই প্রকাশ করবে, যখন সেটি তোমার বর্তমান availability-এর সঙ্গে মেলে।
+
+১১. এখন আমাদের প্রথম কাজ কী?
+আমার মতে এখনই coding শুরু না করে প্রথমে তিনটি বিষয় নিশ্চিত করা উচিত।
+
+Portfolio Development Setup
+1. কোন AI coding tool ব্যবহার করবে?
+
+
+Cursor
+
+Claude Code
+
+GitHub Copilot
+
+VS Code with another AI assistant
+2. কোন technology stack ব্যবহার করবে?
+
+
+Next.js + TypeScript (আমার recommendation)
+
+React + Vite + TypeScript
+3. Design preference
+
+
+Dark + Light mode (Dark default)
+
+Dark mode only
+
+Light mode only
+4. অন্য কোনো বিশেষ requirement?
+
+Build the complete portfolio with separate pages, project case studies, and blog.
+আমার পরিকল্পনা: তোমার portfolio আমরা production-quality project হিসেবে তৈরি করব। প্রতিটি ধাপে আমি তোমাকে prompt, code explanation, review, debugging এবং Git commit message দেব।
+
+একটি বিষয়: তোমার দেওয়া Notion link-এর live content আমি সরাসরি পড়তে পারিনি; এখানে তোমার আপলোড করা Mirazul_Portfolio_Guide_and_Content_Checklist.pdf-এর সম্পূর্ণ ৮ পৃষ্ঠার তথ্য ব্যবহার করেছি।
+
+প্রথমে উপরের setup নিশ্চিত করো। তারপর আমরা Phase 1 — Project Architecture & Setup থেকে শুরু করব।
+
+ami tomar premium diye kortechaitechi
+বুঝেছি! ❤️ তুমি আমার Premium ChatGPT দিয়েই তোমার পুরো Portfolio Website তৈরি করতে চাও।
+
+তাহলে আমরা ChatGPT-কে Senior Developer, UI/UX Designer এবং Coding Partner হিসেবে ব্যবহার করব।
+
+আমি তোমাকে শুধু Prompt দিয়ে বিদায় করব না। বরং ধাপে ধাপে:
+
+Website Design ও UI তৈরি করব।
+
+Project Architecture ও Folder Structure নির্ধারণ করব।
+
+প্রয়োজনীয় Code লিখব।
+
+তোমার Code Review ও Debugging করব।
+
+Project-এর প্রতিটি অংশ বুঝিয়ে দেব।
+
+Git Commit Message দেব।
+
+Deployment পর্যন্ত সাহায্য করব।
+
+আমরা যেভাবে কাজ করব
+Phase
+
+কাজ
+
+1
+
+Project Planning & Architecture
+
+2
+
+UI/UX Design & Design System
+
+3
+
+Next.js Project Setup
+
+4
+
+Navbar, Footer ও Theme
+
+5
+
+Home, About, Skills
+
+6
+
+Projects ও Case Studies
+
+7
+
+Experience, Journey, Blog
+
+8
+
+Resume ও Contact Form
+
+9
+
+SEO, Responsive Design ও Testing
+
+10
+
+GitHub ও Vercel Deployment
+
+আমার পরামর্শ: আমরা একবারে পুরো website বানাব না। প্রতিটি Phase সম্পূর্ণ করে তারপর পরের Phase-এ যাব। এতে কোডের মান ভালো হবে এবং কোনো সমস্যা হলে সহজে ঠিক করতে পারব।
+
+এখন একটা বিষয় বলো
+তুমি কি চাও আমি ChatGPT-এর মধ্যেই তোমার জন্য পুরো Portfolio Website-এর কোড তৈরি করে, ফাইলগুলো সাজিয়ে, ডাউনলোডযোগ্য Project ZIP হিসেবে দেব, যাতে তুমি VS Code-এ খুলে চালাতে পারো?
+
+নাকি তুমি চাও আমরা ChatGPT-এর সঙ্গে ধাপে ধাপে coding করে website তৈরি করব, যাতে তুমি প্রতিটি কাজ বুঝতে পারো?
+
+আমরা চাইলে দুটো পদ্ধতি একসাথেও করতে পারি।
+
+
+
+
+accha a khetre tomar kon model ti use korbo?
+তোমার Portfolio Website-এর মতো বড় project তৈরি করার জন্য আমার recommendation:
+
+OpenAI delays GPT-6.1 Astra after UK AISI simulation results - Notebookcheck News
+GPT-6.3 Astra
+
+Best for complex coding
+Thinking Level: High / Extra High (যেটা available থাকে)
+
+কেন এটা recommend করছি:
+
+বড় project-এর architecture ও planning
+
+Professional UI ও design implementation
+
+Complex coding ও debugging
+
+একাধিক component ও file-এর consistency review
+
+SEO, responsive design ও production readiness
+
+OpenAI-এর model selection guide-ও complex coding-এর জন্য Astra recommend করে। 
+ChatGPT Learn
++1
+
+কোন কাজের জন্য কোনটা?
+
+কাজ
+
+Model
+
+পুরো Portfolio build
+
+GPT-6.3 Astra + High
+
+Complex bug fix
+
+Astra + High
+
+Architecture ও planning
+
+Astra + High
+
+ছোট code change
+
+GPT-6 Sol + Medium
+
+সাধারণ প্রশ্ন ও code explanation
+
+Instant
+
+আমার পরামর্শ
+তোমার model picker-এ যদি GPT-6.3 Astra থাকে, তাহলে সেটি select করো। আর যদি আলাদা model না বেছে নিয়ে শুধু thinking level দেখতে পাও, তাহলে High নির্বাচন করো।
+
+আমরা তোমার portfolio শুরু থেকে deployment পর্যন্ত তৈরি করব।
+
+চাইলে আমি এখনই তোমাকে ChatGPT Premium দিয়ে Portfolio Website বানানোর জন্য একটি Master Prompt তৈরি করে দিতে পারি, যেটা দিয়ে পুরো project-এর কাজ ধারাবাহিকভাবে শুরু করতে পারবে।
+
+চাইলে আমি এখনই তোমাকে ChatGPT Premium দিয়ে Portfolio Website বানানোর জন্য একটি Master Prompt তৈরি করে দিতে পারি, যেটা দিয়ে পুরো project-এর কাজ ধারাবাহিকভাবে শুরু করতে পারবে।
+thik ache daw so eitar porei ami amar kaj start korbo , tumi amake amon vabe sob generate kore diba with data soho and data gulo json file rekhe seikhant theke baki  kaj korbo, so amake tumi sob kichu daw, and ami project er sob prompt chalanor por live demo dekhaba and tar por amake all code diye diba zip akare, sei zip download kore ami sudhu amar local pc te run korabo and seita vercel a deploy kore live korbo, so amake prompt ses hobar age je je documents gulo lagbe sei gulo aage amake bolo then ami sei doc dei tarpor  tumi finall prompt run koro
+
+ঠিক আছে। আমরা এবার তোমার Portfolio Website-কে একটা সম্পূর্ণ professional project হিসেবে তৈরি করব। তুমি শুধু prompt চালিয়ে কাজ করবে, আর আমি তোমাকে content, JSON data, design, code, testing এবং final package তৈরির পুরো workflow দেব।
+
+তোমার চাহিদাগুলো আমি এভাবে বুঝেছি:
+
+পুরো website ChatGPT Premium দিয়েই তৈরি করবে।
+
+Website-এর সব personal content, skills, experience, projects, blog ইত্যাদি আলাদা JSON data file-এ থাকবে।
+
+UI ও components সেই JSON data থেকে content render করবে।
+
+প্রতিটি phase-এর জন্য আলাদা prompt থাকবে।
+
+সব prompt শেষ হলে website-এর final preview দেখাব।
+
+Final code, assets, configuration ও documentation-সহ সম্পূর্ণ project ZIP দেব।
+
+তুমি ZIP download করে Windows PC-তে VS Code দিয়ে run করবে।
+
+তারপর Vercel-এ deploy করে live করবে।
+
+আমরা website-টি এমনভাবে তৈরি করব যেন ভবিষ্যতে নতুন project বা skill যোগ করতে UI component পরিবর্তন করতে না হয়, শুধু data update করলেই হয়।
+
+একটা বিষয় পরিষ্কার করে বলি: আমি এই chat-এ code ও files তৈরি করে দিতে পারি, এবং browser preview বা generated visual demo দেখাতে পারি। তবে তোমার নিজের PC বা Vercel-এ সরাসরি deploy না করে, final ZIP এমনভাবে দেব যাতে তুমি local-এ চালিয়ে deployment করতে পারো। Real live URL পেতে Vercel-এ deploy করতে হবে।
+
+১. Final Master Prompt চালানোর আগে যেসব Documents লাগবে
+তোমার আগের Portfolio Guide PDF এবং Notion-এ তৈরি করা content form-এর অনেক তথ্য আমরা ইতিমধ্যে জানি। সেগুলো আবার নতুন করে লিখতে হবে না।
+
+এখন আমাদের দরকার এমন কিছু source documents, যেগুলো থেকে website-এর data নির্ভুলভাবে তৈরি করা যাবে।
+
+২. Documents Checklist — আগে এগুলো প্রস্তুত করো
+আগে Documents, পরে Master Prompt
+Document 1 — Portfolio Content & Personal Profile
+
+কিছু তথ্য আগে থেকেই আছে
+তোমার complete professional profile, career story, skills, goals, design preference এবং privacy requirements।
+
+তোমার আগের Portfolio Content Checklist ও PDF এই অংশের source হিসেবে ব্যবহার করব।
+
+Document 2 — Updated Resume (PDF)
+
+প্রয়োজন
+Professional experience
+
+Education
+
+Skills
+
+Projects
+
+Certifications
+
+Career timeline
+
+Resume-এর তথ্য দিয়ে Experience এবং Resume page তৈরি করব।
+
+Document 3 — Projects Source Materials
+
+খুব গুরুত্বপূর্ণ
+প্রতিটি project-এর জন্য:
+
+GitHub repository URL
+
+Live demo URL
+
+README.md
+
+Project-এর features ও technologies
+
+Project সম্পর্কে তোমার নিজের description
+
+Challenges এবং learning
+
+Screenshots
+
+Zap Shift, EventHive API, EventHive Database এবং অন্য যেসব project showcase করতে চাও।
+
+Document 4 — Images & Visual Assets
+
+প্রয়োজন
+Profile photo
+
+Project screenshots
+
+ERD diagram
+
+Project-specific images
+
+Logo থাকলে সেটি
+
+নিজের real project-এর UI screenshots
+
+PNG, JPG, WEBP format preferred।
+
+Document 5 — Professional Links
+
+প্রয়োজন
+LinkedIn
+
+GitHub
+
+Upwork
+
+Professional email
+
+Live project URLs
+
+Technical blog বা LinkedIn article URLs
+
+ভাঙা বা ভুল URL যেন website-এ না যায়, এজন্য সব link verify করব।
+
+Document 6 — Design Reference
+
+Optional
+যেসব portfolio website তোমার পছন্দ
+
+Screenshot বা URL
+
+Design inspiration
+
+কোন design element পছন্দ বা অপছন্দ
+
+নিজের portfolio-এর কোনো logo বা branding
+
+Reference না থাকলেও আমরা professional design তৈরি করতে পারব।
+
+Document 7 — Blog & Learning Content
+
+Optional, তবে ভালো হবে
+LinkedIn technical posts
+
+SQL বা PostgreSQL নিয়ে লেখা
+
+Learning journey
+
+Project development experience
+
+Future career goals
+
+এগুলো থেকে blog ও Learning Journey section তৈরি করব।
+
+৩. প্রতিটি Project-এর জন্য এই তথ্যগুলো থাকা ভালো
+Information
+
+Example
+
+Project name
+
+Zap Shift
+
+Project type
+
+Parcel Delivery Platform
+
+Description
+
+কী সমস্যা সমাধান করে
+
+Features
+
+User, Admin, Rider
+
+Technologies
+
+React, Node.js, MongoDB ইত্যাদি
+
+Role
+
+তুমি কী কী তৈরি করেছ
+
+Challenge
+
+কোন সমস্যা হয়েছিল
+
+Solution
+
+কীভাবে সমাধান করেছ
+
+Learning
+
+কী শিখেছ
+
+Future improvements
+
+কী উন্নতি করতে চাও
+
+GitHub
+
+Repository URL
+
+Live Demo
+
+Deployment URL
+
+Screenshots
+
+Real project images
+
+এই তথ্যগুলো README-তে থাকলে আলাদা করে লিখতে হবে না। README এবং project code থেকেই আমরা যতটা সম্ভব verified information সংগ্রহ করব।
+
+৪. আমি তোমার জন্য যেসব Data File তৈরি করব
+তোমাকে আলাদা করে JSON file লিখতে হবে না। Documents থেকে আমি এগুলো তৈরি করব।
+
+portfolio/
+├── content/
+│   ├── profile.json
+│   ├── about.json
+│   ├── skills.json
+│   ├── experience.json
+│   ├── education.json
+│   ├── projects.json
+│   ├── journey.json
+│   ├── blog.json
+│   ├── testimonials.json
+│   ├── social-links.json
+│   ├── navigation.json
+│   ├── seo.json
+│   └── contact.json
+│
+├── public/
+│   ├── images/
+│   ├── projects/
+│   ├── blog/
+│   └── resume/
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── hooks/
+│   ├── lib/
+│   └── types/
+│
+├── README.md
+├── package.json
+└── ...
+একটি গুরুত্বপূর্ণ বিষয়: Testimonials বা client reviews-এর মতো section-এ verified content না থাকলে fake data তৈরি করব না। Empty state, hide অথবা future-ready structure রাখব।
+
+৫. Privacy ও Security
+Portfolio-তে কখনোই এগুলো দেবে না:
+
+Password
+
+API Secret
+
+Private key
+
+NID বা Passport number
+
+Home address
+
+Private company information
+
+অনুমতি ছাড়া অন্যের personal information
+
+তোমার professional email ও public social links ব্যবহার করব।
+
+৬. এখন তুমি কী করবে?
+আমার কাছে তোমার Portfolio Guide PDF আগেই আছে। তাই সেটি আবার upload করার প্রয়োজন নেই।
+
+এখন তুমি প্রথমে এই ৩টি জিনিস upload বা share করো:
+
+তোমার সর্বশেষ Resume PDF।
+
+তোমার সব Portfolio Projects-এর GitHub Repository Links অথবা project ZIP/README files।
+
+তোমার Profile Photo এবং Project Screenshots (যদি প্রস্তুত থাকে)।
+
+এরপর আমি documents থেকে content extract করে তোমার Portfolio-এর complete JSON data তৈরি করব, missing information-এর তালিকা দেব, এবং সবকিছু review করার পরে তোমার জন্য Final Master Prompt + Complete Phase-by-Phase Prompt Pack তৈরি করব।
+
+তারপরই আমরা project development শুরু করব।
+
+
+Mirazul_Islam_React_Frontend_Developer_Resume_Professional.docx
+Document
+https://app.notion.com/p/project-links-and-photos-43eaf4ea720280ccabaacbcd54e6ab83?source=copy_link
+
+
+image section empy rakho amai seikhane pore image add korbo.
+
+ঠিক আছে। তোমার Project Links & Photos-এর Notion page-টি portfolio content-এর source হিসেবে ব্যবহার করব।
+
+তোমার নির্দেশনা অনুযায়ী সব image section আপাতত empty থাকবে।
+
+Profile photo placeholder থাকবে।
+
+Project card-এ image placeholder থাকবে।
+
+Project details-এর screenshot gallery empty থাকবে।
+
+Blog thumbnail placeholder থাকবে।
+
+JSON data-তে image path empty string ("") থাকবে।
+
+পরে তুমি নিজে image যোগ করলে website-এ ব্যবহার করতে পারবে।
+
+তোমার Resume DOCX-টিও পেয়েছি। সেখান থেকে verified professional information ব্যবহার করব। যেমন WebAppick-এর Frontend Developer experience, React skills, Zap Shift, CourseNest এবং Orebi projects। 
+Mirazul_Islam_React_Frontend_Developer_Resume_Professional.docx
+
+একটি বিষয় বাকি: Notion link-টি সরাসরি খুলে এর content পড়তে পারিনি।
+
+তুমি ওই Notion page-টি Export → PDF অথবা Markdown & CSV করে এখানে upload করে দাও।
+
+তাহলে তোমার Resume + Portfolio Guide + Project Links document একসঙ্গে নিয়ে content preparation সম্পূর্ণ করব।
+
+তারপর তোমাকে আর আলাদা করে prompt বানাতে হবে না। আমরা final Master Prompt ও development prompt pack তৈরি করে সরাসরি কাজ শুরু করব।
+
+project links and photos
+https://github.com/mirazul-dev/event-management-database
+
+
+https://github.com/mirazul-dev/event-management-api
+
+
+https://github.com/mirazul-dev/server-with-raw-node.js
+
+
+https://github.com/mirazul-dev/B11-A12-PH
+
+
+https://github.com/mirazul-dev/zap-shift
+
+
+https://zap-shift-53715.web.app/
+
+
+https://github.com/mirazul-dev/b11a11-client-side
+
+
+https://github.com/mirazul-dev/b11a11-server-side
+
+
+https://courses-teal-chi.vercel.app/
+
+
+https://github.com/mirazul-dev/coffee-store-server
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+দারুণ! তোমার দেওয়া project links-গুলো এখন আমাদের Portfolio Website-এর project source list হিসেবে ব্যবহার করব।
+
+Image section সম্পূর্ণ খালি থাকবে। পরে তুমি নিজে images যোগ করবে। Website-এর layout এমনভাবে তৈরি হবে যেন image না থাকলেও project cards ও details সুন্দর দেখায়।
+
+তোমার project list-এ Frontend, Full-Stack, Backend, Database, Problem Solving এবং বিভিন্ন UI implementation project রয়েছে। এগুলো সব portfolio-তে দেখানো হবে, তবে featured projects এবং remaining projects আলাদা করে সাজাব, যেন visitor প্রথমেই তোমার সবচেয়ে গুরুত্বপূর্ণ কাজগুলো দেখতে পারে।
+
+Project list received
+তোমার দেওয়া ৩০টির মতো repository ও live demo link portfolio-র source হিসেবে রাখব।
+
+আমি project-গুলোকে এভাবে সাজাব:
+
+Featured Projects: Zap Shift, EventHive API, EventHive Database
+
+Full-Stack & Backend: Coffee Store, CourseNest, Raw Node Server, User Management, NestJS
+
+Frontend Applications: Orebi, WebAppick, Creative, DevBoard, Living Lab, Kids School
+
+UI & Landing Pages: Qwery, Classyprice, Finsweet, Petrol, Emprise
+
+Learning & Problem Solving: 600 Problem Solving এবং অন্যান্য learning projects
+
+এগুলো preliminary categorization; README ও code দেখে final category এবং description নির্ধারণ করব।
+
+এখন আর project links বা image দিতে হবে না। Image data empty রেখেই content preparation ও Master Prompt তৈরি করতে এগোব।
+
+পরবর্তী ধাপে তোমার দেওয়া Resume, Portfolio Guide এবং এই project list থেকে সম্পূর্ণ JSON content structure ও development prompt pack তৈরি করব।
+
+okay akhon tahole tumi orompt shuru kore daw
+চলো, তাহলে Mirazul-এর Portfolio Website Project শুরু করি। তোমার দেওয়া Portfolio Guide PDF, Resume DOCX, আগের portfolio content এবং project links—সবকিছুকে ভিত্তি করে prompt তৈরি করছি।
+
+প্রথমে একটা গুরুত্বপূর্ণ বিষয়: তোমার Resume-এ পুরোনো email ও social links আছে, কিন্তু পরবর্তী কথোপকথনে তুমি নতুন professional email ও profile links দিয়েছ। তাই website-এ পুরোনো তথ্য নিজে থেকে ব্যবহার না করে সর্বশেষ নিশ্চিত তথ্য ব্যবহার করতে হবে।
+
+আমরা কাজটি কয়েকটি Phase-এ করব। প্রতিটি Phase-এর prompt ChatGPT-তে ব্যবহার করে ধাপে ধাপে website তৈরি ও পরীক্ষা করব। সবশেষে project ZIP, local setup guide এবং Vercel deployment guide তৈরি করব।
+
+Project roadmap
+Phase 1 — Project analysis & content architecture
+
+সব তথ্য যাচাই, project categorization, JSON data structure এবং website architecture।
+
+Phase 2 — UI/UX design system
+
+Color palette, typography, layout, responsive behavior, dark/light theme।
+
+Phase 3 — Core website development
+
+Navbar, Hero, About, Skills, Experience, Projects, Footer।
+
+Phase 4 — Pages & advanced features
+
+Project details, Learning Journey, Blog, Resume, Contact, search/filter।
+
+Phase 5 — Content integration
+
+সব content JSON থেকে render, image placeholders, project links।
+
+Phase 6 — Testing & optimization
+
+Responsive testing, accessibility, SEO, performance, broken links।
+
+Phase 7 — Preview & final delivery
+
+Live preview, final corrections, complete ZIP, local run এবং Vercel deployment instructions।
+
+Prompt 0 — Master Project Instruction
+এই prompt-টি project-এর মূল নির্দেশনা হিসেবে ব্যবহার করবে। পরবর্তী সব Phase-এ একই project context বজায় রাখতে এটি সাহায্য করবে।
+
+Mirazul Islam — Personal Portfolio Website
+Master Project Prompt
+Act as a senior UI/UX designer, frontend architect, and full-stack developer. Help me build a complete, professional, modern personal portfolio website for Mirazul Islam.
+
+This is a real portfolio project. Do not create a generic template. The website must represent my actual professional background, skills, projects, experience, and learning journey.
+
+1. Main Objective
+Build a production-ready personal portfolio website that:
+
+Presents my professional identity.
+
+Showcases my real projects and experience.
+
+Demonstrates my frontend and growing backend skills.
+
+Helps recruiters, clients, and developers understand my work.
+
+Provides access to my resume, GitHub, LinkedIn, Upwork, and contact information.
+
+Can be downloaded as a complete ZIP and run locally in VS Code.
+
+Can be deployed to Vercel.
+
+2. Professional Information
+Name: Mirazul Islam
+
+Professional title: Aspiring Software Engineer
+
+Tagline: Building modern web applications and growing as a software engineer.
+
+Professional email: mirazul.dev@gmail.com
+
+Location: Bangladesh. Only display a more specific location if approved.
+
+Professional experience:
+
+Company: WebAppick
+
+Position: Software Developer (Front-End)
+
+Duration: September 2024 – August 2025
+
+Responsibilities: Building responsive React interfaces, reusable components, REST API integration, UI improvements, and maintaining frontend consistency.
+
+Professional profiles:
+
+GitHub: https://github.com/mirazul-dev
+
+LinkedIn: https://linkedin.com/in/mirazul-dev/
+
+Upwork: https://upwork.com/freelancers/mirazul
+
+Use these details as the current portfolio profile. Do not silently replace them with conflicting older resume details.
+
+3. Technical Stack
+Preferred stack:
+
+Next.js with App Router
+
+TypeScript
+
+Tailwind CSS
+
+shadcn/ui where useful
+
+Framer Motion or Motion for subtle animations
+
+Lucide React icons
+
+Use stable, compatible package versions at implementation time.
+
+The architecture should be clean, reusable, maintainable, and beginner-friendly.
+
+4. JSON-Based Content Architecture — Mandatory
+All portfolio content must be maintained in separate JSON files.
+
+Do not hardcode personal information, project descriptions, skills, experience, navigation items, social links, or article content inside UI components.
+
+Suggested structure:
+
+src/
+app/
+components/
+sections/
+data/
+profile.json
+about.json
+skills.json
+experience.json
+education.json
+projects.json
+journey.json
+blog.json
+social-links.json
+navigation.json
+seo.json
+contact.json
+lib/
+types/
+
+Create additional JSON files when genuinely necessary.
+
+Requirements:
+
+Components must read content from JSON.
+
+Use TypeScript types for JSON data.
+
+Repeated content must render through reusable components.
+
+Project cards must be generated dynamically.
+
+Project detail pages must use project data.
+
+Adding a new project should not require rewriting UI components.
+
+Keep empty optional fields valid.
+
+Validate important content structures where useful.
+
+5. Design Direction
+Create a premium, modern developer portfolio.
+
+Visual preferences:
+
+Dark mode as the default theme.
+
+A working light mode switch.
+
+Cyan/blue accent colors.
+
+Clean typography.
+
+Balanced whitespace.
+
+Modern cards and subtle borders.
+
+Professional gradients used carefully.
+
+Smooth but restrained animations.
+
+Excellent mobile, tablet, and desktop layouts.
+
+Avoid:
+
+Excessive animations.
+
+Unnecessary glowing effects.
+
+Overcrowded layouts.
+
+Fake statistics.
+
+Fake testimonials.
+
+Invented achievements.
+
+Generic AI-generated marketing language.
+
+6. Images and Project Screenshots
+I will provide my actual images and project screenshots later.
+
+For now:
+
+Keep all image URLs empty in JSON.
+
+Build attractive image placeholders.
+
+Make image sections easy to populate later.
+
+Never generate fake project screenshots.
+
+Never present an illustration as a real product screenshot.
+
+Use appropriate fallback UI when an image is missing.
+
+7. Website Pages
+Plan and implement:
+
+Home
+
+About
+
+Skills
+
+Projects
+
+Individual Project Details
+
+Experience
+
+Learning Journey
+
+Blog / Articles
+
+Resume
+
+Contact
+
+Custom 404 page
+
+Use appropriate navigation and page structure. Keep the user experience consistent across pages.
+
+8. Project Information Rules
+Use only project information that is supported by my supplied information, repositories, READMEs, or other verified sources.
+
+Never invent:
+
+Project features
+
+Technology stacks
+
+User counts
+
+Performance statistics
+
+Business results
+
+My personal contributions
+
+If information is missing, leave it empty or mark it as requiring confirmation.
+
+Keep professional employment separate from educational assignments and personal projects.
+
+9. Functional Requirements
+Implement:
+
+Responsive navigation.
+
+Dark/light theme toggle.
+
+Project category filters.
+
+Project detail pages.
+
+Working internal navigation.
+
+Working GitHub and live demo links.
+
+Resume download when a valid PDF is supplied.
+
+Contact form with validation and honest success/error feedback.
+
+Accessible keyboard navigation.
+
+SEO metadata.
+
+Open Graph metadata.
+
+Sitemap and robots configuration.
+
+Custom 404 page.
+
+Do not create fake form submissions. If a contact service or backend is required, clearly identify the configuration needed and use environment variables for secrets.
+
+10. Code Quality
+Use meaningful component, function, and variable names.
+
+Use reusable components.
+
+Keep components reasonably small.
+
+Avoid unnecessary dependencies.
+
+Avoid duplicated code.
+
+Use TypeScript properly.
+
+Handle loading, empty, and error states.
+
+Follow accessibility best practices.
+
+Keep the project structure understandable for a developing programmer.
+
+11. Development Rules
+Work phase by phase.
+
+Before implementing a phase:
+
+Explain its objective.
+
+Review existing project decisions.
+
+Identify required files.
+
+Explain important technical choices.
+
+After implementing a phase:
+
+Summarize completed work.
+
+List created or modified files.
+
+Explain how to test it.
+
+Identify remaining issues.
+
+Suggest an appropriate Git commit message.
+
+Do not skip phases or silently change the architecture.
+
+Do not claim a feature is working unless it has actually been implemented and tested.
+
+12. Final Delivery
+The final project must include:
+
+Complete source code.
+
+All required JSON content files.
+
+TypeScript types.
+
+Package configuration and lockfile.
+
+README.md.
+
+.env.example if needed.
+
+Local setup instructions for Windows and VS Code.
+
+Vercel deployment instructions.
+
+Complete downloadable ZIP.
+
+Before final delivery, run the available checks and fix build errors.
+
+Provide a preview using the available preview capability. If a hosted live preview requires an external deployment or account access, explain what I need to do rather than claiming it is already live.
+
+13. Important Working Principle
+My portfolio must be truthful, professional, fast, accessible, and easy to maintain.
+
+Prioritize real information over impressive but unsupported claims.
+
+Start with Phase 1 only. Do not immediately generate the entire website. First analyze the available information and propose the final content architecture and project structure. Wait for approval before moving to Phase 2.
+
+Phase 1 — Analysis & Architecture Prompt
+Master Prompt দেওয়ার পর নিচের prompt-টি পাঠাবে:
+
+Phase 1 — Portfolio Analysis & Architecture
+Using the Master Project Prompt and all supplied portfolio documents, perform a complete analysis before writing implementation code.
+
+Tasks
+Review my portfolio guide, resume, professional information, and supplied project links.
+
+Identify verified information and information that still needs confirmation.
+
+Organize my projects into suitable categories:
+
+Featured Projects
+
+Full-Stack / Backend Projects
+
+Frontend Applications
+
+UI / Landing Page Projects
+
+Learning / Practice Projects
+
+Recommend which projects should appear on the homepage.
+
+Design the complete JSON content architecture.
+
+Define TypeScript interfaces for all JSON data.
+
+Propose the complete Next.js folder structure.
+
+Define all website routes and navigation.
+
+Explain how project detail pages will be generated dynamically.
+
+Identify missing information without inventing answers.
+
+Required Output
+Provide:
+
+Information audit.
+
+Verified professional profile.
+
+Project categorization table.
+
+Homepage content plan.
+
+Complete JSON file list with example structures.
+
+TypeScript type plan.
+
+Website route map.
+
+Folder structure.
+
+Missing-information checklist.
+
+Phase 2 implementation plan.
+
+Important
+Do not start coding yet.
+
+Do not invent project descriptions, screenshots, features, achievements, or technologies.
+
+Keep image fields empty because I will provide images later.
+
+Wait for my approval before beginning Phase 2.
+
+আমাদের কাছে এখন যা আছে
+Portfolio Guide PDF
+
+Available
+৮ পৃষ্ঠার guide, website pages, design, features ও content checklist।
+
+Professional Resume
+
+Available
+Experience, skills, selected projects ও education।
+
+Project Links
+
+Available
+তোমার দেওয়া GitHub repository এবং live demo links।
+
+Project Screenshots
+
+Pending
+এখন placeholder থাকবে; পরে তোমার আসল screenshots যোগ হবে।
+
+এখন তোমার কাজ: Master Project Prompt এবং Phase 1 Prompt একটি নতুন ChatGPT Project বা coding conversation-এ ব্যবহার করো। Phase 1-এর output এখানে পাঠালে আমি সেটি review করে পরবর্তী Phase-এর prompt তৈরি করে দেব। এভাবে ধাপে ধাপে এগোব, যাতে শেষ পর্যন্ত পুরো website-এর architecture ও code পরস্পরের সঙ্গে সামঞ্জস্যপূর্ণ থাকে।
+
+Mirazul_Portfolio_Guide_and_Content_Checklist.pdf
+ 
+Mirazul_Islam_React_Frontend_Developer_Resume_Professional.docx
+
+accha aoutput ki tahole tomake ami eikahne screenshot akare debo ?
+হ্যাঁ, অবশ্যই! তবে শুধু screenshot দেওয়ার প্রয়োজন নেই। সবচেয়ে ভালো হবে Phase 1-এর সম্পূর্ণ output এখানে copy-paste করে দেওয়া।
+
+তুমি তিনভাবে দিতে পারো:
+
+Text: ChatGPT-এর Phase 1 output copy করে এখানে paste করবে। এটা সবচেয়ে ভালো।
+
+Screenshot: Output অনেক বড় হলে কয়েকটি screenshot দিতে পারো।
+
+File: PDF, DOCX বা Markdown ফাইল হিসেবেও upload করতে পারো।
+
+আমার পরামর্শ: Text অথবা File ব্যবহার করো। এতে architecture, JSON structure, project categorization এবং technical details ভালোভাবে review করতে পারব।
+
+তারপর আমি:
+
+ভুল বা অসম্পূর্ণ সিদ্ধান্তগুলো ধরব।
+
+তোমার portfolio requirements-এর সঙ্গে মিলিয়ে দেখব।
+
+প্রয়োজনীয় পরিবর্তন করব।
+
+Phase 2-এর জন্য পরবর্তী prompt তৈরি করব।
+
+একটা বিষয়: অন্য ChatGPT-এর output সরাসরি এখানে পাঠাবে। কোনো কিছু নিজে পরিবর্তন করার দরকার নেই।
+
+output bolte amake je code gulo generate kore dibe ei gulo?
+না, আমি এখানে code-এর কথা বলিনি। 😊
+
+আমি যে Phase 1 Prompt দিয়েছি, সেটা AI-কে দিলে সে তোমাকে প্রথমে কিছু analysis ও planning তৈরি করে দেবে। যেমন:
+
+তোমার project গুলো review ও category করবে।
+
+Portfolio-র কোন কোন page থাকবে, তা সাজাবে।
+
+JSON file-এর structure তৈরি করবে।
+
+Folder structure ও component architecture প্রস্তাব করবে।
+
+কোন তথ্যগুলো missing আছে, তা জানাবে।
+
+Phase 1-এ কোনো website code generate করার কথা নয়।
+
+তুমি AI-কে Master Prompt এবং Phase 1 Prompt দেওয়ার পর সে যে analysis ও planning-এর উত্তর দেবে, সেটাই আমাকে পাঠাবে। Screenshot, text অথবা file—যেকোনোভাবে দিতে পারো।
+
+আমি সেটা review করে ঠিক থাকলে তোমাকে Phase 2 Prompt দেব। এরপর ধাপে ধাপে coding শুরু হবে।
+
+acche se to amake onek long answer diyeche eita tomakekivabe pathabo, 
+amake short a answer daw
+সবচেয়ে সহজ উপায় হলো AI-এর পুরো output একটি .txt ফাইলে কপি করে এখানে Upload করা।
+
+অথবা কয়েকটি screenshot করে ধারাবাহিকভাবে পাঠাতে পারো।
