@@ -1,90 +1,94 @@
-Phase 2 — Project Initialization & Tooling Setup
+Phase 3 — JSON Architecture, TypeScript Types & Zod Validation
 Status: ✅ Successfully completed
 Project: Mirazul Islam — Personal Portfolio
-Current phase: Phase 2 of 12
+Current phase: Phase 3 of 12
 Next phase: Awaiting your approval
 
-The Next.js project has been initialized, dependencies installed, development tooling configured, and all five required checks successfully completed.
+The portfolio now has a centralized, type-safe content architecture with all eight JSON files, reusable TypeScript types, Zod validation schemas, data access helpers and automated content tests.
 
-The project currently contains only the development foundation, a minimal placeholder page and a basic 404 page.
+All required checks passed successfully. The existing Phase 2 homepage and 404 page remain functional.
 
-No Phase 3 implementation has been started.
+No Phase 4 implementation has been started.
 
-1. Phase 2 Project Files
-   The working project has been created in the shared workspace under the portfolio directory.
+1. Download Phase 3 Project Update
+   This incremental patch contains the changes required to upgrade your existing Phase 2 project to Phase 3.
+   Property Details
+   Files created or modified 14
+   JSON content files 8
+   New dependencies 0
+   New npm test commands 1
+   Project records 4
+   Featured projects 3
+   Patch application verification ✅ Passed
+   Final ZIP Deferred to Phase 12
+   I verified the patch by applying it to a clean copy of the original Phase 2 project and comparing the resulting files with the completed Phase 3 project. They matched exactly.
 
-I have also prepared a downloadable Git patch containing all 33 project files, including the package lockfile and initial JSON content.
-Download Phase 2 source files
-This patch can recreate the current project in an empty Git repository on your Windows computer. I verified that it applies successfully and recreates all 33 files.
+Repository access limitation: The connection to your GitHub repository failed certificate verification. I therefore used the existing local Phase 2 project as the implementation baseline. No changes have been pushed to GitHub.
 
-I have respected your instruction to reserve the final ZIP for the final delivery phase.
-
-Windows installation instructions are included in Section 11 below. 2. Summary of Completed Work
-
-# Task Status
-
-01 Inspect existing working directory ✅ Completed
-02 Inspect existing Git repository ✅ Completed
-03 Check Node.js version ✅ Completed
-04 Check npm version ✅ Completed
-05 Verify Next.js compatibility ✅ Completed
-06 Initialize Next.js App Router ✅ Completed
-07 Initialize Git repository ✅ Completed
-08 Configure TypeScript strict mode ✅ Completed
-09 Configure Tailwind CSS ✅ Completed
-10 Configure @/\* import alias ✅ Completed
-11 Configure ESLint ✅ Completed
-12 Configure Prettier ✅ Completed
-13 Install approved dependencies ✅ Completed
-14 Configure global design tokens ✅ Completed
-15 Create initial folder structure ✅ Completed
-16 Create essential JSON files ✅ Completed
-17 Create minimal placeholder page ✅ Completed
-18 Create basic custom 404 page ✅ Completed
-19 Create README ✅ Completed
-20 Generate npm lockfile ✅ Completed
-21 Verify clean dependency installation ✅ Passed
-22 Run development server ✅ Passed
-23 Run TypeScript check ✅ Passed
-24 Run ESLint ✅ Passed
-25 Run Prettier check ✅ Passed
-26 Run production build ✅ Passed
-27 Verify downloadable patch ✅ Passed 3. Development Environment Audit
-3.1 Existing workspace
-Before making changes, I inspected the working directory.
-Item Initial condition
-Existing Next.js project None
-Existing application source code None
-Existing Git repository None
-Existing package configuration None
-Existing portfolio files None
-Existing work overwritten No
-Because the workspace was empty, I initialized a fresh project inside a directory named portfolio.
-3.2 Installed environment versions
-Tool Verified version Status
-Node.js 24.24.0 ✅ Compatible
-npm 11.21.3 ✅ Compatible
-Next.js 16.5.3 ✅ Installed
-React 19.3.1 ✅ Installed
-TypeScript 6.0.3 ✅ Installed
-Tailwind CSS 4.3.5 ✅ Installed
-Next.js requires Node.js 20.9 or newer according to its installation requirements. The development environment's Node.js 24 satisfies that requirement. nextjs.org
-
-For consistency, I configured the project to use Node.js 24 or newer and recommend using Node.js 24 for your local development environment.
-Important distinction
-The environment inspected and tested here is the development workspace.
-
-I have not inspected your personal Windows 10 computer, so you will need to check its installed Node.js and npm versions using the commands provided later. 4. Final Project Folder Structure
-The following is the actual Phase 2 project structure, excluding generated dependencies, build output and Git internals.
+Instructions for applying the patch on Windows are provided in Section 11. 2. Initial Project Inspection
+Before modifying the project, I inspected the existing architecture and configuration.
+File or directory Inspection result
+README.md Phase 2 documentation reviewed
+AGENTS.md Existing framework instructions reviewed
+package.json Dependencies and scripts verified
+tsconfig.json Strict TypeScript and import aliases confirmed
+profile.json Existing authoritative information confirmed
+about.json Empty paragraphs
+skills.json Empty categories
+experience.json WebAppick employment confirmed
+education.json Empty array
+projects.json Empty array
+journey.json Empty milestones
+social-links.json Current professional URLs confirmed
+src/types/ No previous type implementation
+src/lib/ No previous data or validation implementation
+src/app/page.tsx Existing placeholder reviewed
+src/app/layout.tsx Existing metadata and layout reviewed
+src/app/not-found.tsx Existing 404 implementation reviewed
+2.1 Existing technology versions
+The installed dependencies were reused throughout this phase.
+Technology Installed version
+Node.js 24.24.0
+Next.js 16.5.3
+React 19.3.1
+TypeScript 6.0.3
+Tailwind CSS 4.3.5
+Zod 4.6.7
+ESLint 10.17.0
+Prettier 3.10.3
+No dependency reinstallation was necessary. The existing package lockfile remains unchanged. 3. Summary of Completed Work
+Task Status
+Inspect existing Phase 2 files ✅ Completed
+Preserve existing application configuration ✅ Completed
+Retain eight JSON files ✅ Completed
+Improve JSON content structures ✅ Completed
+Populate supported professional information ✅ Completed
+Separate professional and learning technologies ✅ Completed
+Add repository-supported projects ✅ Completed
+Create TypeScript types using z.infer ✅ Completed
+Create Zod validation schemas ✅ Completed
+Validate required fields ✅ Completed
+Validate optional and empty values ✅ Completed
+Validate email addresses and URLs ✅ Completed
+Validate date formats ✅ Completed
+Validate project slugs ✅ Completed
+Detect duplicate project slugs ✅ Completed
+Create centralized data helpers ✅ Completed
+Implement featured project filtering ✅ Completed
+Implement project lookup by slug ✅ Completed
+Connect existing homepage to validated data ✅ Completed
+Add automated content tests ✅ Completed
+Update README documentation ✅ Completed
+Update development roadmap ✅ Completed
+Verify production build ✅ Passed
+Verify Phase 2 functionality ✅ Passed 4. Final Folder Structure
+The project retains the approved Phase 2 foundation.
 portfolio/
 │
 ├── public/
 │ ├── images/
-│ │ └── .gitkeep
 │ ├── icons/
-│ │ └── .gitkeep
 │ └── files/
-│ └── .gitkeep
 │
 ├── src/
 │ ├── app/
@@ -95,11 +99,8 @@ portfolio/
 │ │
 │ ├── components/
 │ │ ├── layout/
-│ │ │ └── .gitkeep
 │ │ ├── shared/
-│ │ │ └── .gitkeep
 │ │ └── ui/
-│ │ └── .gitkeep
 │ │
 │ ├── data/
 │ │ ├── profile.json
@@ -112,13 +113,19 @@ portfolio/
 │ │ └── social-links.json
 │ │
 │ ├── lib/
-│ │ └── .gitkeep
+│ │ ├── data/
+│ │ │ └── index.ts
+│ │ └── validations/
+│ │ └── index.ts
 │ │
 │ ├── types/
-│ │ └── .gitkeep
+│ │ └── index.ts
 │ │
 │ └── config/
-│ └── .gitkeep
+│
+├── tests/
+│ ├── content.ts
+│ └── tsconfig.json
 │
 ├── .gitattributes
 ├── .gitignore
@@ -132,231 +139,50 @@ portfolio/
 ├── postcss.config.mjs
 ├── tsconfig.json
 └── README.md
+Generated files, dependencies, build output and empty-directory markers are omitted from this diagram.
+4.1 New files
+File Responsibility
+src/lib/validations/index.ts All content validation schemas and validation error handling
+src/lib/data/index.ts Centralized JSON imports and reusable data helpers
+src/types/index.ts Reusable TypeScript types inferred from Zod
+tests/content.ts Automated content validation and helper tests
+tests/tsconfig.json TypeScript configuration for executing content tests
+4.2 Modified files
+File Changes
+src/data/about.json Introduction, development journey, interests, strengths and goals
+src/data/skills.json Categorized skills with usage context
+src/data/experience.json Responsibilities and confirmed professional technology
+src/data/projects.json Four repository-supported projects
+src/data/journey.json Professional and learning milestones
+src/app/layout.tsx Uses validated profile data
+src/app/page.tsx Uses validated profile data
+package.json Added content testing command
+README.md Added Phase 3 documentation and roadmap
+The existing profile.json, education.json and social-links.json already had suitable content or empty states. They are now covered by the validation architecture without unnecessary modifications. 5. Implemented Content Architecture
+5.1 How everything works
+#chatgpt-mermaid-_r_2ri_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2ri_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ri_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ri_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_2ri_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2ri_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2ri_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2ri_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2ri_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2ri_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2ri_ p{margin:0;}#chatgpt-mermaid-_r_2ri_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2ri_ .label text,#chatgpt-mermaid-_r_2ri_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .node rect,#chatgpt-mermaid-_r_2ri_ .node circle,#chatgpt-mermaid-_r_2ri_ .node ellipse,#chatgpt-mermaid-_r_2ri_ .node polygon,#chatgpt-mermaid-_r_2ri_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .rough-node .label text,#chatgpt-mermaid-_r_2ri_ .node .label text,#chatgpt-mermaid-_r_2ri_ .image-shape .label,#chatgpt-mermaid-_r_2ri_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2ri_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .rough-node .label,#chatgpt-mermaid-_r_2ri_ .node .label,#chatgpt-mermaid-_r_2ri_ .image-shape .label,#chatgpt-mermaid-_r_2ri_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2ri_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2ri_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_2ri_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ri_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ri_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ri_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_2ri_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2ri_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2ri_ .icon-shape,#chatgpt-mermaid-_r_2ri_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ri_ .icon-shape p,#chatgpt-mermaid-_r_2ri_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_2ri_ .icon-shape .label rect,#chatgpt-mermaid-_r_2ri_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ri_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2ri_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2ri_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2ri_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ri_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ri_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2ri_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2ri_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .node rect,#chatgpt-mermaid-_r_2ri_ .node circle,#chatgpt-mermaid-_r_2ri_ .node ellipse,#chatgpt-mermaid-_r_2ri_ .node polygon,#chatgpt-mermaid-_r_2ri_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2ri_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2ri_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2ri_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Eight JSON filesZod validation schemasValid content?Typed data helpersFile and field errorInferred TypeScript typesExisting Server ComponentsFuture portfolio pagesAutomated content testsYesNo
+This structure separates the main responsibilities of the project.
+Layer Responsibility
+JSON Stores your actual portfolio information
+Zod Checks whether the information follows the expected structure
+TypeScript Helps developers use the validated information correctly
+Data helpers Retrieve and filter portfolio information
+React components Display the information
+Automated tests Check that important behaviors continue to work
+Simple example
+Suppose you change your professional email in profile.json.
 
-Total source and configuration files: 33
-4.1 Folder responsibilities
-Folder Purpose
-public/images/ Future profile photographs and project screenshots
-public/icons/ Future custom icons and branding assets
-public/files/ Future downloadable resume PDF
-src/app/ Next.js pages, layouts and global styling
-src/components/layout/ Future header, footer and navigation
-src/components/shared/ Future reusable portfolio components
-src/components/ui/ Future buttons, cards and UI components
-src/data/ Editable portfolio JSON content
-src/lib/ Future utility functions and data access helpers
-src/types/ Future TypeScript content definitions
-src/config/ Future application configuration
-4.2 What is .gitkeep?
-Git does not preserve empty directories automatically.
+The content architecture will:
 
-For example, the components/ui/ directory currently contains no components because UI implementation belongs to a future phase.
+1. Read the updated JSON.
+2. Validate the email address.
+3. Make the validated profile available through getProfile().
+4. Allow future components to display the updated email.
+   If the email address is invalid, validation reports the relevant file and field.
 
-A .gitkeep file allows Git to preserve that folder.
-
-We can remove these placeholder files when the corresponding folders contain actual implementation files. 5. Installed Dependencies
-All direct dependencies are pinned to specific versions in package.json.
-
-This makes the development environment more predictable and helps prevent unexpected upgrades when you install the project again.
-5.1 Application dependencies
-Package Installed version Purpose
-next 16.5.3 Application framework and App Router
-react 19.3.1 Component-based interface development
-react-dom 19.3.1 React rendering
-motion 15.0.3 Future animations and transitions
-lucide-react 1.95.0 Future interface icons
-next-themes 0.4.6 Future dark and light theme management
-zod 4.6.7 Future JSON and contact form validation
-Total application dependencies: 7
-
-Motion, Lucide React, next-themes and Zod have been installed for the approved foundation. Their portfolio features have not been implemented yet.
-5.2 Development dependencies
-Package Installed version Purpose
-typescript 6.0.3 Static type checking
-@types/node 24.19.5 Node.js type definitions
-@types/react 19.3.4 React type definitions
-@types/react-dom 19.3.0 React DOM type definitions
-tailwindcss 4.3.5 Utility-based CSS framework
-@tailwindcss/postcss 4.3.5 Tailwind CSS integration
-postcss 8.5.35 CSS processing
-eslint 10.17.0 Code quality checks
-@next/eslint-plugin-next 16.5.3 Next.js-specific lint rules
-typescript-eslint 8.77.0 TypeScript linting
-prettier 3.10.3 Consistent code formatting
-Total development dependencies: 11
-
-Total direct dependencies: 18
-5.3 Important dependency decisions
-TypeScript 6.0.3
-During package compatibility checks, a newer TypeScript release was available.
-
-However, the TypeScript ESLint packages reported a supported TypeScript range below version 6.1.
-
-I selected TypeScript 6.0.3 to maintain compatibility with the installed tooling.
-
-The final installation passed strict peer-dependency resolution.
-ESLint 10 compatibility
-The initial Next.js ESLint preset introduced dependencies that did not support ESLint 10.
-
-The older compatible ESLint 9 release also produced a deprecation warning.
-
-I resolved this by configuring:
-
-- ESLint 10.
-- The official Next.js ESLint plugin.
-- TypeScript ESLint.
-- Next.js Core Web Vitals rules.
-  This keeps the project on the newer ESLint release with a smaller compatible set of rules.
-
-The full eslint-config-next preset is therefore absent from the final project. Its additional React, import and accessibility presets are not included in this initial configuration.
-
-I did not use --force or --legacy-peer-deps to bypass dependency conflicts.
-shadcn/ui
-Status: Deferred
-
-You approved shadcn/ui only where useful and compatible.
-
-Phase 2 contains no buttons, dialogs, dropdowns or other reusable interface components that require shadcn/ui.
-
-We can configure it when the design system phase introduces actual components.
-.env.example
-Status: Unnecessary in Phase 2
-
-The current application requires:
-
-- No database credentials.
-- No email provider credentials.
-- No API keys.
-- No external service configuration.
-  An environment example file will be introduced when a genuine environment variable requirement exists.
-
-6. TypeScript Configuration
-   TypeScript is configured in strict mode.
-
-The important settings include:
-{
-"compilerOptions": {
-"target": "ES2022",
-"strict": true,
-"allowJs": false,
-"noEmit": true,
-"module": "esnext",
-"moduleResolution": "bundler",
-"resolveJsonModule": true,
-"isolatedModules": true,
-"jsx": "react-jsx",
-"incremental": true,
-"paths": {
-"@/_": ["./src/_"]
-}
-}
-}
-
-This is an excerpt of the actual configuration.
-6.1 What these settings mean
-Setting Explanation
-strict Enables stronger TypeScript checks
-allowJs Keeps the application source focused on TypeScript
-noEmit Allows TypeScript to check code while Next.js handles compilation
-resolveJsonModule Supports importing JSON content
-moduleResolution Uses bundler-compatible module resolution
-isolatedModules Helps ensure files can be compiled independently
-incremental Allows TypeScript to reuse previous checking work
-paths Provides shorter and more readable imports
-6.2 Import alias
-The project supports the approved @/\* alias.
-
-Instead of writing:
-import profile from "../../../data/profile.json";
-
-We can write:
-import profile from "@/data/profile.json";
-
-The @ represents the src directory.
-
-This configuration is already being used by the placeholder page and root layout, and it passed the production build. 7. Tailwind CSS and Design Tokens
-Tailwind CSS has been installed and integrated using its PostCSS configuration.
-7.1 Approved color tokens
-CSS variable Color Purpose
---background #080D17 Main background
---secondary #0D1422 Secondary background
---card #111B2B Card surface
---foreground #F1F5F9 Primary text
---muted #B6C2D2 Secondary text
---cyan #22D3EE Cyan accent
---blue #3B82F6 Blue accent
-7.2 Global CSS foundation
-The initial CSS contains the following token system.
-@import "tailwindcss";
-
-:root {
-color-scheme: dark;
-
---background: #080d17;
---secondary: #0d1422;
---card: #111b2b;
-
---foreground: #f1f5f9;
---muted: #b6c2d2;
-
---cyan: #22d3ee;
---blue: #3b82f6;
-}
-
-@theme inline {
---color-background: var(--background);
---color-secondary: var(--secondary);
---color-card: var(--card);
-
---color-foreground: var(--foreground);
---color-muted: var(--muted);
-
---color-accent: var(--cyan);
---color-brand: var(--blue);
-}
-
-7.3 How these tokens will be used
-Tailwind class Result
-bg-background Main page background
-bg-secondary Secondary background
-bg-card Card background
-text-foreground Primary text
-text-muted Secondary text
-text-accent Cyan text
-bg-accent Cyan background
-text-brand Blue text
-bg-brand Blue background
-Why this approach?
-If we later change the background or accent color, we can update a central CSS variable.
-
-We will not need to search through every React component to replace individual color values.
-Why is there no tailwind.config.ts?
-The installed Tailwind CSS 4 setup supports CSS-based theme configuration.
-
-The current project uses globals.css and postcss.config.mjs, which are sufficient for this foundation.
-Theme implementation status
-Feature Status
-Dark default styling ✅ Configured
-CSS color tokens ✅ Configured
-Tailwind integration ✅ Configured
-next-themes dependency ✅ Installed
-Light theme palette Deferred
-Theme provider Deferred
-Theme toggle Deferred
-Theme preference persistence Deferred 8. Initial JSON Content Architecture
-Following your updated instructions, I created eight essential JSON files.
-
-The original 19-file proposal has been reduced to the files genuinely needed for the initial structure.
-File Current content Status
-profile.json Authoritative professional information Initialized
-about.json Empty paragraphs Placeholder
-skills.json Empty categories Placeholder
-experience.json Confirmed WebAppick employment Initialized
-education.json Empty array Placeholder
-projects.json Empty array Placeholder
-journey.json Empty milestones Placeholder
-social-links.json Three current professional profiles Initialized
-8.1 profile.json
+You do not need to update individual components every time your personal information changes. 6. JSON Content Overview
+6.1 profile.json
+Your authoritative professional information remains unchanged.
 {
 "name": "Mirazul Islam",
 "title": "Aspiring Software Engineer",
@@ -370,418 +196,568 @@ social-links.json Three current professional profiles Initialized
 "alt": ""
 }
 }
+Validation
 
-8.2 experience.json
-[
+- Name must contain meaningful text.
+- Professional title is required.
+- Tagline is required.
+- Email must have a valid format.
+- Country is required.
+- Profile image is optional.
+- Image URLs may remain empty.
+- A supplied image requires alternative text.
+  6.2 about.json
+  The About content now contains five main fields.
+  Field Purpose
+  introduction Short professional introduction
+  paragraphs Development and employment journey
+  interests Technical interests
+  strengths Supported development capabilities
+  goals Professional development direction
+  Current introduction
+  I’m an aspiring software engineer from Bangladesh with professional experience in frontend development.
+
+Development journey
+At WebAppick, I built React interfaces and integrated REST APIs. I’m expanding my backend skills through projects and programming exercises.
+
+This content distinguishes your professional frontend background from your developing backend capabilities.
+6.3 skills.json
+The implemented skill architecture separates technologies according to the context in which you have used them.
+Category Usage Skills
+Frontend development Professional React, reusable components, responsive interfaces, REST API integration
+Application development Project JavaScript, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, Firebase Authentication
+Backend learning Learning NestJS, TypeORM
+Supported usage classifications
+"professional" | "project" | "learning" | "academic"
+A future skill category can use one of these four values.
+
+For example, the professional frontend category follows this structure:
 {
-"company": "WebAppick",
-"position": "Software Developer (Front-End)",
-"startDate": "2024-09",
-"endDate": "2025-08"
-}
+"name": "Frontend development",
+"usage": "professional",
+"skills": [
+"React",
+"Reusable components",
+"Responsive interfaces",
+"REST API integration"
 ]
-
-8.3 social-links.json
-[
-{
-"label": "GitHub",
-"url": "https://github.com/mirazul-dev"
-},
-{
-"label": "LinkedIn",
-"url": "https://linkedin.com/in/mirazul-dev/"
-},
-{
-"label": "Upwork",
-"url": "https://upwork.com/freelancers/miraz"
 }
-]
+Content integrity decisions
 
-Your updated Upwork URL has been applied.
+- No arbitrary proficiency percentages.
+- No unsupported expertise levels.
+- No claim of professional backend employment.
+- No automatic addition of Next.js to your professional experience simply because this portfolio uses it.
+  6.4 experience.json
+  The confirmed employment record now includes responsibilities and technologies.
+  [
+  {
+  "company": "WebAppick",
+  "position": "Software Developer (Front-End)",
+  "startDate": "2024-09",
+  "endDate": "2025-08",
+  "responsibilities": [
+  "Built responsive interfaces and reusable components with React.",
+  "Integrated REST APIs.",
+  "Improved the user interface and maintained frontend consistency."
+  ],
+  "technologies": ["React"]
+  }
+  ]
+  Validation
+- Company name is required.
+- Position is required.
+- Start date is required.
+- End date is optional.
+- Dates must use YYYY-MM.
+- An end date cannot come before its start date.
+- Technologies can remain empty for a record where the stack has not been confirmed.
+  6.5 education.json
+  Current content:
+  []
+  Education information remains empty because no confirmed academic record was available.
 
-The authoritative URL for this phase is:
+The schema is ready to accept future records with the following fields.
+Field Requirement
+institution Required
+degreeOrCourse Required
+program Optional
+startDate Optional
+endDate Optional
+status Optional
+result Optional
+Supported education statuses include:
 
-https://upwork.com/freelancers/miraz
+- planned
+- ongoing
+- completed
+- paused
+  An empty education array successfully passes validation.
+  6.6 projects.json
+  Four project records have been added using the repository information reviewed during Phase 1.
+  Current project inventory
+  Project Category Origin Featured
+  Zap Shift Full-Stack / Backend Unconfirmed Yes
+  EventHive Full-Stack / Backend Academic Yes
+  CourseNest Full-Stack / Backend Unconfirmed Yes
+  Backend-NestJS Learning / Practice Practice No
+  Featured project order
 
-The earlier /freelancers/mirazul URL has not been carried into the project.
-8.4 Remaining placeholder files
-about.json
-{
-"paragraphs": []
-}
+1. Zap Shift
+2. EventHive
+3. CourseNest
+   The order follows the JSON array, making it easy to rearrange later.
+   Project data structure
+   Field Purpose
+   name Project name
+   slug Unique project URL identifier
+   category Technical category
+   origin Academic, personal, professional or other context
+   summary Short project description
+   description More detailed explanation
+   technologies Repository-supported technologies
+   githubUrl Primary repository
+   serverGithubUrl Optional separate server repository
+   liveUrl Optional live application
+   apiUrl Optional API server
+   image Image source and alternative text
+   featured Featured project selection
+   features Supported functionality
+   contributions Confirmed individual contributions
+   Example project record
+   {
+   "name": "Zap Shift",
+   "slug": "zap-shift",
+   "category": "full-stack-backend",
+   "origin": "unconfirmed",
+   "summary": "A parcel delivery management application.",
+   "description": "The application supports parcel booking and provides separate dashboards for users, riders and administrators.",
+   "technologies": [
+   "React",
+   "Node.js",
+   "Express.js",
+   "MongoDB"
+   ],
+   "githubUrl": "https://github.com/mirazul-dev/zap-shift",
+   "liveUrl": "https://zap-shift-53715.web.app/",
+   "image": {
+   "src": "",
+   "alt": ""
+   },
+   "featured": true,
+   "features": [
+   "Parcel booking",
+   "Role-based dashboards"
+   ],
+   "contributions": []
+   }
+   Project-specific decisions
+   Zap Shift
 
-skills.json
-{
-"categories": []
-}
+- Recorded as a full-stack application.
+- Project origin remains unconfirmed.
+- Individual contributions remain empty.
+  EventHive
+- Preserves its assignment attribution.
+- Uses apiUrl for the backend server.
+- Does not present the API server as a frontend demonstration.
+  CourseNest
+- Includes separate client and server repository URLs.
+- Preserves the verified live application URL.
+- Academic or personal classification remains unconfirmed.
+  Backend-NestJS
+- Classified as learning and practice.
+- Excluded from featured projects.
+- Provides a genuine non-featured project for filtering tests.
+  Project publication limitation
+  The current minimal architecture treats every record in projects.json as available to the data helpers.
 
-education.json
-[]
+There is currently no separate draft publication flag. Only information suitable for public use should be stored in this file.
 
-projects.json
-[]
+No project cards or project detail pages have been implemented.
+6.7 journey.json
+Two milestones have been added.
+Milestone Date Technologies
+Started at WebAppick September 2024 React
+Backend development practice Unconfirmed NestJS, TypeScript
+The backend learning date remains empty.
 
-journey.json
-{
-"milestones": []
-}
+The application will not need to invent dates to display future learning milestones.
+6.8 social-links.json
+Your latest approved contact details remain authoritative.
+Platform URL
+GitHub github.com/mirazul-dev
+LinkedIn linkedin.com/in/mirazul-dev
+Upwork upwork.com/freelancers/miraz
+The schema supports an optional icon identifier for future UI components.
 
-No project descriptions, unsupported technologies, education records or fabricated learning milestones have been added. 9. Current Application Architecture
-The current application is deliberately small.
-#chatgpt-mermaid-_r_2fs_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2fs_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2fs_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2fs_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_2fs_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2fs_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2fs_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2fs_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2fs_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2fs_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2fs_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2fs_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2fs_ p{margin:0;}#chatgpt-mermaid-_r_2fs_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2fs_ .label text,#chatgpt-mermaid-_r_2fs_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ .node rect,#chatgpt-mermaid-_r_2fs_ .node circle,#chatgpt-mermaid-_r_2fs_ .node ellipse,#chatgpt-mermaid-_r_2fs_ .node polygon,#chatgpt-mermaid-_r_2fs_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ .rough-node .label text,#chatgpt-mermaid-_r_2fs_ .node .label text,#chatgpt-mermaid-_r_2fs_ .image-shape .label,#chatgpt-mermaid-_r_2fs_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2fs_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ .rough-node .label,#chatgpt-mermaid-_r_2fs_ .node .label,#chatgpt-mermaid-_r_2fs_ .image-shape .label,#chatgpt-mermaid-_r_2fs_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2fs_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2fs_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2fs_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2fs_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_2fs_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2fs_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2fs_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2fs_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_2fs_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2fs_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2fs_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2fs_ .icon-shape,#chatgpt-mermaid-_r_2fs_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2fs_ .icon-shape p,#chatgpt-mermaid-_r_2fs_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_2fs_ .icon-shape .label rect,#chatgpt-mermaid-_r_2fs_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2fs_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2fs_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2fs_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2fs_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2fs_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2fs_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2fs_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2fs_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2fs_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2fs_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2fs_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2fs_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2fs_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2fs_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2fs_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2fs_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ .node rect,#chatgpt-mermaid-_r_2fs_ .node circle,#chatgpt-mermaid-_r_2fs_ .node ellipse,#chatgpt-mermaid-_r_2fs_ .node polygon,#chatgpt-mermaid-_r_2fs_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2fs_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2fs_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2fs_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2fs_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2fs_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Next.js App RouterRoot LayoutPlaceholder HomeCustom 404profile.jsonGlobal CSSTailwind Theme Tokens
+Your approved Upwork URL ending in /miraz has been preserved. 7. TypeScript Type Architecture
+7.1 Type definitions
+All reusable content types are centralized inside:
 
-9.1 Root layout
-src/app/layout.tsx handles:
+src/types/index.ts
 
-- HTML document structure.
-- English language configuration.
-- Global CSS import.
-- Default dark background.
-- Default text color.
-- Basic metadata sourced from JSON.
-  9.2 Placeholder homepage
-  src/app/page.tsx currently renders only:
+The following nine types are available.
+Type Represents
+Profile Professional profile
+About Biography and interests
+Skills Skill categories and skills
+Experience Employment records
+Education Academic records
+Projects Complete project collection
+Project One individual project
+Journey Learning milestones
+SocialLinks Professional profile links
+The eight content files have nine types because individual projects also need a reusable standalone type.
+7.2 Why use z.infer?
+The project uses Zod schemas to derive TypeScript types.
 
-Mirazul Islam
+For example:
+export type Project = z.infer<
+typeof schemas.projectSchema
 
-Aspiring Software Engineer
+> ;
+> This creates a TypeScript type directly from the project's validation schema.
+> Benefits
 
-Both values come directly from profile.json.
+- One authoritative definition for each data structure.
+- Fewer duplicated interfaces.
+- Better TypeScript autocomplete.
+- Reduced risk of conflicting validation and type definitions.
+- Easier future content maintenance.
+  How changes propagate
+  #chatgpt-mermaid-_r_2ue_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2ue_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ue_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ue_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_2ue_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2ue_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2ue_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2ue_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2ue_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2ue_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2ue_ p{margin:0;}#chatgpt-mermaid-_r_2ue_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2ue_ .label text,#chatgpt-mermaid-_r_2ue_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .node rect,#chatgpt-mermaid-_r_2ue_ .node circle,#chatgpt-mermaid-_r_2ue_ .node ellipse,#chatgpt-mermaid-_r_2ue_ .node polygon,#chatgpt-mermaid-_r_2ue_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .rough-node .label text,#chatgpt-mermaid-_r_2ue_ .node .label text,#chatgpt-mermaid-_r_2ue_ .image-shape .label,#chatgpt-mermaid-_r_2ue_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2ue_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .rough-node .label,#chatgpt-mermaid-_r_2ue_ .node .label,#chatgpt-mermaid-_r_2ue_ .image-shape .label,#chatgpt-mermaid-_r_2ue_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2ue_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2ue_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_2ue_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ue_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ue_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ue_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_2ue_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2ue_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2ue_ .icon-shape,#chatgpt-mermaid-_r_2ue_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ue_ .icon-shape p,#chatgpt-mermaid-_r_2ue_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_2ue_ .icon-shape .label rect,#chatgpt-mermaid-_r_2ue_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ue_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2ue_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2ue_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2ue_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ue_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ue_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2ue_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2ue_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .node rect,#chatgpt-mermaid-_r_2ue_ .node circle,#chatgpt-mermaid-_r_2ue_ .node ellipse,#chatgpt-mermaid-_r_2ue_ .node polygon,#chatgpt-mermaid-_r_2ue_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2ue_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2ue_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2ue_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Update project schemaZod validationInferred Project typeData helpersFuture React componentsContent checks
+  When a new project field becomes necessary, the schema can be updated and the corresponding inferred type will follow.
 
-There are currently no:
+No any types or unnecessary type assertions were introduced. 8. Zod Validation System
+All validation rules are centralized in:
 
-- Hero illustrations.
-- Project cards.
-- Navigation components.
-- Experience sections.
-- Animations.
-- Contact forms.
-- Social media buttons.
-  9.3 Server Components
-  The application currently uses Server Components by default.
-  Component Rendering approach
-  Root layout Server Component
-  Placeholder homepage Server Component
-  Custom 404 page Server Component
-  No application component requires a "use client" declaration at this stage.
-  9.4 Current data flow
-  #chatgpt-mermaid-_r_2g3_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2g3_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2g3_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2g3_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_2g3_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2g3_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2g3_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2g3_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2g3_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2g3_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2g3_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2g3_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2g3_ p{margin:0;}#chatgpt-mermaid-_r_2g3_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2g3_ .label text,#chatgpt-mermaid-_r_2g3_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ .node rect,#chatgpt-mermaid-_r_2g3_ .node circle,#chatgpt-mermaid-_r_2g3_ .node ellipse,#chatgpt-mermaid-_r_2g3_ .node polygon,#chatgpt-mermaid-_r_2g3_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ .rough-node .label text,#chatgpt-mermaid-_r_2g3_ .node .label text,#chatgpt-mermaid-_r_2g3_ .image-shape .label,#chatgpt-mermaid-_r_2g3_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2g3_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ .rough-node .label,#chatgpt-mermaid-_r_2g3_ .node .label,#chatgpt-mermaid-_r_2g3_ .image-shape .label,#chatgpt-mermaid-_r_2g3_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2g3_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2g3_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2g3_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2g3_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_2g3_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2g3_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2g3_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2g3_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_2g3_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2g3_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2g3_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2g3_ .icon-shape,#chatgpt-mermaid-_r_2g3_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2g3_ .icon-shape p,#chatgpt-mermaid-_r_2g3_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_2g3_ .icon-shape .label rect,#chatgpt-mermaid-_r_2g3_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2g3_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2g3_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2g3_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2g3_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2g3_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2g3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2g3_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2g3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2g3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2g3_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2g3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2g3_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2g3_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2g3_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2g3_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2g3_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ .node rect,#chatgpt-mermaid-_r_2g3_ .node circle,#chatgpt-mermaid-_r_2g3_ .node ellipse,#chatgpt-mermaid-_r_2g3_ .node polygon,#chatgpt-mermaid-_r_2g3_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2g3_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2g3_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2g3_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2g3_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2g3_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}profile.jsonServer ComponentRendered HTMLBrowser
+src/lib/validations/index.ts
+8.1 Implemented schemas
+Schema Purpose
+profileSchema Validate profile information
+aboutSchema Validate biography content
+skillsSchema Validate skill classifications
+experienceSchema Validate employment records
+educationSchema Validate academic records
+projectSchema Validate an individual project
+projectsSchema Validate project collection and unique slugs
+journeySchema Validate learning milestones
+socialLinksSchema Validate social profile records
+8.2 Validation behavior
+Input Expected behavior
+Valid professional email Accepted
+Invalid professional email Rejected
+Valid HTTP or HTTPS URL Accepted
+Invalid project URL Rejected
+Empty optional live URL Accepted
+Empty image URL Accepted
+Missing optional image Accepted
+Supplied image without alt text Rejected
+Empty education array Accepted
+Empty project collection Accepted
+Missing optional contribution list Accepted
+Duplicate project slugs Rejected
+Invalid project category Rejected
+Invalid date format Rejected
+Invalid calendar month Rejected
+End date before start date Rejected
+Unknown object properties Rejected
+8.3 Project slug validation
+Accepted examples
+zap-shift
+eventhive
+coursenest
+backend-nestjs
+Rejected examples
+Zap Shift
+EventHive
+course_nest
+backend--nestjs
+This ensures consistent future URLs such as:
+/projects/zap-shift
+/projects/eventhive
+/projects/coursenest
+The routes themselves remain deferred.
+8.4 Helpful validation errors
+A reusable validateContent() function is responsible for reporting validation errors.
 
-The initial implementation confirms that JSON imports and the TypeScript alias work together. 10. Commands Executed and Testing Results
-10.1 Environment inspection
-The environment inspection included:
-pwd
-ls -la
-git status --short
-node -v
-npm -v
-npm config get registry
+It includes the JSON filename, array index where applicable, field name and validation message.
 
-Package compatibility was inspected through npm registry queries, including:
-npm view next version engines
-npm view typescript version
-npm view eslint version
-npm view eslint-config-next peerDependencies
-npm view @typescript-eslint/parser peerDependencies
+For example, an invalid project slug produces an error in this format:
+projects.json.0.slug: Use lowercase words separated by single hyphens
+The meaning is:
+Part Meaning
+projects.json File containing the problem
+0 First project record
+slug Invalid field
+Remaining message Explanation of what needs correction
+This makes it easier to locate content errors while maintaining the portfolio in VS Code.
 
-10.2 Initialization and dependency installation
-The project was initialized manually to avoid unnecessary starter content and unapproved dependencies.
+Malformed JSON syntax is caught earlier by the JSON importer, before Zod validation runs. 9. Centralized Data Access Helpers
+All data helpers are available through:
 
-The setup included:
-mkdir portfolio
-cd portfolio
-git init -b main
+src/lib/data/index.ts
 
-After preparing the package configuration and resolving dependency conflicts, the final installation used:
-npm install --prefer-offline --strict-peer-deps --no-audit --no-fund
+The eight files are imported and validated once when the module loads. The helpers then return the validated data.
+9.1 Available helpers
+Function Return value
+getProfile() Professional profile
+getAbout() About content
+getSkills() Skill categories
+getExperience() Employment records
+getEducation() Education records
+getProjects() All project records
+getFeaturedProjects() Featured projects only
+getProjectBySlug(slug) Matching project or undefined
+getJourney() Complete journey content
+getLearningMilestones() Learning milestone array
+getSocialLinks() Professional social profiles
+Total reusable data helpers: 11
+9.2 Example — Accessing profile information
+Future components can retrieve the validated profile using:
+import { getProfile } from "@/lib/data";
 
-A clean installation was then verified using:
-npm ci --strict-peer-deps --no-audit --no-fund
+const profile = getProfile();
+The component can then access:
+profile.name;
+profile.title;
+profile.tagline;
+profile.email;
+profile.location.country;
+This approach is already used in the existing homepage and layout.
+9.3 Example — Getting all projects
+import { getProjects } from "@/lib/data";
 
-The installed dependency list was verified with:
-npm ls --depth=0
+const projects = getProjects();
+Current result:
+4 project records
+9.4 Example — Getting featured projects
+import { getFeaturedProjects } from "@/lib/data";
 
-10.3 Available npm scripts
-The following commands are configured in package.json.
-Command Purpose
-npm run dev Start the development server
-npm run build Create a production build
-npm start Start the production server after building
-npm run typecheck Generate route types and check TypeScript
-npm run lint Check code quality
-npm run format Automatically format source files
-npm run format:check Verify formatting without changing files
-The configured scripts are:
-{
-"scripts": {
-"dev": "next dev",
-"build": "next build",
-"start": "next start",
-"typecheck": "next typegen && tsc --noEmit",
-"lint": "eslint .",
-"format": "prettier --write .",
-"format:check": "prettier --check ."
-}
-}
+const featuredProjects = getFeaturedProjects();
+Current tested result:
+Project Included
+Zap Shift Yes
+EventHive Yes
+CourseNest Yes
+Backend-NestJS No
+9.5 Example — Finding a project by slug
+import { getProjectBySlug } from "@/lib/data";
 
-10.4 Final testing report
-Every required check was executed.
-Test Actual result Status
-Clean dependency installation Successfully installed from lockfile ✅ Passed
-Development server Started successfully ✅ Passed
-Homepage HTTP request HTTP 200 ✅ Passed
-Homepage content Mirazul Islam detected in HTML ✅ Passed
-Unknown page request HTTP 404 ✅ Passed
-Custom 404 content Return home link detected ✅ Passed
-TypeScript Zero reported errors ✅ Passed
-ESLint Zero reported lint errors ✅ Passed
-Prettier All matched files correctly formatted ✅ Passed
-Production compilation Successfully compiled ✅ Passed
-Static page generation Completed ✅ Passed
-Git patch application All 33 files recreated ✅ Passed
-Test 1 — Development server
-Executed:
-npm run dev -- --hostname 127.0.0.1
+const project = getProjectBySlug("eventhive");
+This returns the EventHive project record.
 
-Observed output:
-Next.js 16.5.3 (Turbopack)
+An unknown slug returns undefined.
+const project = getProjectBySlug("unknown-project");
+Future dynamic routes can use this result to determine whether a project exists.
+9.6 Example — Explicit TypeScript type usage
+import { getProjectBySlug } from "@/lib/data";
+import type { Project } from "@/types";
 
-Local: http://127.0.0.1:3000
+const project: Project | undefined =
+getProjectBySlug("zap-shift");
+The return type encourages developers to handle a missing project before accessing its properties. 10. Testing and Validation Report
+10.1 New automated testing command
+I added one npm command.
+npm run test:content
+This command compiles the content tests using the existing TypeScript installation and executes them through Node.js.
 
-Ready in 398ms
+No additional testing framework was required.
 
-Actual HTTP requests were made to the local development server.
-URL Response
-/ 200 OK
-/missing 404 Not Found
-The development server was stopped after testing.
-Test 2 — TypeScript
-npm run typecheck
+The test implementation uses Node's built-in assertion utilities.
+10.2 Required quality checks
+All requested commands were executed successfully.
+Command Actual result Status
+npm run typecheck Type generation and strict TypeScript completed ✅ Passed
+npm run lint No reported lint errors ✅ Passed
+npm run format:check All matched files correctly formatted ✅ Passed
+npm run test:content Four projects and three featured records verified ✅ Passed
+npm run build Production compilation and static generation completed ✅ Passed
+10.3 Additional content tests
+Test Result
+Import all eight JSON files ✅ Passed
+Validate all eight documents using Zod ✅ Passed
+Access profile information ✅ Passed
+Access About information ✅ Passed
+Access skill categories ✅ Passed
+Access experience records ✅ Passed
+Access education records ✅ Passed
+Access social links ✅ Passed
+Retrieve learning milestones ✅ Passed
+Featured project filtering ✅ Passed
+Look up all four projects by slug ✅ Passed
+Unknown slug returns undefined ✅ Passed
+Invalid email produces a field-specific error ✅ Passed
+Invalid slug produces a field-specific error ✅ Passed
+Duplicate project slug rejected ✅ Passed
+Invalid URL rejected ✅ Passed
+Invalid feature array rejected ✅ Passed
+Invalid month rejected ✅ Passed
+Reversed employment dates rejected ✅ Passed
+Empty education array accepted ✅ Passed
+Empty project array accepted ✅ Passed
+Missing optional image accepted ✅ Passed
+Missing optional contribution array accepted ✅ Passed
+Empty optional live URL accepted ✅ Passed
+10.4 Actual content test output
 
-Result:
-Generating route types...
-Types generated successfully
+> portfolio@0.1.0 test:content
+> tsc -p tests/tsconfig.json && node .next/content-tests/tests/content.js
 
-The TypeScript compiler completed successfully.
-
-Status: ✅ Passed
-Test 3 — ESLint
-npm run lint
-
-The command completed without reported lint errors or warnings from the project rules.
-
-Status: ✅ Passed
-Test 4 — Prettier
-npm run format:check
-
-Final output:
+Content checks passed 4 projects, 3 featured
+10.5 Actual Prettier result
 Checking formatting...
 All matched files use Prettier code style!
-
-Status: ✅ Passed
-Test 5 — Production build
-npm run build
-
-Observed output:
+10.6 Actual production build result
 Next.js 16.5.3 (Turbopack)
 
 Creating an optimized production build ...
-Compiled successfully in 2.4s
+Compiled successfully in 448ms
 
 Running TypeScript ...
-Finished TypeScript in 2.2s
+Finished TypeScript in 3.0s
 
+Collecting page data using 4 workers ...
 Generating static pages using 4 workers (3/3)
-Finalizing page optimization ...
 
 Route (app)
 ┌ ○ /
 └ ○ /\_not-found
 
 ○ (Static) prerendered as static content
+The reported compilation time comes from the final build in the existing development workspace and should not be treated as a performance benchmark.
+10.7 Phase 2 regression testing
+I started the production server and tested both existing page states.
+npm start -- --hostname 127.0.0.1 -p 3148
+Test Actual result Status
+Homepage request HTTP 200 ✅ Passed
+Homepage name Mirazul Islam ✅ Passed
+Homepage title Aspiring Software Engineer ✅ Passed
+Unknown route HTTP 404 ✅ Passed
+Custom 404 content Return home ✅ Passed
+The production server was stopped after verification.
 
-Status: ✅ Passed
+The original Phase 2 application continues to function after the introduction of validated data helpers. 11. How to Apply Phase 3 on Windows and VS Code
+Because Phase 2 is already initialized, you should apply this update inside the existing project.
+Step 1 — Download the Phase 3 patch
+Save the patch linked at the beginning of this report in your Windows Downloads folder.
 
-These results establish that the initial foundation compiles and serves its two implemented page states correctly.
+The filename should be:
+portfolio-phase3.patch
+Step 2 — Open your existing project
+Open VS Code and select your existing portfolio directory.
 
-They do not establish the performance or functionality of later portfolio features. 11. How to Run the Project on Windows 10 and VS Code
-Step 1 — Install the required software
-You will need:
-Software Recommendation Official website
-Node.js Version 24 Node.js
-npm Included with Node.js npm
-VS Code Current compatible release Visual Studio Code
-Git Git for Windows Git
-Step 2 — Download the Phase 2 files
-Download the file linked at the beginning of this report.
+Open the integrated terminal using Ctrl + `.
 
-Save it inside your Windows Downloads folder.
-
-Make sure the downloaded filename is:
-portfolio-phase2.patch
-
-Step 3 — Open Command Prompt
-Press:
-
-Windows + R
-
-Type:
-cmd
-
-Press Enter.
-
-Check the installed versions:
-node -v
-npm -v
-git --version
-
-A Node.js 24 installation should display a version beginning with v24.
-Step 4 — Create an empty project folder
-For example, create a project folder under your Windows user directory.
-cd /d "%USERPROFILE%"
-mkdir portfolio
-cd portfolio
-
-Use a new empty folder to avoid interfering with an existing project.
-Step 5 — Initialize Git
-git init -b main
-
-Step 6 — Verify the patch
-git apply --check "%USERPROFILE%\Downloads\portfolio-phase2.patch"
-
-If this command completes with no output, Git has found no patch application errors.
-Step 7 — Create all project files
-git apply "%USERPROFILE%\Downloads\portfolio-phase2.patch"
-
-This creates the source files, JSON files, configuration files and lockfile.
-
-You can verify them using:
-dir
-
-Step 8 — Open the project in VS Code
-code .
-
-Alternatively:
-
-1. Open VS Code.
-2. Select File → Open Folder.
-3. Select your portfolio folder.
-   Step 9 — Open the VS Code terminal
-   Use:
-
-Ctrl + `
-
-Select Command Prompt as your terminal profile if PowerShell prevents npm scripts from running.
-Step 10 — Install dependencies
-npm ci
-
-Why use npm ci?
-The project already includes a verified package-lock.json.
-
-npm ci installs the dependency versions recorded in that lockfile, helping your local environment reproduce the tested installation.
-Step 11 — Start development
-npm run dev
-
-Open:
-
-http://localhost:3000
-
-You should see the minimal dark placeholder page displaying your name and professional title.
-
-To stop the development server, press:
-
-Ctrl + C
-Step 12 — Run the quality checks
-Execute these individually:
-npm run typecheck
-
-npm run lint
-
-npm run format:check
-
-npm run build
-
-After successfully building, you can start the local production server with:
-npm start
-
-Recommended VS Code extensions
-Extension Purpose
-ESLint Display code quality issues
-Prettier – Code formatter Format source files
-Tailwind CSS IntelliSense Tailwind class suggestions
-These extensions are optional and have not been installed on your personal computer. 12. Issues Encountered and Resolved
-Issue Resolution Current status
-Existing project unavailable Initialized a fresh project ✅ Resolved
-TypeScript compatibility range Selected TypeScript 6.0.3 ✅ Resolved
-ESLint 9 deprecation warning Migrated to ESLint 10 ✅ Resolved
-ESLint preset peer dependency conflicts Used the compatible Next.js plugin directly ✅ Resolved
-Initial lockfile retained conflicting dependencies Regenerated installation and lockfile from clean state ✅ Resolved
-Next.js automatically changed TypeScript configuration Explicitly configured allowJs: false ✅ Resolved
-Prettier detected configuration formatting changes Reformatted and reran checks ✅ Resolved
-Remaining observations
-
-1. npm environment warning
-   The development environment produced a warning about an existing http-proxy environment configuration.
-
-This originates from the workspace's npm environment. The warning did not prevent installation, development or production compilation.
-
-No proxy configuration has been added to your project files. 2. Windows execution
-The project was tested in the available Linux development environment using Node.js 24.
-
-The Windows installation instructions have been prepared, and Windows-compatible packages are represented in the lockfile. Direct execution on your Windows 10 computer remains unverified. 3. Automatically generated AGENTS.md
-Next.js generated an AGENTS.md file when the development server started.
-
-I retained it because it contains framework-specific guidance for development assistants. 4. Dependency audit
-The installation used --no-audit to keep package installation and compatibility testing separate.
-
-A dependency security audit has not been performed in this phase. 5. Production deployment
-The production build passed locally in the development environment.
-
-The project has not been deployed to Vercel, as instructed. 13. Git Commit Recommendation
-Your Git repository has been initialized using the main branch.
-
-No commit has been created automatically.
-
-After applying the project files locally, you can inspect the changes:
+Choose Command Prompt for the commands below.
+Step 3 — Check your Git status
 git status
+If you have additional local changes, review and preserve them before applying the update.
+Step 4 — Check patch compatibility
+git apply --check "%USERPROFILE%\Downloads\portfolio-phase3.patch"
+If no error appears, the patch is compatible with your existing files.
 
-Stage the files:
-git add .
+This check is especially important if your GitHub repository has received README or configuration updates since the original Phase 2 delivery.
+Step 5 — Apply Phase 3
+git apply "%USERPROFILE%\Downloads\portfolio-phase3.patch"
+Step 6 — Verify the changed files
+git status
+You should see the new validation module, data module, types file, content tests and updated JSON files.
+Step 7 — Check the application
+Run the following commands individually:
+npm run typecheck
+npm run lint
+npm run format:check
+npm run test:content
+npm run build
+If your Phase 2 dependencies are already installed, you should not need to reinstall them.
+Step 8 — Start development
+npm run dev
+Open http://localhost:3000.
 
-Create the Phase 2 commit:
-git commit -m "chore: initialize portfolio project and development tooling"
+You should still see the same minimal Phase 2 homepage.
 
-Suggested commit message
-chore: initialize portfolio project and development tooling
+This is intentional because Phase 3 changes the application's internal content architecture. 12. README Documentation
+The existing README.md has been updated with a new section titled:
+Phase 3 — JSON Architecture, TypeScript Types & Zod Validation
+The documentation contains:
 
+- Completed implementation summary.
+- Updated folder structure.
+- All eight JSON file descriptions.
+- TypeScript type organization.
+- Zod validation organization.
+- Available helper functions.
+- Example TypeScript usage.
+- Content editing guidance.
+- Validation requirements.
+- Commands executed.
+- Actual testing results.
+- Known limitations.
+- Recommended Git commit message.
+- Updated development roadmap.
+  The existing Windows installation instructions from Phase 2 have been preserved.
+
+13. Remaining Issues and Limitations
+    13.1 Information awaiting confirmation
+    Information Current handling
+    Education records Empty array
+    Profile photograph Empty image fields
+    Project screenshots Empty image fields
+    Individual project contributions Empty arrays
+    Zap Shift project origin Unconfirmed
+    CourseNest project origin Unconfirmed
+    Backend learning start date Empty
+    Additional professional technologies Awaiting evidence
+    Additional project records Deferred until detailed review
+    Resume PDF Pending
+    13.2 Technical limitations
+    Item Current position
+    GitHub synchronization Git certificate verification prevented remote access
+    Link availability Zod checks URL format, not website availability
+    Image file existence Deferred until real assets are supplied
+    Project draft visibility No separate publication flag yet
+    Windows execution Instructions prepared, tests executed in the development workspace
+    npm proxy warning Existing workspace warning, no effect on completed checks
+    Production deployment Deferred
+    There are no unresolved TypeScript, ESLint, Prettier, content-test or production build failures in the implemented Phase 3 project.
 14. Scope Compliance
-    Feature Phase 2 status
-    Next.js initialization ✅ Completed
-    Strict TypeScript ✅ Completed
-    Tailwind configuration ✅ Completed
-    JSON foundation ✅ Completed
-    Development tooling ✅ Completed
-    Dark color tokens ✅ Completed
-    Basic placeholder page ✅ Completed
-    Basic 404 page ✅ Completed
-    Full homepage Deferred
-    Complete navigation Deferred
+    Feature Status
+    JSON content architecture ✅ Implemented
+    TypeScript types ✅ Implemented
+    Zod schemas ✅ Implemented
+    Data helpers ✅ Implemented
+    Content validation tests ✅ Implemented
+    README update ✅ Completed
+    Existing homepage design Preserved
+    Existing 404 page Preserved
+    New homepage design Deferred
+    Header and navigation Deferred
+    Footer Deferred
+    About and Skills UI Deferred
     Project cards Deferred
-    Dynamic project routes Deferred
-    Complete JSON population Deferred
-    Content validation schemas Deferred
-    Dark/light toggle Deferred
+    Dynamic project pages Deferred
+    Animations Deferred
+    Theme toggle Deferred
     Contact form Deferred
     Email provider Deferred
-    Database or CMS Excluded
+    SEO implementation Deferred
     Vercel deployment Deferred
     Final ZIP Deferred
-15. Development Roadmap
+15. Recommended Git Commit
+    After applying the patch and verifying the checks locally, use:
+    git add .
+    git commit -m "feat: add typed JSON content architecture and Zod validation"
+    Recommended commit message
+    feat: add typed JSON content architecture and Zod validation
+    No commit or remote push has been performed on your behalf.
+16. Updated Development Roadmap
     Phase Description Status
-    01 Portfolio analysis and architecture ✅ Approved
+    01 Portfolio analysis and architecture ✅ Completed
     02 Project initialization and tooling ✅ Completed
-    03 JSON content architecture, TypeScript types and validation ⏳ Awaiting approval
-    04 Design system and theme management Pending
+    03 JSON architecture, TypeScript types and Zod validation ✅ Completed
+    04 Design system and theme management ⏳ Awaiting approval
     05 Global layout and navigation Pending
     06 Homepage implementation Pending
     07 About, Skills, Experience and Journey Pending
@@ -790,21 +766,27 @@ chore: initialize portfolio project and development tooling
     10 Contact form and backend Pending
     11 SEO, accessibility and optimization Pending
     12 Final validation, preview, documentation and ZIP Pending
-    Phase 2 — Final Verdict
+    Phase 3 — Final Verdict
     Evaluation Result
-    Project initialization ✅ Successful
-    Dependency compatibility ✅ Successful
-    Clean installation ✅ Successful
-    Development server ✅ Successful
-    TypeScript validation ✅ Successful
-    ESLint validation ✅ Successful
-    Prettier validation ✅ Successful
-    Production build ✅ Successful
-    JSON content separation ✅ Established
-    Windows setup documentation ✅ Prepared
-    Source file transfer ✅ Verified patch
-    The project foundation is ready for Phase 3.
+    Existing architecture preserved ✅
+    Eight JSON documents validated ✅
+    Nine reusable TypeScript types ✅
+    Eleven data helpers ✅
+    Four supported project records ✅
+    Three featured projects ✅
+    Professional and learning experience separated ✅
+    Empty optional content supported ✅
+    Automated validation tests ✅
+    Production build ✅
+    Phase 2 regression checks ✅
+    README documentation ✅
+    Incremental patch verification ✅
+    Additional dependencies introduced None
+    Phase 3 is complete.
 
-The next phase will establish the content architecture, reusable TypeScript definitions, Zod validation and data access helpers while keeping the JSON structure practical and manageable.
+The portfolio now has a reliable content foundation that future React components can consume through simple, typed data helpers.
 
-I will stop here and wait for your approval before proceeding.
+Phase 4 will focus on the design system, typography, dark and light color themes, reusable UI foundations and image placeholders.
+
+I will stop here and wait for your approval before starting Phase 4.
+portfolio-phase3.patch
