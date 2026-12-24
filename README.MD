@@ -1,406 +1,468 @@
-Phase 8 of 12 — Completed ✅
-Projects Showcase & Dynamic Project Details
+Phase 9 of 12 — Completed ✅
+Blog & Resume Pages
 
-Phase 8 has been successfully implemented, tested and packaged as an incremental Git patch. The portfolio now has a dedicated Projects page, category filtering, individual project detail pages, reusable project cards and project-specific SEO metadata.
+Phase 9 has been implemented successfully. The portfolio now includes a JSON-driven blog architecture, dynamic article pages, a recruiter-friendly resume page, updated navigation and conditional homepage article previews.
 
-All four existing project records have been preserved.
-Phase 8 summary Result
-Approved projects displayed 4
-Featured projects 3
-Dynamic project detail pages 4
-Project categories currently available 2
-External project URLs checked 9
-Required npm checks 5/5 passed
-Responsive browser combinations 50/50 passed
-Files changed 11
-New application dependencies 0
-Incremental patch verification ✅ Passed
+All five required project checks passed. Browser testing also passed across 70 page, viewport and theme combinations, including an isolated test build for the article functionality.
 
-1. Download Phase 8
+No fabricated articles, publication dates, academic qualifications or resume PDFs have been added to your portfolio.
+
+1. Download Phase 9
    Deliverable Download
-   Complete Phase 8 incremental Git patch portfolio-phase8.patch
-   Updated README documentation README-phase8.md
-   You only need to apply the patch. It includes all newly created files, modified components, project data updates, validation changes and the updated README.md.
+   Complete incremental Git patch portfolio-phase9.patch
+   Updated README Included in the patch
+   Blog architecture and validation Included in the patch
+   Resume implementation Included in the patch
+   Additional content validation tests Included in the patch
+   You only need the patch. It contains every created and modified project file.
+   Implementation summary Result
+   New route patterns 3
+   New files 5
+   Modified files 9
+   Total changed files 14
+   Lines added 498
+   Lines removed 4
+   New application dependencies 0
+   Required npm checks 5/5 passed
+   Browser test combinations 70/70 passed
+   Patch verification ✅ Exact match
+   The cumulative project remains preserved in the workspace. The complete runnable ZIP is still scheduled for Phase 12.
+2. Existing project inspection
+   Before implementation, I checked the working directory, Git state, previous phase documentation, existing source files, JSON records, validation schemas, data helpers, shared components and navigation.
+   Previous implementation verification
+   Foundation Status
+   Phase 1 — Portfolio architecture ✅ Present
+   Phase 2 — Next.js and tooling ✅ Present
+   Phase 3 — JSON architecture and Zod validation ✅ Present
+   Phase 4 — Design system and themes ✅ Present
+   Phase 5 — Global layout and navigation ✅ Present
+   Phase 6 — Homepage ✅ Present
+   Phase 7 — About, Skills, Experience and Journey ✅ Present
+   Phase 8 — Projects listing ✅ Present
+   Phase 8 — Dynamic project details ✅ Present
+   Phase 8 — Category filtering ✅ Present
+   Existing project records ✅ Preserved
+   Previous documentation ✅ Preserved
+   The workspace matched the source tree saved at the end of Phase 8.
+   Important README filename verification
+   Your concern about README.MD versus README.md was specifically checked.
+   Check Actual result
+   Existing root README filename README.md
+   Existing root README.MD Absent
+   Duplicate root README files None
+   Git-tracked README filename No tracked files in this workspace
+   Existing Git commits No commits in the workspace repository
+   File updated README.md
+   Duplicate README created No
+   The working directory contains the cumulative portfolio source, but its Git repository has no commits or tracked files. Consequently, I could verify the existing filesystem filename and previous saved source tree, but could not establish the filename casing in your remote GitHub repository.
 
-You do not need to manually collect or copy individual source files from this response.
+I preserved the existing README.md filename.
 
-The complete cumulative project state has been preserved in the workspace for future phases. The final runnable ZIP remains scheduled for Phase 12. 2. Existing project inspection
-Before implementing Phase 8, I inspected the existing portfolio directory, previous documentation, source files, dependencies, project records and validation architecture.
-Previous phase verification
-Foundation Status
-Phase 1 — Approved content architecture ✅ Present
-Phase 2 — Next.js and development tooling ✅ Present
-Phase 3 — JSON, TypeScript and Zod validation ✅ Present
-Phase 4 — Design system and theme management ✅ Present
-Phase 5 — Global layout and navigation ✅ Present
-Phase 6 — Homepage implementation ✅ Present
-Phase 7 — About page ✅ Present
-Phase 7 — Skills page ✅ Present
-Phase 7 — Experience page ✅ Present
-Phase 7 — Learning Journey page ✅ Present
-Existing project cards ✅ Present
-Existing project data helpers ✅ Present
-Previous README documentation ✅ Preserved
-All required Phase 7 foundations were available in the workspace. No previous phase reconstruction was necessary.
-
-I also inspected the installed Next.js documentation for dynamic routing, static parameter generation and metadata generation, following the repository's AGENTS.md instructions.
-Existing technology stack preserved
-Technology Existing version
-Next.js 16.5.3
-React 19.3.1
-TypeScript 6.0.3
-Tailwind CSS 4.3.5
-Zod 4.6.7
-Lucide React 1.95.0
-next-themes 0.4.6
-Motion 15.0.3
-No application packages were added or upgraded. 3. New routes implemented
-Phase 8 introduces one listing route and one dynamic route pattern that currently generates four individual project pages.
-Route Page Status
-/projects Projects showcase ✅ Implemented
-/projects/zap-shift Zap Shift details ✅ Implemented
-/projects/eventhive EventHive details ✅ Implemented
-/projects/coursenest CourseNest details ✅ Implemented
-/projects/backend-nestjs Backend-NestJS details ✅ Implemented
-/projects/invalid-slug Custom 404 handling ✅ Verified
-All available project detail pages were generated successfully during the production build.
+The patch was generated using an isolated Git index to avoid altering your actual Git staging area.
+Available content verification
+Content Inspection result
+Approved blog articles None found
+Existing blog JSON Absent before Phase 9
+Approved resume PDF None found
+Professional profile Available
+Professional experience Available
+Technical skills Available
+Learning milestones Available
+Featured projects Three available
+Education records Empty
+These findings determined how the new pages were implemented. 3. New routes
+Route Purpose Status
+/blog Published article listing ✅ Implemented
+/blog/[slug] Individual article details ✅ Implemented
+/resume Professional resume ✅ Implemented
+/blog/invalid-slug Custom 404 handling ✅ Verified
 Updated website route map
-#chatgpt-mermaid-_r_3c0_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_3c0_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3c0_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3c0_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_3c0_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_3c0_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_3c0_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_3c0_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_3c0_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_3c0_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3c0_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3c0_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_3c0_ p{margin:0;}#chatgpt-mermaid-_r_3c0_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_3c0_ .label text,#chatgpt-mermaid-_r_3c0_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ .node rect,#chatgpt-mermaid-_r_3c0_ .node circle,#chatgpt-mermaid-_r_3c0_ .node ellipse,#chatgpt-mermaid-_r_3c0_ .node polygon,#chatgpt-mermaid-_r_3c0_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ .rough-node .label text,#chatgpt-mermaid-_r_3c0_ .node .label text,#chatgpt-mermaid-_r_3c0_ .image-shape .label,#chatgpt-mermaid-_r_3c0_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_3c0_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ .rough-node .label,#chatgpt-mermaid-_r_3c0_ .node .label,#chatgpt-mermaid-_r_3c0_ .image-shape .label,#chatgpt-mermaid-_r_3c0_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_3c0_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_3c0_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3c0_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3c0_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_3c0_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3c0_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3c0_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3c0_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_3c0_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_3c0_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3c0_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_3c0_ .icon-shape,#chatgpt-mermaid-_r_3c0_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3c0_ .icon-shape p,#chatgpt-mermaid-_r_3c0_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_3c0_ .icon-shape .label rect,#chatgpt-mermaid-_r_3c0_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3c0_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_3c0_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_3c0_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_3c0_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_3c0_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_3c0_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_3c0_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_3c0_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_3c0_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3c0_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_3c0_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3c0_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3c0_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3c0_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_3c0_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_3c0_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ .node rect,#chatgpt-mermaid-_r_3c0_ .node circle,#chatgpt-mermaid-_r_3c0_ .node ellipse,#chatgpt-mermaid-_r_3c0_ .node polygon,#chatgpt-mermaid-_r_3c0_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_3c0_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_3c0_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_3c0_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_3c0_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3c0_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}PortfolioHomeAboutSkillsProjectsExperienceLearning JourneyZap ShiftEventHiveCourseNestBackend-NestJSFeatured ProjectsUnknown slugCustom 404
+#chatgpt-mermaid-_r_3nb_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_3nb_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3nb_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3nb_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_3nb_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_3nb_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_3nb_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_3nb_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_3nb_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_3nb_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nb_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nb_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_3nb_ p{margin:0;}#chatgpt-mermaid-_r_3nb_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_3nb_ .label text,#chatgpt-mermaid-_r_3nb_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ .node rect,#chatgpt-mermaid-_r_3nb_ .node circle,#chatgpt-mermaid-_r_3nb_ .node ellipse,#chatgpt-mermaid-_r_3nb_ .node polygon,#chatgpt-mermaid-_r_3nb_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ .rough-node .label text,#chatgpt-mermaid-_r_3nb_ .node .label text,#chatgpt-mermaid-_r_3nb_ .image-shape .label,#chatgpt-mermaid-_r_3nb_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_3nb_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ .rough-node .label,#chatgpt-mermaid-_r_3nb_ .node .label,#chatgpt-mermaid-_r_3nb_ .image-shape .label,#chatgpt-mermaid-_r_3nb_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_3nb_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_3nb_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nb_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nb_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_3nb_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3nb_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3nb_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3nb_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_3nb_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_3nb_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nb_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_3nb_ .icon-shape,#chatgpt-mermaid-_r_3nb_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3nb_ .icon-shape p,#chatgpt-mermaid-_r_3nb_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_3nb_ .icon-shape .label rect,#chatgpt-mermaid-_r_3nb_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3nb_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_3nb_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_3nb_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_3nb_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_3nb_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_3nb_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_3nb_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_3nb_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_3nb_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nb_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_3nb_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nb_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3nb_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3nb_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_3nb_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_3nb_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ .node rect,#chatgpt-mermaid-_r_3nb_ .node circle,#chatgpt-mermaid-_r_3nb_ .node ellipse,#chatgpt-mermaid-_r_3nb_ .node polygon,#chatgpt-mermaid-_r_3nb_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_3nb_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_3nb_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_3nb_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_3nb_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nb_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}PortfolioHomeAboutSkillsProjectsExperienceJourneyBlogResumeDynamic Project DetailsPublished ArticlesDynamic Article DetailsEmpty StateRelated ArticlesProfessional InformationConditional PDF Download
 
-4. Projects listing page
-   Route — /projects
+All existing routes remain available. 4. Blog implementation
+4.1 Blog listing page
+Route — /blog
 
-The dedicated Projects page provides a central location for recruiters, clients and developers to explore the available portfolio projects.
+The Blog page follows the established visual structure of the Projects page.
 Implemented features
 
-- Professional page introduction
-- Responsive project card grid
-- Category filtering
-- Featured project indicators
-- Project names
-- Short project descriptions
-- Technology badges
-- Academic assignment identification
-- Project image placeholders
-- View details links
-- Available GitHub repository links
-- Available live demo links
-- Separate server repository links
-- Separate database repository links
-- API endpoint links
-- Empty-state handling
-  The page reuses the existing global layout, typography, theme tokens, container widths and shared components.
-  Category filtering
-  The existing project records support two populated categories, so a simple category filter has been implemented.
-  Filter Projects displayed
-  All projects 4
-  Full-stack & backend 3
-  Learning & practice 1
-  The filtering behavior is generated from the actual project categories.
-
-Empty categories are hidden. For example, a Frontend filter will become available when a project belonging to that category is added to the JSON data.
-
-The filtering implementation also includes:
-
-- Keyboard-accessible buttons
-- Visible selected state
-- aria-pressed state
-- Screen-reader result count
-- Responsive wrapping
-- No additional filtering dependency
-  Only the filtering component requires client-side interaction. Project cards continue to be rendered on the server.
-
-5. Project information audit
-   All four records from the existing projects.json have been retained.
-   5.1 Zap Shift
-   Route: /projects/zap-shift
-   Field Information
-   Project type Parcel delivery management application
-   Category Full-stack & backend
-   Featured Yes
-   Technologies React, Node.js, Express.js, MongoDB
-   Confirmed features Parcel booking, role-based dashboards
-   Project origin Unconfirmed
-   Personal contributions Awaiting verified information
-   Available links:
-
-- GitHub repository
-- Live demo
-  The existing description concerning separate dashboards for users, riders and administrators has been preserved.
-  5.2 EventHive
-  Route: /projects/eventhive
-  Field Information
-  Project type Event management and ticket booking API
-  Category Full-stack & backend
-  Origin Academic assignment
-  Featured Yes
-  Technologies Node.js, Express.js, TypeScript, PostgreSQL
-  Personal contributions Awaiting verified information
-  Confirmed features:
-- Event management
-- Ticket booking
-- Authentication
-- Role-based access control
-  Available links:
-- API repository
-- Database repository
-- API endpoint
-  The database repository supplied in your Phase 8 instructions has been added to the project record.
-
-The API endpoint is displayed separately from a frontend live demo. EventHive remains clearly identified as a course assignment.
-5.3 CourseNest
-Route: /projects/coursenest
-Field Information
-Project type Course management application
-Category Full-stack & backend
-Featured Yes
-Technologies React, JavaScript, Firebase Authentication, JWT
-Project origin Unconfirmed
-Personal contributions Awaiting verified information
-Confirmed features:
-
-- Course management
-- Course enrollment
-- Google sign-in
-  Available links:
-- Client repository
-- Server repository
-- Live demo
-  All existing CourseNest URLs were preserved.
-  5.4 Backend-NestJS
-  Route: /projects/backend-nestjs
-  Field Information
-  Project type NestJS learning project
-  Category Learning & practice
-  Origin Practice
-  Featured No
-  Technologies NestJS, TypeScript
-  Live demo Unavailable
-  Available link:
-- GitHub repository
-  The record retains its learning-focused description covering NestJS project structure, modules, controllers and services.
-
-It remains separate from professional employment and completed commercial work. 6. Dynamic project detail pages
-All project detail pages are generated through a single reusable App Router implementation.
-
-File: src/app/projects/[slug]/page.tsx
-
-Each page conditionally displays the available information.
-Detail section Rendering behavior
-Project name Always displayed
-Short summary Always displayed
-Category Displayed from JSON
-Academic classification Displayed when applicable
-Overview Displayed when a description exists
-Key features Displayed when the array contains entries
-Technologies Displayed when available
-Personal contributions Displayed when verified entries exist
-Implementation information Included through the existing description
-Project image Displayed when supplied
-Image placeholder Displayed when the image is unavailable
-Live demo Displayed when a valid URL exists
-GitHub repository Displayed when a valid URL exists
-Server repository Displayed when available
-Database repository Displayed when available
-API endpoint Displayed when available
-Back to projects Always available
-Empty optional sections remain hidden.
-
-No fabricated technical decisions, responsibilities or business outcomes have been included.
-How dynamic routing works
-#chatgpt-mermaid-_r_3bh_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_3bh_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3bh_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3bh_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_3bh_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_3bh_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_3bh_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_3bh_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_3bh_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_3bh_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3bh_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3bh_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_3bh_ p{margin:0;}#chatgpt-mermaid-_r_3bh_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_3bh_ .label text,#chatgpt-mermaid-_r_3bh_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ .node rect,#chatgpt-mermaid-_r_3bh_ .node circle,#chatgpt-mermaid-_r_3bh_ .node ellipse,#chatgpt-mermaid-_r_3bh_ .node polygon,#chatgpt-mermaid-_r_3bh_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ .rough-node .label text,#chatgpt-mermaid-_r_3bh_ .node .label text,#chatgpt-mermaid-_r_3bh_ .image-shape .label,#chatgpt-mermaid-_r_3bh_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_3bh_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ .rough-node .label,#chatgpt-mermaid-_r_3bh_ .node .label,#chatgpt-mermaid-_r_3bh_ .image-shape .label,#chatgpt-mermaid-_r_3bh_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_3bh_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_3bh_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3bh_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3bh_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_3bh_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3bh_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3bh_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3bh_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_3bh_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_3bh_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3bh_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_3bh_ .icon-shape,#chatgpt-mermaid-_r_3bh_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3bh_ .icon-shape p,#chatgpt-mermaid-_r_3bh_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_3bh_ .icon-shape .label rect,#chatgpt-mermaid-_r_3bh_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3bh_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_3bh_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_3bh_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_3bh_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_3bh_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_3bh_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_3bh_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_3bh_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_3bh_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3bh_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_3bh_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3bh_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3bh_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3bh_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_3bh_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_3bh_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ .node rect,#chatgpt-mermaid-_r_3bh_ .node circle,#chatgpt-mermaid-_r_3bh_ .node ellipse,#chatgpt-mermaid-_r_3bh_ .node polygon,#chatgpt-mermaid-_r_3bh_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_3bh_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_3bh_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_3bh_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_3bh_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3bh_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}projects.jsonZod validationTyped project data helpersgetProjectsgetFeaturedProjectsgetProjectBySlugProjects listinggenerateStaticParamsHomepage featured cardsDynamic project routesProject exists?Project details and metadataCustom 404YesNo
-
-Adding projects in future
-When you have another approved project, you can add the record to src/data/projects.json, provide a unique slug and run the content checks and build.
-
-The existing architecture will automatically handle:
-
-1. Content validation.
-2. Projects listing.
-3. Category availability.
-4. Featured homepage placement when enabled.
-5. Individual detail route generation.
-6. Project-specific metadata.
-   You will not need to create a separate React page for each new project.
-7. Updated JSON and validation architecture
-   The existing project schema already supported most Phase 8 requirements.
-
-Only one additional optional project field was needed.
-New project field
-Field Type Purpose
-databaseGithubUrl Optional HTTP(S) URL Separate database repository
-This field is currently used by EventHive.
-Current project data structure
-JSON field Purpose
-name Project name
-slug Unique route identifier
-category Project classification
-origin Academic, practice or other supported origin
-summary Short description
-description Detailed overview and implementation information
-technologies Technology names
-githubUrl Primary repository
-serverGithubUrl Server-side repository
-databaseGithubUrl Database repository
-liveUrl Live application URL
-apiUrl API endpoint
-image.src Project image location
-image.alt Meaningful image description
-featured Homepage featured status
-features Verified project features
-contributions Verified personal contributions
-Additional JSON file
-src/data/project-labels.json centralizes project interface text, including:
-
 - Page introduction
-- Category labels
-- Filtering labels
-- Featured label
-- View details
-- View all projects
-- Back to projects
-- Repository labels
-- Detail section headings
-- Empty-state text
-  TypeScript and Zod
-  The new repository field uses the existing optional URL validation pattern.
+- Responsive article grid
+- Article titles
+- Short excerpts
+- Optional publication dates
+- Optional reading times
+- Categories
+- Technology or topic tags
+- Featured article indicators
+- Cover image support
+- Existing image placeholders
+- Individual article links
+- Published-only content filtering
+- Empty-state handling
+- SEO metadata
+  Current public appearance
+  Because you have not supplied approved articles, the public Blog page displays an honest empty state.
+  No articles published yet.
 
-The implementation preserves:
+Visitors also receive an Explore projects link so they can continue browsing your portfolio.
 
-- Schema-derived TypeScript types
-- Unique slug validation
-- Lowercase slug conventions
-- HTTP(S) URL validation
-- Empty optional URL support
-- Existing content helpers
-- Strict TypeScript compatibility
-- Existing project records
-  No duplicated project interfaces or any types were introduced.
+No sample articles appear publicly.
 
-8. Homepage and navigation integration
-   Homepage improvements
-   The Featured Projects section now provides:
+Once you add approved articles through JSON and publish them, the listing will populate automatically after rebuilding.
+4.2 Individual article pages
+Route — /blog/[slug]
 
-- Individual View details links
-- Existing repository links
-- Existing live demo links
-- Featured project indicators
-- Technology badges
-- A View all projects link
-  The original homepage project anchor remains available.
-  Action Destination
-  Hero — View Projects #projects
-  Featured Zap Shift — View details /projects/zap-shift
-  Featured EventHive — View details /projects/eventhive
-  Featured CourseNest — View details /projects/coursenest
-  View all projects /projects
-  Updated shared navigation
-  Navigation item Destination
-  Home /
-  About /about
-  Skills /skills
-  Projects /projects
-  Experience /experience
-  Journey /journey
-  Contact #contact
-  The Projects navigation item remains visually active when visitors open individual project pages.
+The dynamic article implementation supports individual URLs generated from each published article's slug.
+Article section Behavior
+Title Required
+Excerpt Required
+Publication date Displayed when supplied
+Reading time Displayed when supplied
+Category Displayed when supplied
+Tags Displayed when available
+Featured indication Displayed when enabled
+Author Retrieved from existing profile data
+Cover image Displayed when supplied
+Image placeholder Used when a cover is unavailable
+Article body Rendered from validated paragraphs
+Back to blog Always available
+Related articles Displayed when relevant records exist
+Reading experience
+The individual article layout includes:
 
-Existing mobile menu behavior and theme controls have been preserved. 9. Files created and modified
+- A constrained reading width
+- Comfortable paragraph spacing
+- Increased line height
+- Responsive heading typography
+- Wrapping for long text
+- Existing dark and light theme colors
+- A clearly visible return link
+- Author navigation to the About page
+  Related articles
+  Related articles are selected when they share a category or at least one tag with the current article.
+
+The implementation excludes:
+
+- The current article
+- Draft articles
+- Unrelated articles
+  A maximum of three related articles is displayed. The entire section remains hidden when there are no relevant matches.
+
+5. Blog JSON architecture
+   5.1 New content file
+   File: src/data/blog.json
+
+The complete public content file currently contains an empty array.
+[]
+
+This is intentional. The architecture is complete and ready for approved content.
+5.2 Supported article structure
+Field Type Required Purpose
+slug String Yes Unique URL identifier
+title String Yes Article heading
+excerpt String Yes Short article introduction
+content String array Yes Article paragraphs
+publishedAt Date string No Actual publication date
+readingTime Positive integer No Reading time in minutes
+category String No Article category
+tags String array No Relevant article topics
+coverImage.src String No Image path or URL
+coverImage.alt String Conditional Description when an image is supplied
+featured Boolean No Featured article indicator
+status Enum Yes Draft or published
+A separate article ID was unnecessary because the validated slug already serves as the unique identifier.
+Content format decision
+I selected a simple array of plain-text paragraphs for Phase 9.
+
+This keeps content maintenance beginner-friendly and compatible with the existing JSON architecture.
+
+It also avoids introducing a Markdown parser or HTML rendering dependency.
+
+The current implementation supports ordinary long-form text. Rich Markdown features such as syntax-highlighted code blocks, tables and embedded HTML are outside this implementation.
+5.3 Publication management
+Two publication states are supported.
+Status Public listing Individual URL Homepage preview
+draft Hidden HTTP 404 Hidden
+published Visible Available Eligible
+How to add an article
+
+1. Open src/data/blog.json.
+2. Follow the documented example structure in README.md.
+3. Add your approved title, excerpt and article paragraphs.
+4. Provide a unique lowercase slug.
+5. Add any confirmed optional information.
+6. Keep the status as draft while preparing the article.
+7. Change the status to published when ready.
+8. Run the content validation and build commands.
+   How to unpublish an article
+   Change its status from published to draft and rebuild the website.
+
+The article will disappear from public pages while its content remains in the JSON file.
+
+Important: Draft content remains accessible to anyone who can read the source repository. Sensitive or confidential drafts should be kept outside a public repository.
+
+Publication dates do not automatically schedule publication. The status field controls visibility.
+5.4 Zod validation and TypeScript
+The existing validation architecture has been extended with two schemas and one inferred TypeScript type.
+Addition Purpose
+postSchema Validates an individual article
+blogSchema Validates the complete article collection
+Post TypeScript type inferred from the Zod schema
+getPublishedPosts() Returns published articles in date order
+getPostBySlug() Retrieves a published article by slug
+Validation coverage
+
+- Unique article slugs
+- Supported slug format
+- Nonempty titles
+- Nonempty excerpts
+- At least one article paragraph
+- Valid calendar dates
+- Positive integer reading times
+- Supported publication status
+- Valid HTTP(S) image URLs
+- Valid local image paths
+- Required alt text for supplied images
+- Empty optional image support
+  Data flow
+  #chatgpt-mermaid-_r_3nr_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_3nr_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3nr_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3nr_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_3nr_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_3nr_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_3nr_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_3nr_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_3nr_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_3nr_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nr_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nr_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_3nr_ p{margin:0;}#chatgpt-mermaid-_r_3nr_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_3nr_ .label text,#chatgpt-mermaid-_r_3nr_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ .node rect,#chatgpt-mermaid-_r_3nr_ .node circle,#chatgpt-mermaid-_r_3nr_ .node ellipse,#chatgpt-mermaid-_r_3nr_ .node polygon,#chatgpt-mermaid-_r_3nr_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ .rough-node .label text,#chatgpt-mermaid-_r_3nr_ .node .label text,#chatgpt-mermaid-_r_3nr_ .image-shape .label,#chatgpt-mermaid-_r_3nr_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_3nr_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ .rough-node .label,#chatgpt-mermaid-_r_3nr_ .node .label,#chatgpt-mermaid-_r_3nr_ .image-shape .label,#chatgpt-mermaid-_r_3nr_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_3nr_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_3nr_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nr_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nr_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_3nr_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3nr_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3nr_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3nr_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_3nr_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_3nr_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3nr_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_3nr_ .icon-shape,#chatgpt-mermaid-_r_3nr_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3nr_ .icon-shape p,#chatgpt-mermaid-_r_3nr_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_3nr_ .icon-shape .label rect,#chatgpt-mermaid-_r_3nr_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3nr_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_3nr_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_3nr_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_3nr_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_3nr_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_3nr_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_3nr_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_3nr_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_3nr_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nr_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_3nr_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3nr_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3nr_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3nr_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_3nr_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_3nr_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ .node rect,#chatgpt-mermaid-_r_3nr_ .node circle,#chatgpt-mermaid-_r_3nr_ .node ellipse,#chatgpt-mermaid-_r_3nr_ .node polygon,#chatgpt-mermaid-_r_3nr_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_3nr_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_3nr_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_3nr_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_3nr_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3nr_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}blog.jsonZod ValidationSchema-derived Post TypePublished Content HelpersBlog ListingLatest Homepage ArticlesDynamic Article RoutesPublished article found?Article DetailsCustom HTTP 404Article MetadataRelated Published ArticlesYesNo
+
+The new implementation continues to use the existing strict TypeScript configuration.
+
+No duplicate article interfaces or any types were introduced. 6. Resume page
+Route — /resume
+
+The Resume page is designed as a concise, recruiter-friendly representation of the verified portfolio information.
+
+It reads existing content from the same JSON sources used throughout the website.
+6.1 Professional introduction
+Field Displayed information
+Name Mirazul Islam
+Professional title Aspiring Software Engineer
+Location Bangladesh
+Email mirazul.dev@gmail.com
+GitHub Existing approved profile
+LinkedIn Existing approved profile
+Social links follow the visibility settings already defined in social-links.json.
+6.2 Professional experience
+The confirmed WebAppick experience has been preserved.
+Field Information
+Company WebAppick
+Position Software Developer (Front-End)
+Start September 2024
+End August 2025
+The existing responsibilities are displayed, covering:
+
+- Responsive React interfaces
+- Reusable component development
+- REST API integration
+- User interface improvements
+- Frontend consistency
+  No additional employment records or invented achievements have been introduced.
+  6.3 Technical skills
+  Skills remain grouped according to the existing classifications.
+  Category Classification
+  Frontend development Professional
+  Application development Projects
+  Backend learning Learning
+  This preserves the distinction between professional frontend experience and ongoing backend development practice.
+
+No unsupported percentages or proficiency scores have been added.
+6.4 Selected projects
+The Resume page automatically retrieves the three existing featured projects.
+Project Destination
+Zap Shift /projects/zap-shift
+EventHive /projects/eventhive
+CourseNest /projects/coursenest
+EventHive retains its course assignment classification.
+
+The project links allow recruiters to move directly from your resume to the relevant project details.
+6.5 Additional sections
+Section Current behavior
+Professional introduction Visible
+Contact information Visible
+Work experience Visible
+Technical skills Visible
+Selected projects Visible
+Current learning focus Visible
+Education Hidden until verified records exist
+PDF download Hidden until a PDF is supplied 7. Resume PDF download preparation
+No approved resume PDF was found in the workspace.
+
+Consequently, the Resume page currently has no download button.
+
+The conditional download functionality has been implemented and documented.
+How to add your real resume later
+Place your approved PDF at the following location.
+
+public/files/resume.pdf
+
+The corresponding public URL will be /files/resume.pdf.
+
+Then rebuild the application.
+npm run build
+
+The Resume page checks for a nonempty file at the configured location. When the file is present, the download control becomes available.
+PDF condition Download behavior
+File missing Hidden
+Empty file Hidden
+Nonempty file at the configured path Download link enabled
+No React component changes or additional JSON configuration are required.
+
+The file check verifies existence and size. It does not inspect the document's contents or establish that it is an authentic PDF. You should place only your approved public resume at that location.
+
+The actual PDF download remains untested because no approved document was available. 8. Homepage integration
+A reusable Latest Articles component has been implemented.
+
+Its appearance is conditional on published content.
+Published articles available Homepage behavior
+0 Entire section hidden
+1 One article displayed
+2 Two articles displayed
+3 Three articles displayed
+4 or more Latest three articles displayed
+A View all articles link directs visitors to /blog.
+
+The section is positioned after the Experience preview and before the Contact CTA.
+Current homepage section order
+
+1. Hero
+2. About preview
+3. Skills preview
+4. Featured projects
+5. Experience preview
+6. Latest Articles — currently hidden
+7. Contact CTA
+   The current homepage remains free of empty article cards or placeholder publications.
+8. Navigation updates
+   The shared navigation now contains nine destinations.
+   Navigation item Destination Status
+   Home / ✅ Available
+   About /about ✅ Available
+   Skills /skills ✅ Available
+   Projects /projects ✅ Available
+   Experience /experience ✅ Available
+   Journey /journey ✅ Available
+   Blog /blog ✅ New
+   Resume /resume ✅ New
+   Contact #contact ✅ Preserved
+   Navigation improvements
+
+- Added Blog and Resume links.
+- Preserved existing route names.
+- Adjusted desktop spacing to accommodate the additional destinations.
+- Preserved active navigation for nested routes.
+- Added scrolling support to the mobile dropdown on shorter screens.
+- Preserved keyboard interaction and Escape behavior.
+- Preserved the existing theme toggle.
+  The Blog navigation item remains active on individual article pages.
+
+The Contact destination continues to use the existing footer anchor. Phase 10 functionality has not been introduced. 10. Files created and modified
 Newly created files
 File Purpose
-src/app/projects/page.tsx Projects listing page
-src/app/projects/[slug]/page.tsx Dynamic project details and metadata
-src/components/projects/project-grid.tsx Interactive category filtering and responsive grid
-src/data/project-labels.json Centralized interface content
+src/app/blog/page.tsx Blog listing and empty state
+src/app/blog/[slug]/page.tsx Dynamic article pages and metadata
+src/app/resume/page.tsx Professional resume and conditional PDF download
+src/components/blog/articles.tsx Article cards, metadata and homepage preview
+src/data/blog.json Centralized article content
 Modified files
 File Changes
-src/components/projects/project-card.tsx Improved cards, featured status, categories, detail links and shared external links
-src/components/home/previews.tsx Added View all projects navigation
-src/components/layout/navigation.tsx Added nested-route active navigation
-src/data/navigation.json Changed Projects destination to /projects
-src/data/projects.json Added EventHive database repository
-src/lib/validations/index.ts Added optional database repository validation
-README.md Phase 8 documentation and roadmap
-Patch statistics
-Metric Count
-New files 4
-Modified files 7
-Total changed files 11
-Insertions 325
-Deletions 40
-Existing package files, global CSS tokens, font files, theme provider, About, Skills, Experience and Journey implementations were left unchanged. 10. SEO implementation
-Project-specific metadata uses the existing Next.js Metadata API.
-Implemented
+src/app/page.tsx Conditional homepage article preview
+src/components/layout/navigation.tsx Responsive navigation spacing and menu scrolling
+src/data/navigation.json Blog and Resume destinations
+src/data/pages.json Blog and Resume interface labels
+src/lib/data/index.ts Published article data helpers
+src/lib/validations/index.ts Blog and article validation schemas
+src/types/index.ts Schema-derived Post type
+tests/content.ts Additional blog validation tests
+README.md Phase 9 documentation and roadmap
+Existing foundations preserved
+No changes were required to:
 
-- Unique project titles
-- Project-specific descriptions
-- Open Graph titles
-- Open Graph descriptions
-- Open Graph website type
-- Static project parameter generation
-- Proper unknown-slug handling
-- Project listing metadata
-  Generated metadata examples
-  Project Page title
-  Zap Shift Zap Shift | Mirazul Islam
-  EventHive EventHive | Mirazul Islam
-  CourseNest CourseNest | Mirazul Islam
-  Backend-NestJS Backend-NestJS | Mirazul Islam
-  Descriptions are generated directly from the validated project summaries.
-  Intentionally deferred SEO information
-- Production canonical URLs
-- Production domain configuration
-- Project-specific Open Graph screenshots
-  A confirmed production domain and actual project screenshots have not been supplied. These fields remain omitted.
+- Package dependencies
+- Package lockfile
+- Global CSS tokens
+- Local font files
+- TypeScript configuration
+- Theme provider
+- Theme toggle
+- Project records
+- Existing project detail implementations
+- Professional experience records
+- Education records
+- Profile information
+- Existing skills data
+  All new public pages use Server Components.
 
-11. Design and accessibility
+11. SEO, design and accessibility
+    SEO implementation
+    Feature Blog Article Resume
+    Page title ✅ ✅ ✅
+    Description ✅ ✅ ✅
+    Open Graph title ✅ ✅ ✅
+    Open Graph description ✅ ✅ ✅
+    Article-specific metadata — ✅ —
+    Author information — ✅ —
+    Publication time when available — ✅ —
+    Unknown-slug handling — ✅ —
+    Canonical URLs remain omitted because the production domain has not been confirmed.
     Design consistency
-    Phase 8 continues the approved Phase 4–7 visual system.
-    Design element Implementation
-    Default appearance Existing dark-first visual direction
-    Light mode Existing theme system
-    Heading typography Space Grotesk
-    Body typography Inter
-    Accent colors Existing cyan and blue tokens
-    Project cards Existing card surfaces and borders
-    Technology badges Existing shared Tags component
-    Image placeholders Existing ImagePlaceholder component
-    Heading layout Existing PageIntro component
-    Mobile layout Single-column listing
-    Tablet and desktop Two-column listing
-    Detail layout Two columns from 1024px
-    The listing uses two columns on wider screens to give project descriptions, badges and repository links sufficient room.
-    Accessibility improvements
+    The existing visual system has been maintained.
 
-- One primary heading per page
-- Appropriate heading levels for homepage and listing cards
-- Native links for navigation
-- Native buttons for category filtering
-- Visible keyboard focus
-- Accessible external-link labels
-- Active navigation states
-- aria-pressed for selected filters
-- Screen-reader filter result announcements
-- Responsive technology badge wrapping
-- Reduced-motion support
-- Descriptive image alt-text support
-- Maintained 16:9 image placeholder ratios
-  No generated project screenshots or invented visual assets have been introduced.
+- Space Grotesk headings
+- Inter body typography
+- Cyan and blue accents
+- Semantic theme colors
+- Existing content container widths
+- Existing card surfaces and borders
+- Responsive typography
+- Subtle interactions
+- Existing image placeholder component
+- Existing theme preference behavior
+  The Resume page uses a two-column layout from 1024px and a stacked layout on smaller screens.
+  Accessibility improvements
+- Semantic article and section elements
+- Single primary heading per page
+- Appropriate article heading levels
+- Native links and buttons
+- Keyboard-accessible navigation
+- Visible focus indicators
+- Semantic publication dates
+- Descriptive alt-text validation
+- Reduced-motion compatibility
+- Responsive long-text wrapping
+- Scrollable mobile navigation
+  The implementation preserves the existing accessibility foundations. A formal WCAG or screen-reader audit was not performed.
 
 12. Actual testing and validation
-    All required commands were executed against the updated project.
     12.1 Required npm checks
+    All five requested commands were executed.
     Command Actual result
     npm run typecheck ✅ Passed
     npm run lint ✅ Passed
     npm run format:check ✅ Passed
     npm run test:content ✅ Passed
     npm run build ✅ Passed
-    The content validation confirmed four project records and three featured projects.
+    The formatting check was repeated after the final README update.
 
-The formatting check was repeated successfully after the documentation update.
-12.2 Production build
-The production build generated all expected routes.
+Existing content tests continued to confirm four project records and three featured projects.
+12.2 Additional blog validation tests
+Additional tests were included in the existing content test suite.
+Validation case Result
+Valid draft structure accepted ✅ Passed
+Duplicate slugs rejected ✅ Passed
+Invalid slug rejected ✅ Passed
+Unsupported publication status rejected ✅ Passed
+Empty title rejected ✅ Passed
+Invalid calendar date rejected ✅ Passed
+Empty content array rejected ✅ Passed
+Invalid reading time rejected ✅ Passed
+Unsafe image URL rejected ✅ Passed
+Missing alt text for supplied image rejected ✅ Passed
+Unknown article lookup ✅ Passed
+12.3 Production build
+The production build successfully generated the available portfolio routes.
 Route Build result
 / ✅ Static
 /about ✅ Static
@@ -408,196 +470,199 @@ Route Build result
 /experience ✅ Static
 /journey ✅ Static
 /projects ✅ Static
-/projects/zap-shift ✅ Statically generated
-/projects/eventhive ✅ Statically generated
-/projects/coursenest ✅ Statically generated
-/projects/backend-nestjs ✅ Statically generated
+/projects/zap-shift ✅ Generated
+/projects/eventhive ✅ Generated
+/projects/coursenest ✅ Generated
+/projects/backend-nestjs ✅ Generated
+/blog ✅ Static
+/blog/[slug] ✅ Dynamic template registered
+/resume ✅ Static
 /\_not-found ✅ Static
-12.3 Responsive browser testing
-Actual Chromium automation was executed against the production build.
+There are currently zero public article detail records. The dynamic article template is ready to generate them when approved posts are supplied.
+12.4 Responsive testing — actual portfolio
+Production Chromium browser automation was performed against the real portfolio content.
 
 Each cell represents testing in both dark and light themes.
-Viewport Projects Zap Shift EventHive CourseNest Backend-NestJS
+Viewport Blog empty state Resume
+320px ✅ Passed ✅ Passed
+375px ✅ Passed ✅ Passed
+768px ✅ Passed ✅ Passed
+1024px ✅ Passed ✅ Passed
+1440px ✅ Passed ✅ Passed
+20 of 20 combinations passed.
+
+No horizontal document overflow was detected.
+12.5 Responsive testing — isolated article build
+Since there were no approved articles, I created a separate temporary testing copy containing four article test records and one draft record.
+
+These records were used exclusively to exercise the implementation. They are absent from the portfolio workspace and delivery patch.
+Viewport Populated listing Article 1 Article 2 Article 3 Article 4
 320px ✅ ✅ ✅ ✅ ✅
 375px ✅ ✅ ✅ ✅ ✅
 768px ✅ ✅ ✅ ✅ ✅
 1024px ✅ ✅ ✅ ✅ ✅
 1440px ✅ ✅ ✅ ✅ ✅
-Total: 50 of 50 page, viewport and theme combinations passed.
+Both themes were tested at every width.
 
-The tests checked document overflow, interactive element boundaries, placeholder aspect ratios, headings, reduced-motion styles, project links and theme state.
-12.4 Functional browser testing
+50 of 50 isolated article combinations passed.
+Combined browser results
+Testing environment Passed
+Actual portfolio 20/20
+Isolated article testing 50/50
+Total 70/70
+12.6 Functional browser testing
 Test Actual result
-Projects listing returns HTTP 200 ✅ Passed
-All four project detail routes return HTTP 200 ✅ Passed
-All four project names match JSON ✅ Passed
-Homepage featured project links ✅ Passed
-Homepage View all projects link ✅ Passed
-Back to projects navigation ✅ Passed
-Desktop Projects navigation ✅ Passed
-Mobile Projects navigation ✅ Passed
-Mobile menu keyboard opening and closing ✅ Passed
-Nested Projects active state ✅ Passed
-Dark/light theme switching ✅ Passed
-Theme retained during subsequent page loads ✅ Passed
-Keyboard category filtering ✅ Passed
-Visible keyboard focus ✅ Passed
-Technology badge boundaries ✅ Passed
-Placeholder aspect ratios ✅ Passed
+Blog page loads ✅ HTTP 200
+Resume page loads ✅ HTTP 200
+Unknown blog slug ✅ HTTP 404
+Draft article slug in isolated build ✅ HTTP 404
+Four isolated published article routes ✅ HTTP 200
+Honest empty Blog state ✅ Passed
+Homepage article section hidden without posts ✅ Passed
+Latest three published articles selected ✅ Passed
+Article publication ordering ✅ Passed
+Related article selection ✅ Passed
+Draft exclusion ✅ Passed
+Missing PDF download control hidden ✅ Passed
+Resume displays WebAppick ✅ Passed
+Resume project destinations ✅ Passed
+Desktop navigation ✅ Passed
+Mobile navigation ✅ Passed
+Escape-key menu dismissal ✅ Passed
+Active navigation states ✅ Passed
+Theme switching ✅ Passed
+Theme retained across page navigation ✅ Passed
+Keyboard focus ✅ Passed
 Reduced-motion styles ✅ Passed
-Project-specific metadata ✅ Passed
-Open Graph metadata ✅ Passed
-Unknown project slug ✅ HTTP 404
-Custom 404 heading ✅ Passed
-Unexpected browser console errors ✅ None detected
+Primary heading count ✅ Passed
+Open Graph title and description ✅ Passed
+Internal page destinations ✅ Passed
+Unexpected console errors ✅ None detected
 Uncaught browser exceptions ✅ None detected
-12.5 Category filter testing
-Selected filter Expected Actual Result
-All projects 4 4 ✅ Passed
-Full-stack & backend 3 3 ✅ Passed
-Learning & practice 1 1 ✅ Passed
-The category filters were exercised using keyboard controls at mobile and desktop widths.
-12.6 External link testing
-All nine project-related HTTP destinations were requested directly.
-Project Destination HTTP status
-Zap Shift GitHub repository ✅ 200
-Zap Shift Live demo ✅ 200
-EventHive API repository ✅ 200
-EventHive Database repository ✅ 200
-EventHive API endpoint ✅ 200
-CourseNest Client repository ✅ 200
-CourseNest Server repository ✅ 200
-CourseNest Live demo ✅ 200
-Backend-NestJS GitHub repository ✅ 200
-Result: 9 of 9 destinations returned HTTP 200.
+External profile links
+Destination HTTP result
+GitHub ✅ 200
+LinkedIn ✅ 200
+These HTTP checks establish reachability at the time of testing.
 
-The rendered listing and detail page URLs were also compared against the JSON records.
+Email delivery, actual PDF downloads and real article cover images remain untested. 13. Incremental patch verification
+The Phase 9 patch was generated against the verified Phase 8 source tree.
 
-These checks establish URL reachability at the time of testing. They do not establish that every authentication flow, API operation or application feature inside the external projects works correctly. 13. Incremental Git patch verification
-The Phase 8 patch was generated against the actual Phase 7 workspace baseline.
-
-I saved the baseline before making changes and subsequently tested the completed patch against a clean copy.
+I captured the original source tree before making changes, then applied the generated patch to an independently reconstructed clean copy.
 Verification step Result
-Captured original Phase 7 file tree ✅ Passed
+Verified workspace against saved Phase 8 tree ✅ Passed
+Captured clean Phase 8 baseline ✅ Passed
 Generated incremental Git diff ✅ Passed
-Included all 11 changed files ✅ Passed
-Reconstructed clean Phase 7 baseline ✅ Passed
-Verified original baseline tree ✅ Passed
+Included all 14 changed files ✅ Passed
+Git whitespace check ✅ Passed
+Reconstructed original Phase 8 source ✅ Passed
 Executed git apply --check ✅ Passed
-Applied Phase 8 patch ✅ Passed
-Compared resulting Git file tree with completed implementation ✅ Exact match
-This verifies that the supplied patch reproduces the implemented Phase 8 project from the inspected Phase 7 baseline.
+Applied patch to clean baseline ✅ Passed
+Compared resulting Git tree with completed implementation ✅ Exact match
+The patch reproduces the complete Phase 9 source from the inspected Phase 8 workspace.
 
-Download the verified patch: portfolio-phase8.patch
+Verified patch: portfolio-phase9.patch
 
-No GitHub push was performed. 14. Windows 10 and VS Code instructions
-If you want to review Phase 8 locally before the final ZIP delivery, follow these steps.
+No GitHub push or deployment was performed. 14. Windows 10 and VS Code instructions
+You can use these instructions if you want to review Phase 9 locally before the final ZIP delivery.
 Step 1 — Download the patch
-Save portfolio-phase8.patch in your Windows Downloads folder.
-Step 2 — Open the existing project
+Save portfolio-phase9.patch in your Windows Downloads folder.
+Step 2 — Open the project
 
 1. Open VS Code.
 2. Select File → Open Folder.
-3. Select your existing Phase 7 portfolio folder.
+3. Open your existing Phase 8 portfolio directory.
 4. Select Terminal → New Terminal.
 5. Choose Command Prompt (CMD).
-   Make sure the current directory contains package.json.
-   Step 3 — Check compatibility
+   The terminal should be inside the directory containing package.json.
+   Step 3 — Check your Git state and README casing
    git status
-   git apply --check "%USERPROFILE%\Downloads\portfolio-phase8.patch"
+   git ls-files | findstr /I "README"
+   dir /b README\*
 
-If the second command completes without reporting an error, the patch is compatible with your current files.
+The supplied patch uses README.md.
 
-If it reports a conflict, preserve your local changes and stop before applying the patch.
-Step 4 — Apply Phase 8
-git apply "%USERPROFILE%\Downloads\portfolio-phase8.patch"
+If your local Git repository tracks README.MD, preserve that filename and check patch compatibility before proceeding. Avoid creating an additional README with different capitalization.
+Step 4 — Verify patch compatibility
+git apply --check "%USERPROFILE%\Downloads\portfolio-phase9.patch"
+
+If the command finishes without an error, the patch is compatible with your working files.
+
+If it reports a conflict, stop before applying it and preserve your local changes.
+Step 5 — Apply the patch
+git apply "%USERPROFILE%\Downloads\portfolio-phase9.patch"
 git status
 
-The new files should now appear in VS Code.
-Step 5 — Install dependencies
-No application dependencies changed during Phase 8.
+Step 6 — Install dependencies when needed
+Phase 9 introduces no application dependency changes.
 
-If your dependencies are already installed, you can skip this step. For a clean installation, use Node.js 24 or newer and run:
+For a clean installation using Node.js 24 or newer, run:
 npm ci
 
-Step 6 — Run validation
+Step 7 — Run all validation checks
 npm run typecheck
 npm run lint
 npm run format:check
 npm run test:content
 npm run build
 
-Step 7 — Start the development server
+Step 8 — Start the development server
 npm run dev
 
-Step 8 — Review the new pages
-Page Local address
+Step 9 — Review the new pages
+Page Local URL
 Homepage http://localhost:3000
+Blog http://localhost:3000/blog
+Resume http://localhost:3000/resume
+Invalid article test http://localhost:3000/blog/invalid-article
 Projects http://localhost:3000/projects
-Zap Shift http://localhost:3000/projects/zap-shift
-EventHive http://localhost:3000/projects/eventhive
-CourseNest http://localhost:3000/projects/coursenest
-Backend-NestJS http://localhost:3000/projects/backend-nestjs
-Invalid project test http://localhost:3000/projects/invalid-project
-Press Ctrl+C in the terminal to stop the development server. 15. Known limitations and missing information
-The following items remain intentionally pending.
-Missing information Current handling
-Actual project screenshots Existing image placeholders
-Zap Shift personal contributions Hidden
-EventHive personal contributions Hidden
-CourseNest personal contributions Hidden
-Detailed technical challenges and solutions Limited to existing verified descriptions
-Zap Shift project origin Preserved as unconfirmed
-CourseNest project origin Preserved as unconfirmed
-EventHive frontend demo Hidden
-Backend-NestJS live deployment Hidden
-Production portfolio domain Canonical URLs omitted
-Project-specific Open Graph images Deferred
-Testing environment limitations
-The testing environment restricted automatic network interface discovery. I resolved this for production testing by explicitly binding the application to 127.0.0.1 on port 3088.
+Press Ctrl+C to stop the development server. 15. Updated README status
+The existing README.md has been updated in place.
 
-The installed Chromium launcher also lacked its browser executable. A temporary Chromium installation outside the portfolio directory was used for automation.
+The Phase 9 documentation includes:
 
-Neither workaround introduced application dependencies or changes to the project's deployment configuration.
-
-The following remain untested:
-
-- Physical mobile devices
-- Windows 10 execution on your own computer
-- Safari
-- Firefox
-- Formal screen-reader accessibility audit
-- Complete workflows inside third-party project demos
-
-16. Updated README
-    The README now includes:
-
-- Phase 8 implementation summary
-- Project listing architecture
-- Dynamic routing explanation
-- Project data structure
-- New database repository field
-- Reusable components
-- Category filtering behavior
-- SEO implementation
+- Blog architecture
+- Blog JSON field descriptions
+- Complete example article structure
+- Adding an article
+- Publishing and unpublishing articles
+- Draft visibility behavior
+- Article routing and metadata
+- Resume page structure
+- Adding the approved resume PDF
+- Navigation changes
 - Responsive behavior
-- Accessibility decisions
 - Validation results
-- Environment limitations
+- Known limitations
 - Windows CMD instructions
-- Updated 12-phase roadmap
-  Previous phase documentation has been preserved.
+- Updated roadmap
+  All previous phase documentation has been retained.
 
-Download: README-phase8.md
+The updated README is included in the delivery patch. No additional README file was created in the repository. 16. Known limitations and pending content
+Item Current status
+Approved blog articles Awaiting content
+Actual publication dates Awaiting content
+Article cover images Awaiting content
+Approved resume PDF Awaiting document
+Education information Awaiting verified records
+Production domain Awaiting confirmation
+Canonical metadata Deferred
+Markdown formatting Plain-text paragraphs currently supported
+Scheduled publishing Outside current scope
+Physical mobile-device testing Not performed
+Windows execution on your computer Not performed
+Firefox and Safari testing Not performed
+Formal WCAG audit Not performed
+The existing theme provider was preserved. As in the previous phases, it uses the visitor's system preference when there is no saved theme selection. Both dark and light appearances were tested.
 
-The updated documentation is also included in the patch under the original README.md filename. 17. Suggested Git commit
+The GitHub remote was not used as the patch baseline. The verified cumulative workspace served as the baseline. 17. Suggested Git commit
 After applying and reviewing the patch locally, you can create the commit.
-git add README.md src/app/projects src/components/home/previews.tsx src/components/layout/navigation.tsx src/components/projects src/data/navigation.json src/data/project-labels.json src/data/projects.json src/lib/validations/index.ts
+git add README.md src/app/blog src/app/resume src/app/page.tsx src/components/blog src/components/layout/navigation.tsx src/data/blog.json src/data/navigation.json src/data/pages.json src/lib/data/index.ts src/lib/validations/index.ts src/types/index.ts tests/content.ts
 
-git commit -m "feat: implement projects showcase and dynamic project pages"
+git commit -m "feat: add blog and resume pages"
 
 Recommended commit message
-feat: implement projects showcase and dynamic project pages
+feat: add blog and resume pages
 
 18. Updated 12-phase development roadmap
     Phase Scope Status
@@ -609,35 +674,39 @@ feat: implement projects showcase and dynamic project pages
     6 Homepage Implementation ✅ Completed
     7 About, Skills, Experience & Journey ✅ Completed
     8 Projects Showcase & Dynamic Details ✅ Completed
-    9 Scope pending your approval ⏳ Awaiting approval
-    10 Contact Form & Backend Planned
+    9 Blog & Resume Pages ✅ Completed
+    10 Contact Form & Backend ⏳ Awaiting approval
     11 Scope pending your approval Planned
     12 Final Verification & Complete Runnable ZIP Planned
-    Overall progress — 8 of 12 phases completed (66.7%).
+    Overall progress — 9 of 12 phases completed (75%).
 
-Four phases remain. Phase 9 and Phase 11 scopes have been left open for your instructions.
-Phase 8 final status
+Three phases remain.
+Phase 9 final status
 Deliverable Status
-Dedicated Projects page ✅ Completed
-Dynamic project detail pages ✅ Completed
-Reusable project cards ✅ Completed
-Category filtering ✅ Completed
-Verified project data preservation ✅ Completed
-EventHive database repository ✅ Added
-Homepage integration ✅ Completed
-Shared navigation integration ✅ Completed
-Project-specific SEO ✅ Completed
-Responsive and accessibility checks ✅ Passed within tested scope
-Required npm checks ✅ Passed
-External URL checks ✅ 9/9 passed
-Browser viewport checks ✅ 50/50 passed
-Incremental Git patch ✅ Generated and verified
-README update ✅ Completed
-Cumulative project state ✅ Preserved
+Blog listing page ✅ Completed
+Dynamic article pages ✅ Completed
+Blog JSON architecture ✅ Completed
+Zod validation ✅ Completed
+Schema-derived TypeScript type ✅ Completed
+Published and draft management ✅ Completed
+Conditional homepage article preview ✅ Completed
+Related article functionality ✅ Completed
+Professional resume page ✅ Completed
+Conditional PDF download preparation ✅ Completed
+Navigation integration ✅ Completed
+SEO implementation ✅ Completed
+Responsive testing ✅ 70/70 passed
+Required npm checks ✅ 5/5 passed
+Incremental patch ✅ Generated and verified
+Existing README updated ✅ Completed
+Duplicate README prevention ✅ Confirmed
+Cumulative project preservation ✅ Confirmed
 GitHub push Not performed
 Deployment Not performed
 Final ZIP Reserved for Phase 12
-Your Phase 8 deliverables
-Your final delivery requirement remains unchanged. Phase 12 will provide one complete runnable portfolio ZIP containing the cumulative implementation, configuration, dependencies manifest, lockfile, content files and documentation.
+Your Phase 9 deliverable
+Your final delivery requirement remains unchanged. Phase 12 will consolidate the complete portfolio implementation into one runnable ZIP, including the source code, JSON content, configuration files, package manifest, lockfile, documentation and setup instructions.
 
-Phase 8 is complete. I have stopped here and will wait for your approval before beginning Phase 9.
+You will not need to manually assemble the source files from individual phase reports.
+
+Phase 9 is complete. I have stopped here and will wait for your approval before beginning Phase 10.
