@@ -1,527 +1,614 @@
-Phase 10 of 12 — Completed ✅
-Contact Form & Backend
+Phase 11 of 12 — Completed ✅
+Final Polish, SEO, Accessibility & Performance Audit
 
-Phase 10 has been implemented and tested successfully. The portfolio now includes a responsive contact form, server-side validation, a Next.js API endpoint, Resend email integration, spam protection and automated backend tests.
+Phase 11 has been implemented, tested and independently verified against the cumulative Phase 10 workspace.
 
-All five existing project checks passed, along with the new contact test suite.
+The portfolio now has centralized SEO metadata, configurable canonical URLs, automatic sitemap generation, robots configuration, improved accessibility, reduced initial JavaScript loading and additional production-readiness safeguards.
 
-Important: The email delivery integration is implemented and tested using mocked provider responses. Real email delivery requires your private Resend API key and a verified sender domain. No real emails were sent during development or testing.
+All six required project commands passed. Browser testing covered all 12 existing public pages across the five requested viewport widths in both themes.
 
-1. Download Phase 10
+1. Phase 11 deliverables
    Deliverable Download
-   Complete incremental Git patch portfolio-phase10.patch
-   Updated README Included in the patch
-   Environment configuration template Included in the patch
-   Contact form and backend Included in the patch
-   Automated contact tests Included in the patch
-   You only need to download and apply the patch. All created and modified files are included.
-   Implementation summary
-   Item Result
-   New files 6
-   Modified files 6
-   Total changed files 12
-   Lines added 476
-   Lines removed 36
+   Complete incremental Git patch portfolio-phase11.patch
+   Updated README and audit report README-phase11.md
+   The patch includes all Phase 11 source changes and the updated canonical README.md.
+   Completion summary
+   Measurement Actual result
+   New files 3
+   Modified files 25
+   Total changed files 28
+   Lines added 307
+   Lines removed 101
    New application dependencies 0
-   Existing project checks 5/5 passed
+   Required project checks 6/6 passed
    Contact automated tests 11/11 passed
-   Responsive theme and viewport combinations 10/10 passed
+   Public pages tested 12
+   Responsive page and theme combinations 120/120 passed
+   External HTTP destinations checked 11/11 returned HTTP 200
+   Desktop automated accessibility scans 24
+   Initial homepage JavaScript reduction Approximately 14.9%
    Incremental patch verification ✅ Exact match
-   Real email delivery ⏳ Requires configuration
-   The cumulative project remains preserved for Phase 11 and the final Phase 12 ZIP.
-2. Existing project inspection
-   Before implementation, I inspected the actual project workspace, Git state, package configuration, previous documentation, source structure, contact-related components, shared UI, JSON data and validation architecture.
-   Previous implementation verification
-   Foundation Status
-   Phase 1 — Portfolio architecture ✅ Present
-   Phase 2 — Next.js and development tooling ✅ Present
-   Phase 3 — JSON architecture and Zod validation ✅ Present
-   Phase 4 — Design system and themes ✅ Present
-   Phase 5 — Global layout and navigation ✅ Present
-   Phase 6 — Homepage ✅ Present
-   Phase 7 — About, Skills, Experience and Journey ✅ Present
-   Phase 8 — Projects and dynamic details ✅ Present
-   Phase 9 — Blog architecture ✅ Present
-   Phase 9 — Resume page ✅ Present
-   Existing content validation ✅ Preserved
-   Previous documentation ✅ Preserved
-   All required previous-phase source files were available. No earlier implementation needed to be recreated.
-   README filename verification
-   Check Actual result
-   Existing root README README.md
-   Existing root README.MD Absent
-   Duplicate root README files None
-   Git-tracked README No tracked files in this workspace
-   Existing Git commits None in this workspace repository
-   Canonical workspace filename preserved ✅ Yes
-   Duplicate README created No
-   The existing README.md was updated in place.
+   Phase 12 has not been started. No final ZIP, GitHub push or deployment has been performed.
+2. Existing project and baseline verification
+   Before modifying the implementation, I inspected the actual cumulative workspace, including:
 
-As in Phase 9, an isolated Git index was used to capture the source baseline and generate the patch without changing the working repository's actual staging area.
-Contact integration inspection
-Existing feature Inspection result
-Homepage Contact CTA Present
-Hero Contact Me button Present
-Footer contact information Present
-Profile email Available
-GitHub and LinkedIn links Available
-Reusable Button component Available
-Zod Installed
-Resend SDK Not installed
-Resend configuration Not found
-Distributed rate limiter Not found
-Existing contact endpoint Not found
-The existing homepage contact section was the appropriate place to implement the form. 3. Contact form implementation
-3.1 Homepage integration
-Contact destination: /#connect
+- Git status and repository configuration
+- AGENTS.md
+- README.md and previous phase documentation
+- package.json and package-lock.json
+- Next.js routes and layouts
+- Shared components
+- Theme management
+- JSON content
+- Zod validation
+- Existing automated tests
+- Contact form and backend
+- Project and blog routing
+- Existing environment configuration
+  Previous phase verification
+  Phase Implementation Status
+  1 Portfolio architecture ✅ Preserved
+  2 Next.js and tooling ✅ Preserved
+  3 JSON architecture and validation ✅ Preserved
+  4 Design system and theme management ✅ Preserved
+  5 Global layout and navigation ✅ Preserved
+  6 Homepage ✅ Preserved
+  7 About, Skills, Experience and Journey ✅ Preserved
+  8 Projects and dynamic details ✅ Preserved
+  9 Blog and Resume ✅ Preserved
+  10 Contact Form and Backend ✅ Preserved
+  Independent Phase 10 verification
+  I also recovered the previously delivered Phase 10 patch from your saved files and used it to verify the baseline independently.
 
-The original homepage Contact CTA has been expanded into a complete contact section.
+The verification process included:
 
-There is no duplicate Contact page or additional homepage Contact section.
-Desktop layout
-The contact area uses two columns.
-Left column Right column
-Let’s connect heading Full name
-Existing professional invitation Email address
-Direct email address Subject
-GitHub link Message
-LinkedIn link Submit button and feedback
-Mobile layout
-The content stacks vertically.
+1. Capturing the existing cumulative Phase 10 source tree.
+2. Applying the Phase 10 patch in reverse to a separate clean copy.
+3. Confirming the resulting source tree matched the previous Phase 9 baseline.
+4. Reapplying the Phase 10 patch.
+5. Comparing the reconstructed source tree with the inspected workspace.
+   Result — Exact match.
 
-- Contact introduction
-- Direct email
-- Professional social links
-- Contact form
-- Submission feedback
-  The existing container, typography, cyan accents, card surfaces and theme variables are reused.
-  3.2 Form fields
-  Field Input type Required Maximum length
-  Full name Text Yes 100
-  Email address Email Yes 254
-  Subject Text Yes 150
-  Message Textarea Yes 4,000
-  Each field includes:
-- Visible labels
-- Required-field indicators
-- Appropriate input types
-- Maximum length information
-- Keyboard focus styles
-- Field-specific validation messages
-- Accessible error associations
-  The form uses the existing reusable Button component and Lucide React icons.
-  3.3 Submission behavior
-  The frontend handles the complete submission lifecycle.
-  State Behavior
-  Initial Form is available for input
-  Invalid input Field-specific errors are displayed
-  Validation failure Focus moves to the first invalid field
-  Sending Loading feedback appears
-  Request processing Repeated submissions are blocked
-  Provider acceptance Success feedback appears
-  Successful submission Form fields are cleared
-  Provider failure Error feedback appears
-  Missing configuration Direct email fallback is suggested
-  Network failure Entered information is preserved
-  Timeout Entered information is preserved
-  Successful submission message
-  Message accepted for delivery. Thank you for getting in touch.
+This establishes that Phase 11 was implemented against the cumulative Phase 10 source state.
+Important GitHub and README finding
+I verified that the GitHub repository and the cumulative development workspace have different README files.
+Location Actual filename
+Cumulative development workspace README.md
+GitHub main branch README.MD
+The GitHub README contains the previous Phase 10 report. The local workspace README contains the cumulative technical documentation.
 
-This message appears only when the backend returns HTTP 202 with the expected acceptance confirmation.
-Missing configuration message
-The form is currently unavailable. Please use the email link instead.
+The inspected workspace repository also has no tracked commits or configured remote.
 
-Submission failure message
-We couldn’t confirm your submission. Please try again later or email me directly.
+I preserved the existing workspace filename and updated README.md in place. No duplicate README file was introduced into the project.
+README review links
 
-The form never displays a success message merely because the visitor clicked the submit button. 4. Backend implementation
-API endpoint
-Method: POST
+- Existing GitHub README.MD
+- GitHub repository
+  The GitHub link still points to the existing remote documentation because you explicitly instructed me not to push changes.
 
-Endpoint: /api/contact
+Use the downloadable Phase 11 README above to review the latest implementation. 3. Actual issues identified and fixed
+The audit identified several concrete issues in the existing implementation.
+Issue identified Phase 11 improvement
+Several pages inherited generic root metadata Added page-specific metadata
+No shared SEO configuration Created centralized metadata helper
+Missing Twitter/X metadata Added consistent summary-card metadata
+No production site URL configuration Added optional SITE_URL
+Missing sitemap Implemented automatic sitemap generation
+Missing robots configuration Implemented robots.txt
+First visit followed the operating system theme Restored dark-first default
+Journey project names were plain text Linked them directly to project details
+Journey project CTA still used the homepage anchor Connected it to /projects
+Project filters relied primarily on color for selection Added an underline to the selected filter
+Project and article images used overly broad size hints Added layout-specific responsive image sizes
+Missing-image labels duplicated adjacent headings for assistive technology Made redundant placeholder content decorative
+Contact form loaded Zod immediately Deferred browser validation module until submission
+Contact validation focus could run while fields were disabled Corrected focus timing after rendering
+Contact status region disappeared when empty Kept the live status region available
+Contact section lacked a dedicated programmatic form name Associated it with the existing heading
+Missing professional experience could leave a broken homepage anchor Added conditional rendering and fallback navigation
+Empty About introduction paragraph could render blank Added an approved-content fallback
+README still described an early starter project Updated the overview and release instructions
+The established visual identity and approved professional information remain unchanged. 4. SEO improvements
+4.1 Centralized SEO architecture
+New file: src/lib/seo.ts
 
-Content type: application/json
+The shared SEO module handles:
 
-Implementation: Next.js App Router Route Handler
+- Page titles
+- Page descriptions
+- Open Graph titles
+- Open Graph descriptions
+- Open Graph website and article types
+- Twitter/X summary cards
+- Production origin validation
+- Conditional canonical URLs
+- Published article metadata
+  This removes repeated metadata construction from individual pages and makes future maintenance more consistent.
+  SEO data flow
+  #chatgpt-mermaid-_r_3h6_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_3h6_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3h6_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_3h6_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_3h6_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_3h6_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_3h6_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_3h6_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_3h6_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_3h6_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3h6_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3h6_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_3h6_ p{margin:0;}#chatgpt-mermaid-_r_3h6_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_3h6_ .label text,#chatgpt-mermaid-_r_3h6_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ .node rect,#chatgpt-mermaid-_r_3h6_ .node circle,#chatgpt-mermaid-_r_3h6_ .node ellipse,#chatgpt-mermaid-_r_3h6_ .node polygon,#chatgpt-mermaid-_r_3h6_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ .rough-node .label text,#chatgpt-mermaid-_r_3h6_ .node .label text,#chatgpt-mermaid-_r_3h6_ .image-shape .label,#chatgpt-mermaid-_r_3h6_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_3h6_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ .rough-node .label,#chatgpt-mermaid-_r_3h6_ .node .label,#chatgpt-mermaid-_r_3h6_ .image-shape .label,#chatgpt-mermaid-_r_3h6_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_3h6_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_3h6_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3h6_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3h6_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_3h6_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3h6_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3h6_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3h6_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_3h6_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_3h6_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_3h6_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_3h6_ .icon-shape,#chatgpt-mermaid-_r_3h6_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_3h6_ .icon-shape p,#chatgpt-mermaid-_r_3h6_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_3h6_ .icon-shape .label rect,#chatgpt-mermaid-_r_3h6_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_3h6_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_3h6_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_3h6_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_3h6_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_3h6_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_3h6_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_3h6_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_3h6_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_3h6_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3h6_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_3h6_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_3h6_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3h6_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_3h6_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_3h6_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_3h6_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ .node rect,#chatgpt-mermaid-_r_3h6_ .node circle,#chatgpt-mermaid-_r_3h6_ .node ellipse,#chatgpt-mermaid-_r_3h6_ .node polygon,#chatgpt-mermaid-_r_3h6_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_3h6_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_3h6_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_3h6_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_3h6_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_3h6_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Validated Portfolio JSONShared SEO HelperOptional SITE_URLPage Titles and DescriptionsOpen Graph MetadataTwitter/X MetadataConditional Canonical URLsNavigation JSONSitemap GeneratorApproved ProjectsPublished ArticlesRobots Configurationsitemap.xmlrobots.txt
 
-File: src/app/api/contact/route.ts
+  4.2 Page-specific metadata
+  Route Metadata coverage
+  / Professional name, title and tagline
+  /about Professional introduction
+  /skills Technical skills and usage context
+  /experience Professional frontend experience
+  /journey Learning journey and development progress
+  /projects Project showcase introduction
+  /projects/[slug] Individual project name and validated summary
+  /blog Blog introduction
+  /blog/[slug] Published article title and excerpt
+  /resume Professional resume overview
+  Unknown routes Custom 404 title and indexing restriction
+  The current 12 public pages passed the browser checks for unique titles and descriptions.
 
-The endpoint validates every request independently of the browser.
-Request body structure
-The following is an illustrative API request payload.
-{
-"name": "Visitor Name",
-"email": "visitor@example.com",
-"subject": "Project enquiry",
-"message": "I would like to discuss a web development project.",
-"website": ""
-}
+No new personal achievements, project features, publication dates or professional claims were invented.
+4.3 Production site URL
+A new optional environment variable has been added.
 
-The website field is an optional honeypot field. Legitimate submissions leave it empty.
-Request processing flow
-#chatgpt-mermaid-_r_1j4_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_1j4_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1j4_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1j4_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_1j4_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_1j4_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_1j4_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_1j4_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_1j4_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_1j4_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1j4_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1j4_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_1j4_ p{margin:0;}#chatgpt-mermaid-_r_1j4_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_1j4_ .label text,#chatgpt-mermaid-_r_1j4_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ .node rect,#chatgpt-mermaid-_r_1j4_ .node circle,#chatgpt-mermaid-_r_1j4_ .node ellipse,#chatgpt-mermaid-_r_1j4_ .node polygon,#chatgpt-mermaid-_r_1j4_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ .rough-node .label text,#chatgpt-mermaid-_r_1j4_ .node .label text,#chatgpt-mermaid-_r_1j4_ .image-shape .label,#chatgpt-mermaid-_r_1j4_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_1j4_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ .rough-node .label,#chatgpt-mermaid-_r_1j4_ .node .label,#chatgpt-mermaid-_r_1j4_ .image-shape .label,#chatgpt-mermaid-_r_1j4_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_1j4_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_1j4_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1j4_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1j4_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_1j4_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_1j4_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1j4_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1j4_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_1j4_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_1j4_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1j4_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_1j4_ .icon-shape,#chatgpt-mermaid-_r_1j4_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_1j4_ .icon-shape p,#chatgpt-mermaid-_r_1j4_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_1j4_ .icon-shape .label rect,#chatgpt-mermaid-_r_1j4_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1j4_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_1j4_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_1j4_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_1j4_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_1j4_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_1j4_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_1j4_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_1j4_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_1j4_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1j4_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_1j4_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1j4_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_1j4_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_1j4_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_1j4_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_1j4_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ .node rect,#chatgpt-mermaid-_r_1j4_ .node circle,#chatgpt-mermaid-_r_1j4_ .node ellipse,#chatgpt-mermaid-_r_1j4_ .node polygon,#chatgpt-mermaid-_r_1j4_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_1j4_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_1j4_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_1j4_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_1j4_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1j4_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Visitor completes contact formClient-side validationDisplay field errorsPOST /api/contactCheck content type and bodysizeParse JSONServer-side Zod validationSpam and honeypot checksSafe error responseCheck server configurationHTTP 503Resend Email APIHTTP 202HTTP 502Show confirmation and resetformPreserve entered informationInvalidValidRejectedAcceptedMissingConfiguredProvider accepts messageProvider failure
-
-4.1 HTTP response behavior
-HTTP status Response code Meaning
-202 accepted: true Resend accepted the message for delivery
-400 invalid_json Invalid or malformed JSON
-413 too_large Request exceeds 24 KiB
-415 json_required Unsupported content type
-422 invalid_fields Validation or honeypot rejection
-422 too_many_links Excessive link markers detected
-502 provider_error Email provider failure or unconfirmed response
-503 unavailable Missing or invalid server configuration
-Successful response
-{
-"accepted": true
-}
-
-Example validation failure
-{
-"error": "invalid_fields"
-}
-
-Example missing configuration response
-{
-"error": "unavailable"
-}
-
-The API does not return private credentials, raw Resend error responses, stack traces or submitted message contents. 5. Resend email integration
-5.1 Implementation decision
-Resend was not installed in the existing project.
-
-The integration uses the native server-side fetch API to communicate with the official Resend email endpoint.
-
-This avoids introducing another application dependency for a single email-sending operation.
-
-The email delivery logic is isolated in:
-
-src/lib/send-contact.ts
-
-It follows Resend's documented email API and supports the configured sender, recipient, plain-text content and visitor reply-to address. Resend
-Email composition
-Email property Source
-From CONTACT_FROM_EMAIL
-To CONTACT_TO_EMAIL
-Reply-To Validated visitor email
-Subject Portfolio prefix and validated visitor subject
-Body Visitor name, email, subject and message
-Format Plain text
-Provider timeout 10 seconds
-Browser timeout 15 seconds
-For example, when someone sends a message through your portfolio, you can use the Reply function in your mailbox to respond to the visitor's submitted email address.
-
-The visitor cannot override the configured sender or destination mailbox.
-Why plain-text email was selected
-
-- Avoids rendering visitor-provided HTML.
-- Prevents untrusted HTML from becoming executable email markup.
-- Preserves normal message paragraphs.
-- Keeps the integration easy to maintain.
-- Avoids an additional email-template dependency.
-  Delivery confirmation
-  The backend requires both:
-
-1. A successful HTTP response from Resend.
-2. A response containing a nonempty message ID.
-   A provider acceptance response confirms that Resend accepted the submission. It does not guarantee that the destination mailbox ultimately received it.
-
-Final delivery tracking would require additional provider-event handling, which is outside this phase. 6. Environment configuration
-New configuration file
 File: .env.example
-
-The complete file contains:
 RESEND_API_KEY=
 CONTACT_FROM_EMAIL=
 CONTACT_TO_EMAIL=mirazul.dev@gmail.com
+SITE_URL=
 
-No real API key has been included.
-Environment variable purposes
-Variable Required Purpose
-RESEND_API_KEY Yes Private Resend sending credential
-CONTACT_FROM_EMAIL Yes Sender address belonging to your verified domain
-CONTACT_TO_EMAIL Yes Destination mailbox
-Your approved professional email has been preserved.
+SITE_URL should contain your confirmed public HTTPS origin when you are ready to deploy.
 
-Recipient: mirazul.dev@gmail.com
+It remains empty in the delivered project because your production domain has not been confirmed.
+Validation behavior
+The configuration rejects malformed or inappropriate values, including:
 
-None of these variables use the NEXT*PUBLIC* prefix.
+- Invalid URLs
+- Non-HTTPS URLs
+- Localhost addresses
+- Raw IPv4 addresses
+- URLs containing credentials
+- URLs containing additional paths
+- Query strings
+- URL fragments
+  The validation cannot verify ownership of a domain. You must configure a domain that you actually control.
+  Behavior before and after production configuration
+  SEO feature SITE_URL empty Valid production URL configured
+  Page titles Available Available
+  Page descriptions Available Available
+  Open Graph titles Available Available
+  Twitter/X cards Available Available
+  Canonical URLs Omitted Generated
+  Open Graph page URLs Omitted Generated
+  Sitemap entries Empty Generated
+  Sitemap reference in robots Omitted Generated
+  Search indexing noindex, follow Enabled for public pages
+  Important production decision: I added a noindex, follow safeguard when the production URL is missing. This reduces the chance of an unconfirmed preview being indexed.
 
-The existing .gitignore already excludes private environment files while permitting .env.example. No additional Git ignore changes were necessary. 7. How to configure real email delivery
-This is the remaining external configuration required for the contact form to send real messages.
+Before launching publicly, configure SITE_URL and rebuild the application. Otherwise, search engines will continue receiving the noindex instruction.
+4.4 Sitemap generation
+New file: src/app/sitemap.ts
 
-You can complete it when you are ready to activate email delivery.
-Step 1 — Create or access your Resend account
-Visit Resend.
+Route: /sitemap.xml
 
-Create an account or sign in.
-Step 2 — Verify your sending domain
-Open the Domains section in Resend and add a domain you control.
+The sitemap automatically reads:
 
-Follow the DNS verification instructions supplied by Resend, including the required SPF and DKIM records.
+- Existing public navigation routes
+- Existing validated project records
+- Published blog posts
+  It excludes:
+- Draft articles
+- Unpublished content
+- Contact API endpoints
+- Homepage anchor fragments
+- Unknown slugs
+- Error pages
+  Current production-ready sitemap inventory
+  Once a valid site URL is configured, the current content supports the following 12 URLs.
+  Number Route
+  1 /
+  2 /about
+  3 /skills
+  4 /projects
+  5 /experience
+  6 /journey
+  7 /blog
+  8 /resume
+  9 /projects/zap-shift
+  10 /projects/eventhive
+  11 /projects/coursenest
+  12 /projects/backend-nestjs
+  Future approved projects and published articles will be included automatically after rebuilding.
 
-Resend requires a verified sending domain for this configuration. Resend
+No artificial modification dates or publication dates have been added.
+Sitemap testing
+Two configurations were tested.
+Configuration Result
+Actual portfolio without a production domain ✅ Empty sitemap with no invented URLs
+Isolated build with a reserved test origin ✅ Correct absolute URL generation
+Published test article ✅ Included
+Draft test article ✅ Excluded
+Duplicate URLs ✅ None detected
+API and anchor URLs ✅ Excluded
+The reserved test origin existed only in the isolated testing environment.
+4.5 Robots configuration
+New file: src/app/robots.ts
 
-Official documentation: Resend domain verification
+Route: /robots.txt
 
-No domain has been invented or configured on your behalf.
-Step 3 — Create an API key
-Create a Resend API key with sending permissions, scoped to your sending domain where available.
+The configuration:
 
-Keep the credential private.
+- Allows crawling of normal public routes.
+- Excludes /api/ from crawling.
+- Includes the sitemap reference when SITE_URL is configured.
+  The route was successfully generated and tested in both configuration scenarios.
 
-You do not need to share your API key in this conversation.
-Step 4 — Create .env.local
-Open your portfolio folder in VS Code and run the following command in Windows CMD.
-if not exist .env.local copy .env.example .env.local
+Robots directives are crawling instructions. They do not provide authentication or protect private resources.
+4.6 Dynamic article and project metadata
+Project detail pages continue to use their verified project names and summaries.
 
-Open the file.
-code .env.local
+Published article pages continue to use their own:
 
-Enter your:
+- Title
+- Excerpt
+- Author
+- Publication date, when supplied
+- Article-specific Open Graph metadata
+  Draft articles remain unavailable through the public article lookup.
 
-- Actual Resend API key
-- Verified sender email address
-- Approved recipient email address
-  Keep the recipient as mirazul.dev@gmail.com unless you intentionally decide to change it.
-  Step 5 — Restart the development server
-  npm run dev
+The actual blog.json remains empty.
 
-Visit http://localhost:3000/#connect.
+No fabricated blog content has been included in the delivered portfolio.
+4.7 Custom 404 handling
+The existing custom 404 now has an explicit metadata title and indexing restrictions.
 
-Once valid credentials and sender verification are in place, a real submission can be used to verify the entire delivery process.
-Vercel configuration for later deployment
-When you deploy the portfolio yourself:
+The following routes were tested.
+URL HTTP response
+/missing ✅ 404
+/projects/unknown ✅ 404
+/blog/unknown ✅ 404
+/blog/draft ✅ 404
+The browser checks also confirmed that the error pages did not receive canonical URLs. 5. Accessibility improvements
+5.1 Keyboard navigation
+The following interactions were exercised through Chromium browser automation.
+Interaction Result
+Tab navigation ✅ Passed
+Skip-to-content link ✅ Passed
+Focus on main content ✅ Passed
+Mobile menu opening ✅ Passed
+Escape-key dismissal ✅ Passed
+Focus restored to the menu trigger ✅ Passed
+Desktop navigation ✅ Passed
+Mobile navigation ✅ Passed
+Project category filtering ✅ Passed
+Contact navigation ✅ Passed
+First invalid contact field focus ✅ Passed
+Keyboard form submission ✅ Passed
+Visible form focus indicator ✅ Passed
+All nine primary navigation destinations were exercised through keyboard controls during the final interaction tests.
+5.2 Contact form accessibility
+A genuine focus-management issue was identified during the Phase 11 browser testing.
 
-1. Open the Vercel project.
-2. Open Settings → Environment Variables.
-3. Add the three server-side environment variables.
-4. Select the appropriate deployment environment.
-5. Create a new deployment after saving the configuration.
-   Vercel applies environment variable changes to subsequent deployments. Vercel Documentation
+After deferring the contact validation module, the initial implementation could attempt to focus an invalid field while the fieldset was still disabled.
 
-Official documentation: Vercel environment variables
+The browser test detected this failure.
 
-No deployment was performed during Phase 10. 8. Security and spam protection
-The implementation includes several complementary protections.
-8.1 Implemented protections
-Protection Implementation
-Server-side validation Shared strict Zod schema
-Required fields All four visitor fields
-Input normalization Leading and trailing whitespace removed
-Email validation Zod email validation
-Field length limits 100 / 254 / 150 / 4,000
-Maximum request size 24 KiB
-Streamed body size enforcement Implemented
-Content-type verification JSON required
-Invalid UTF-8 handling Implemented
-Unknown field rejection Strict object schema
-Honeypot Hidden website field
-Basic link-spam detection More than five URL markers rejected
-Header injection protection Single-line name and subject
-Unsafe control characters Rejected
-Email content safety Plain-text email
-Recipient override prevention Server-controlled recipient
-API key protection Server-side environment variable
-Duplicate browser submission Disabled controls and submission lock
-Provider request timeout 10 seconds
-Safe error responses Generic response codes
-Message storage No application database or persistence
-Sensitive message logging No application logging of submitted contents
-Request size protection
-The endpoint checks both the declared request length and the actual incoming body size.
+I corrected the behavior so that focus moves after React has committed the updated validation state and re-enabled the form.
 
-This ensures that the body-size restriction also applies when a client omits the Content-Length header.
-Honeypot protection
-A hidden field is included in the form.
+The corrected implementation was rebuilt and tested again.
 
-If an automated submission populates that field, server-side validation rejects the request before contacting Resend.
-Spam protection limitations
-These measures provide baseline protection against common automated submissions.
+Additional improvements include:
 
-They do not guarantee protection against determined bots or distributed abuse.
-8.2 Production rate limiting
-No reliable distributed rate-limiting service was already configured in the project.
+- Accessible form name
+- Existing visible field labels preserved
+- Persistent live status region
+- Existing required-field indicators preserved
+- Existing field-specific error associations preserved
+- Programmatic focus support on the contact section
+- Better alignment of the social links within the contact panel
+  Both mocked failure and success flows passed after the correction.
+  5.3 Color contrast audit
+  The existing semantic color tokens were evaluated mathematically across the main background, secondary background and card surfaces.
+  Dark theme
+  Text or control token Main background Card Secondary surface
+  Primary text 17.74:1 15.77:1 16.81:1
+  Secondary text 10.77:1 9.57:1 10.20:1
+  Cyan accent 10.76:1 9.56:1 10.19:1
+  Control border 5.09:1 4.53:1 4.83:1
+  Light theme
+  Text or control token Main background Card Secondary surface
+  Primary text 17.06:1 17.85:1 15.99:1
+  Secondary text 7.24:1 7.58:1 6.79:1
+  Cyan accent 5.12:1 5.36:1 4.80:1
+  Control border 3.83:1 4.01:1 3.59:1
+  The existing palette provided sufficient contrast for the evaluated text combinations, so a color redesign was unnecessary.
 
-I did not introduce a database, Redis instance or an unnecessary external service.
+The lowest calculated text-token contrast was:
 
-I also did not add an in-memory limiter and present it as reliable production protection.
+- Dark theme — 9.56:1
+- Light theme — 4.80:1
+  These calculations cover the evaluated token combinations. They do not independently establish compliance for every possible rendered state.
+  5.4 Automated accessibility testing
+  I ran automated axe-core checks against all 12 public pages at 1440px in dark and light themes.
 
-For public production use, the recommended additional protection is a managed edge or distributed rate limit targeting:
+The selected rule groups covered WCAG 2.0 and 2.1 Level A and AA automated checks.
+Measurement Result
+Public pages scanned 12
+Themes scanned 2
+Total desktop scans 24
+Reported violations in selected automated checks 0
+The accessibility testing tools were installed in an isolated temporary directory. They were not added to the portfolio's application dependencies.
 
-POST /api/contact
+This is not a formal WCAG certification. Manual screen-reader testing and a comprehensive accessibility audit remain outstanding. 6. Performance improvements
+6.1 Reduced initial JavaScript loading
+The performance audit found that the homepage previously loaded the Zod validation library immediately because the contact form imported its schema during initial rendering.
 
-Possible approaches include:
+Visitors who never interacted with the contact form were still loading that validation code.
 
-- Vercel Firewall rate-limiting rules
-- A managed distributed rate-limiting service
-- Bot verification if abuse becomes a persistent problem
-- Resend usage and quota monitoring
-  The limitation and recommended production approach are documented in the README.
-  8.3 Privacy
-  The portfolio application does not permanently store visitor messages.
+The Phase 11 implementation now requests the browser-side validation module when a visitor first submits the form.
 
-The submitted information is processed by the contact endpoint and forwarded through Resend to the configured mailbox.
+Server-side validation remains active for every contact request.
+Actual build measurements
+Measurement Phase 10 baseline Phase 11
+Initial homepage JavaScript files 9 8
+Referenced JavaScript file size 716,973 bytes 610,336 bytes
+Zod validation chunk loaded initially Yes No
+Measured reduction — 106,637 bytes, approximately 14.9%.
 
-Resend and the destination email service may retain messages according to their own policies. 9. Navigation and existing features
-Updated Contact navigation
-Previously, Contact navigation targeted the shared footer.
+These measurements represent the uncompressed JavaScript files referenced by the generated homepage HTML.
 
-The new contact form uses the existing homepage #connect section.
-Navigation element Destination
-Homepage Hero — Contact Me #connect
-Desktop navigation — Contact /#connect
-Mobile navigation — Contact /#connect
-Existing footer anchor #contact
-Direct email mailto:mirazul.dev@gmail.com
-The existing footer remains available, and its original anchor has been preserved.
-Existing portfolio functionality
-The following implementations remain in the project:
+They are not compressed network-transfer measurements, Lighthouse results or real-user performance scores.
 
-- Homepage
-- About page
-- Skills page
-- Experience page
-- Journey page
-- Projects listing
-- Dynamic project details
-- Project filtering
-- Blog architecture
-- Dynamic article template
-- Resume page
-- Theme management
-- Existing profile data
-- Existing project records
-- Existing SEO metadata
-  No Phase 11 functionality was introduced.
+The tradeoff is that the first contact submission now needs to load the validation module. The existing loading and error states handle that asynchronous operation.
+6.2 Server and Client Components
+The architecture continues to favor Server Components.
 
-10. Files created and modified
-    Newly created files
-    File Purpose
-    .env.example Safe environment configuration template
-    src/app/api/contact/route.ts Contact POST endpoint
-    src/components/home/contact-form.tsx Interactive contact form
-    src/data/contact.json Form labels, feedback and validation messages
-    src/lib/send-contact.ts Server-side Resend integration
-    src/lib/validations/contact.ts Shared contact schema and inferred TypeScript type
-    tests/contact.ts Mocked contact endpoint tests
-    Modified files
-    File Changes
-    README.md Phase 10 documentation and roadmap
-    package.json Added test:contact script
-    src/components/home/previews.tsx Expanded existing Contact CTA
-    src/data/navigation.json Updated Contact destination
-    tests/tsconfig.json Included contact test compilation
-    Final file count correction: The patch contains seven newly created files and five modified files, totaling 12 changed files.
-    Existing files preserved
-    No changes were necessary to:
+Client-side execution remains limited to functionality requiring actual browser interaction.
+Component area Rendering approach
+Main page content Server Components
+Project content Server Components
+Article content Server Components
+Resume content Server Components
+SEO generation Server-side
+Sitemap and robots Static generation
+Navigation interactions Client Component
+Theme switching Client Component
+Project filtering Client Component
+Contact form interaction Client Component
+Image error handling Client Component
+No additional client-side state library was introduced.
+6.3 Image optimization
+Previously, several image components used a general-purpose size hint that could request unnecessarily large images once screenshots were supplied.
 
-- package-lock.json
-- Main TypeScript configuration
-- Global CSS design tokens
-- Local font files
-- Theme provider
-- Theme toggle
-- Existing Button implementation
-- Profile JSON
-- Social-link JSON
-- Project data
-- Blog records
-- Resume implementation
+Responsive image size hints now reflect the actual layout of:
 
-11. Technical architecture
-    The contact implementation follows the existing Next.js and JSON-based architecture.
-    #chatgpt-mermaid-_r_1hu_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_1hu_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1hu_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1hu_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_1hu_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_1hu_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_1hu_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_1hu_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_1hu_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_1hu_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1hu_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1hu_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_1hu_ p{margin:0;}#chatgpt-mermaid-_r_1hu_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_1hu_ .label text,#chatgpt-mermaid-_r_1hu_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ .node rect,#chatgpt-mermaid-_r_1hu_ .node circle,#chatgpt-mermaid-_r_1hu_ .node ellipse,#chatgpt-mermaid-_r_1hu_ .node polygon,#chatgpt-mermaid-_r_1hu_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ .rough-node .label text,#chatgpt-mermaid-_r_1hu_ .node .label text,#chatgpt-mermaid-_r_1hu_ .image-shape .label,#chatgpt-mermaid-_r_1hu_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_1hu_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ .rough-node .label,#chatgpt-mermaid-_r_1hu_ .node .label,#chatgpt-mermaid-_r_1hu_ .image-shape .label,#chatgpt-mermaid-_r_1hu_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_1hu_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_1hu_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1hu_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1hu_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_1hu_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_1hu_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1hu_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1hu_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_1hu_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_1hu_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1hu_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_1hu_ .icon-shape,#chatgpt-mermaid-_r_1hu_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_1hu_ .icon-shape p,#chatgpt-mermaid-_r_1hu_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_1hu_ .icon-shape .label rect,#chatgpt-mermaid-_r_1hu_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1hu_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_1hu_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_1hu_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_1hu_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_1hu_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_1hu_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_1hu_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_1hu_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_1hu_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1hu_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_1hu_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1hu_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_1hu_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_1hu_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_1hu_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_1hu_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ .node rect,#chatgpt-mermaid-_r_1hu_ .node circle,#chatgpt-mermaid-_r_1hu_ .node ellipse,#chatgpt-mermaid-_r_1hu_ .node polygon,#chatgpt-mermaid-_r_1hu_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_1hu_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_1hu_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_1hu_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_1hu_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1hu_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Homepage Server ComponentExisting Contact CTAProfile and Social JSONContact Form ClientComponentContact JSON LabelsShared Zod SchemaPOST /api/contactRequest Size and Spam ChecksServer Email ModulePrivate Environment VariablesResend Email APIConfigured Recipient Mailbox
+- Homepage project cards
+- Projects listing cards
+- Project detail images
+- Article listing cards
+- Individual article cover images
+  The existing reserved aspect ratios remain in place to reduce layout movement when images are added.
 
-Architectural decisions
+Missing-image placeholder captions are treated as decorative where the adjacent heading already identifies the project or article.
 
-- Server Components remain the default.
-- Only the interactive contact form requires a new Client Component.
-- The existing Zod dependency handles validation.
-- Frontend and backend share the contact validation schema.
-- The email integration is separated from the request handler.
-- Environment variables are accessed by the server-side email module.
-- Personal contact information continues to come from existing JSON data.
-- No database, CMS or authentication system was introduced.
+Real screenshot loading performance remains untested because those assets have not yet been supplied.
+6.4 Fonts and assets
+The existing local variable fonts were preserved.
+Font asset Approximate local file size
+Space Grotesk 24 KiB
+Inter 48 KiB
+The project continues to use local font loading through Next.js.
 
-12. Actual testing and validation
-    12.1 Required project checks
-    All five requested project commands were executed.
-    Command Actual result
-    npm run typecheck ✅ Passed
-    npm run lint ✅ Passed
-    npm run format:check ✅ Passed
-    npm run test:content ✅ Passed
-    npm run build ✅ Passed
-    The formatting check was repeated successfully after the final documentation update.
+The existing visual identity and heading hierarchy were retained.
+6.5 Dependencies and animations
+The package manifest and lockfile were inspected.
 
-Existing content validation continued to report four projects and three featured projects.
-12.2 New contact test suite
-A new project command has been added.
-npm run test:contact
+No new application dependencies were introduced, and the existing package configuration was preserved.
 
-The automated tests use Node's built-in test runner and mocked HTTP delivery.
+The implementation continues to use restrained CSS transitions and the existing reduced-motion behavior.
 
-No testing framework dependency was added.
-Actual test output summary
-Test metric Result
+No additional animation library or performance framework was added. 7. Responsive design and visual consistency
+7.1 Design changes
+The established design system remains intact.
+Design element Phase 11 result
+Dark-first appearance ✅ Restored explicitly
+Light theme ✅ Preserved
+Cyan and blue accents ✅ Preserved
+Space Grotesk headings ✅ Preserved
+Inter body text ✅ Preserved
+Existing container widths ✅ Preserved
+Card appearance ✅ Preserved
+Responsive image frames ✅ Improved
+Filter selection indication ✅ Improved
+Contact alignment ✅ Improved
+Keyboard focus management ✅ Improved
+Reduced-motion behavior ✅ Preserved
+Theme behavior correction
+The previous provider used the operating system preference as the default theme.
+
+Your Phase 11 instructions explicitly request dark mode as the default.
+
+The updated behavior is:
+Scenario Result
+First visit with a dark operating system Dark
+First visit with a light operating system Dark
+Visitor selects light mode Light
+Visitor reloads after selecting light Light retained
+Visitor switches back to dark Dark
+Visitor revisits with a saved preference Saved preference retained
+The first-visit dark behavior was tested using a simulated light operating system.
+7.2 Responsive browser testing matrix
+Actual Chromium production-browser testing was performed across the requested viewport widths.
+
+Each cell represents testing in both dark and light themes.
+Page 320px 375px 768px 1024px 1440px
+Homepage ✅ ✅ ✅ ✅ ✅
+About ✅ ✅ ✅ ✅ ✅
+Skills ✅ ✅ ✅ ✅ ✅
+Experience ✅ ✅ ✅ ✅ ✅
+Journey ✅ ✅ ✅ ✅ ✅
+Projects ✅ ✅ ✅ ✅ ✅
+Zap Shift ✅ ✅ ✅ ✅ ✅
+EventHive ✅ ✅ ✅ ✅ ✅
+CourseNest ✅ ✅ ✅ ✅ ✅
+Backend-NestJS ✅ ✅ ✅ ✅ ✅
+Blog empty state ✅ ✅ ✅ ✅ ✅
+Resume ✅ ✅ ✅ ✅ ✅
+Total — 12 pages × 5 viewport widths × 2 themes = 120 successful combinations.
+
+The automated checks covered:
+
+- Horizontal document overflow
+- Navigation visibility at responsive breakpoints
+- Interactive control dimensions
+- Heading and card boundaries
+- Image loading where applicable
+- Theme state
+- Element sizing
+- Reduced-motion behavior
+  I also visually inspected representative screenshots of the 320px dark homepage and 1024px light Projects page.
+  Isolated article testing
+  Because the actual portfolio contains no published articles, an isolated test build used temporary records derived from existing approved About text.
+
+The isolated Blog listing and article layout were tested across the same five widths and two themes.
+Additional test Result
+Populated blog listing ✅ Passed
+Individual article layout ✅ Passed
+Article metadata ✅ Passed
+Draft exclusion ✅ Passed
+Published article sitemap inclusion ✅ Passed
+Draft article 404 ✅ Passed
+Configured canonical URLs ✅ Passed
+The temporary test records were excluded from the delivered source and patch. 8. Production-readiness audit
+8.1 Environment variables
+The final .env.example contains four environment variable names.
+Variable Purpose Current status
+RESEND_API_KEY Private email sending credential Requires configuration
+CONTACT_FROM_EMAIL Verified sender address Requires configuration
+CONTACT_TO_EMAIL Recipient mailbox Approved email prepared
+SITE_URL Production SEO origin Requires confirmed domain
+No private credentials have been included.
+Safe local behavior
+The portfolio can still be developed and browsed locally without real credentials.
+
+When email configuration is missing:
+
+- The contact endpoint returns HTTP 503.
+- No actual provider request is made.
+- The visitor receives configuration-unavailable feedback.
+- Direct email remains available.
+  When the production domain is missing:
+- The website renders normally.
+- Canonical URLs are omitted.
+- The sitemap contains no invented links.
+- Search indexing is intentionally restricted.
+  8.2 Secret exposure verification
+  The production build used a dummy credential marker exclusively for testing.
+
+The generated client static assets were searched for:
+
+- The dummy credential marker
+- RESEND_API_KEY
+- The Resend email endpoint
+  Check Result
+  Dummy private-key marker ✅ Absent
+  Private environment variable name ✅ Absent
+  Resend email endpoint ✅ Absent
+  Browser bundle scan ✅ Passed
+  No real API credential was used.
+  8.3 Internal and external links
+  The browser audit checked 136 distinct source-page and internal-destination combinations in the actual portfolio.
+
+No broken internal route or anchor was identified in those checks.
+External HTTP destinations
+Destination HTTP result
+GitHub profile ✅ 200
+LinkedIn profile ✅ 200
+Zap Shift repository ✅ 200
+Zap Shift live demo ✅ 200
+EventHive API repository ✅ 200
+EventHive database repository ✅ 200
+EventHive API endpoint ✅ 200
+CourseNest client repository ✅ 200
+CourseNest server repository ✅ 200
+CourseNest live demo ✅ 200
+Backend-NestJS repository ✅ 200
+11 of 11 external HTTP destinations returned HTTP 200.
+
+These checks confirm HTTP reachability at the time of testing. They do not verify every authentication flow, external application feature or repository permission.
+8.4 Empty content and edge cases
+Scenario Behavior
+No published blog articles Honest empty state
+Draft article requested directly HTTP 404
+Unknown article HTTP 404
+Unknown project HTTP 404
+No approved resume PDF Download control hidden
+Empty education records Education remains hidden
+Missing project screenshots Existing placeholders
+Missing article covers Existing placeholders
+Missing About preview paragraph Approved introduction fallback
+Empty experience collection Homepage experience preview omitted
+Missing Resend configuration HTTP 503
+Invalid site URL configuration Rejected
+Missing site URL No fabricated canonical URL
+Browser console results
+No unexpected browser console errors or warnings were recorded during the public-page audit.
+
+The final form interaction tests generated two expected HTTP 502 console entries because provider failures were deliberately simulated at mobile and desktop widths. 9. Actual automated testing results
+All required commands were executed again after the final source-code corrections.
+Command Actual result
+npm run typecheck ✅ Passed
+npm run lint ✅ Passed
+npm run format:check ✅ Passed
+npm run test:content ✅ Passed
+npm run test:contact ✅ Passed
+npm run build ✅ Passed
+The formatting check was repeated once more after the README update.
+9.1 Content tests
+The content checks continued to confirm:
+
+- Four approved projects
+- Three featured projects
+- Existing schema validation
+- Existing slug lookup behavior
+- Existing blog validation
+- Existing optional-content handling
+  Additional Phase 11 tests cover:
+- Empty production URL configuration
+- Valid HTTPS origin normalization
+- Rejection of invalid origin formats
+- Missing canonical behavior
+- Configured canonical generation
+- Sitemap URL uniqueness
+- Project sitemap inclusion
+- Published blog sitemap inclusion
+- Anchor and API exclusion
+  The content suite was run with both an unconfigured site URL and a reserved testing origin.
+
+Both runs passed.
+9.2 Contact automated tests
+Test metric Actual result
 Tests including subtests 11
 Passed 11
 Failed 0
 Cancelled 0
 Skipped 0
-Todo 0
-Validation and endpoint assertions
-The 11 reported tests include a parent test with additional assertions covering request and provider behavior.
-Test scenario Actual result
-Valid contact payload ✅ Passed
-Missing name ✅ Rejected
-Missing email ✅ Rejected
-Invalid email ✅ Rejected
-Missing subject ✅ Rejected
-Empty message ✅ Rejected
-Message exceeding 4,000 characters ✅ Rejected
-Populated honeypot ✅ Rejected
-Subject containing injected headers ✅ Rejected
-Excessive URL markers ✅ Rejected
-Unauthorized extra recipient field ✅ Rejected
-Invalid JSON ✅ HTTP 400
-Unsupported content type ✅ HTTP 415
-Oversized request body ✅ HTTP 413
-Missing Resend API key ✅ HTTP 503
-Missing sender configuration ✅ HTTP 503
-Missing recipient configuration ✅ HTTP 503
-Successful mocked provider response ✅ HTTP 202
-Mocked provider rejection ✅ HTTP 502
-Provider response missing message ID ✅ HTTP 502
-Mocked network exception ✅ HTTP 502
-Reply-To mapping ✅ Passed
-Configured destination mapping ✅ Passed
-Plain-text email construction ✅ Passed
-Provider error sanitization ✅ Passed
-The tests also verified that invalid requests do not call the email provider.
+The existing automated contact tests continue to use mocked provider behavior.
 
 No real email was sent.
-12.3 Client-side API key exposure check
-A production build was executed with a dummy API-key marker specifically for bundle inspection.
+9.3 Contact browser verification
+Complete interaction flows were tested at 320px and 1024px.
+Interaction 320px 1024px
+Contact navigation ✅ ✅
+Empty form validation ✅ ✅
+Four invalid-field indicators ✅ ✅
+Focus first invalid field ✅ ✅
+Visible keyboard focus ✅ ✅
+Mocked provider failure ✅ ✅
+Message preserved after failure ✅ ✅
+Mocked provider acceptance ✅ ✅
+Confirmation feedback ✅ ✅
+Form cleared after acceptance ✅ ✅
+The actual production endpoint was separately exercised without credentials and returned HTTP 503 as expected.
 
-The generated .next/static directory was searched for:
-
-- The dummy private-key marker
-- The RESEND_API_KEY variable name
-- The Resend email API endpoint
-  Check Result
-  Dummy key marker found in browser assets No
-  Private key variable name found No
-  Resend API endpoint found in browser assets No
-  Bundle scan result ✅ Passed
-  The actual scan completed with BUNDLE_CLEAN.
-
-This verifies the checked production browser assets for the tested build.
-12.4 Production build
-The production build completed successfully.
-
-The new endpoint appears as a dynamic server route.
+Real Resend delivery remains untested.
+9.4 Production build routes
+The final production build successfully retained the existing routes and added the two SEO routes.
 Route Build result
 / ✅ Static
 /about ✅ Static
@@ -529,163 +616,137 @@ Route Build result
 /experience ✅ Static
 /journey ✅ Static
 /projects ✅ Static
-/projects/[slug] ✅ Generated project pages
+/projects/[slug] ✅ Four generated pages
 /blog ✅ Static
-/blog/[slug] ✅ Article template retained
+/blog/[slug] ✅ Dynamic template retained
 /resume ✅ Static
-/api/contact ✅ Dynamic server endpoint
-/\_not-found ✅ Static
-The contact backend is available through the Next.js server runtime. 13. Responsive browser testing
-Actual Chromium browser automation was executed against the production application.
-13.1 Viewport and theme testing
-Viewport Dark theme Light theme Horizontal overflow
-320px ✅ Passed ✅ Passed None detected
-375px ✅ Passed ✅ Passed None detected
-768px ✅ Passed ✅ Passed None detected
-1024px ✅ Passed ✅ Passed None detected
-1440px ✅ Passed ✅ Passed None detected
-10 of 10 viewport and theme combinations passed.
-
-Each combination checked:
-
-- Contact navigation from the Resume page
-- Form visibility
-- Theme state
-- Input labels
-- Interactive control boundaries
-- Minimum control height
-- Horizontal document overflow
-- Reduced-motion styling
-  13.2 Interactive form testing
-  Complete submission flows were tested at 320px and 1440px using mocked responses.
-  Interaction Mobile Desktop
-  Empty submission validation ✅ ✅
-  Four invalid field indicators ✅ ✅
-  Focus first invalid input ✅ ✅
-  Visible keyboard focus ✅ ✅
-  Keyboard field navigation ✅ ✅
-  Keyboard submission ✅ ✅
-  Loading state ✅ ✅
-  Disabled submit button ✅ ✅
-  Repeated submission prevention ✅ ✅
-  Provider error feedback ✅ ✅
-  Preserved input after failure ✅ ✅
-  Mocked successful submission ✅ ✅
-  Confirmation feedback ✅ ✅
-  Reset after success ✅ ✅
-  Additional browser checks
-  Check Actual result
-  Real unconfigured API endpoint ✅ HTTP 503
-  Contact navigation from another page ✅ Passed
-  Mobile Contact navigation ✅ Passed
-  Desktop Contact navigation ✅ Passed
-  Theme switching ✅ Passed
-  Reduced-motion preference ✅ Passed
-  About page loads ✅ HTTP 200
-  Skills page loads ✅ HTTP 200
-  Experience page loads ✅ HTTP 200
-  Journey page loads ✅ HTTP 200
-  Projects page loads ✅ HTTP 200
-  EventHive detail page loads ✅ HTTP 200
-  Blog page loads ✅ HTTP 200
-  Resume page loads ✅ HTTP 200
-  Unexpected browser console errors ✅ None detected
-  Uncaught browser exceptions ✅ None detected
-  The deliberately simulated HTTP 502 response was expected during failure testing.
-
-Testing used Chromium viewport emulation. Physical mobile devices, Safari, Firefox and your own Windows installation remain untested. 14. Accessibility and design
-The existing visual identity has been preserved.
-Design element Implementation
-Heading font Space Grotesk
-Body font Inter
-Accent colors Existing cyan and blue palette
-Theme management Existing next-themes architecture
-Submit control Existing Button component
-Contact surface Existing card and border tokens
-Desktop form Responsive two-column contact section
-Mobile form Stacked layout
-Motion Existing reduced-motion-aware transitions
-Accessibility improvements
-
-- Explicit labels for all visible fields
-- Native input and textarea elements
-- Required-field attributes
-- Appropriate autocomplete values
-- Programmatic validation error associations
-- aria-invalid indicators
-- Status feedback through role="status"
-- Focus movement after invalid submission
-- Keyboard-accessible submission
-- Visible focus outlines
-- Disabled controls during processing
-- Direct email alternative
-  No formal WCAG or screen-reader audit was performed.
-
-15. Incremental Git patch verification
-    The Phase 10 patch was generated against the actual cumulative Phase 9 workspace captured before implementation.
-
-An independently reconstructed clean copy was then used to test the patch.
+/api/contact ✅ Dynamic endpoint
+/robots.txt ✅ Generated
+/sitemap.xml ✅ Generated
+/\_not-found ✅ Static 10. Files created and modified
+10.1 Newly created files
+File Purpose
+src/lib/seo.ts Shared metadata generation and production origin validation
+src/app/robots.ts Robots configuration
+src/app/sitemap.ts Automatic sitemap generation
+10.2 Modified application files
+File Changes
+src/app/layout.tsx Root metadata, indexing configuration and skip-link styling
+src/app/page.tsx Homepage metadata
+src/app/about/page.tsx About metadata
+src/app/skills/page.tsx Skills metadata
+src/app/experience/page.tsx Experience metadata
+src/app/journey/page.tsx Metadata and direct project links
+src/app/projects/page.tsx Shared SEO integration
+src/app/projects/[slug]/page.tsx Dynamic project metadata
+src/app/blog/page.tsx Blog metadata
+src/app/blog/[slug]/page.tsx Dynamic article metadata and image sizing
+src/app/resume/page.tsx Resume-specific metadata
+src/app/not-found.tsx Explicit 404 metadata
+10.3 Modified component files
+File Changes
+src/components/blog/articles.tsx Responsive article image sizing
+src/components/home/contact-form.tsx Deferred validation, error focus and status accessibility
+src/components/home/previews.tsx Empty content safeguards and Contact alignment
+src/components/projects/project-card.tsx Layout-specific image size hints
+src/components/projects/project-grid.tsx Non-color filter selection indication
+src/components/providers/theme-provider.tsx Explicit dark-first preference
+src/components/shared/image-placeholder.tsx Responsive sizing and decorative fallback accessibility
+10.4 Modified configuration, data and test files
+File Changes
+.env.example Added SITE_URL
+src/data/contact.json Centralized contact field limits
+src/data/pages.json Added SEO description content
+src/lib/validations/contact.ts Reused centralized contact limits
+tests/content.ts Added SEO configuration and sitemap tests
+README.md Updated overview, instructions, audit and roadmap
+Final file summary
+Metric Count
+Created 3
+Modified 25
+Total 28
+The original professional profile, project descriptions, work experience, learning milestones, blog records and education records were preserved. 11. Incremental Git patch verification
+The Phase 11 incremental patch was generated against the independently verified Phase 10 source tree.
+Verification process
 Verification step Result
-Captured original Phase 9 source tree ✅ Passed
-Preserved original Git staging state ✅ Passed
-Generated incremental Git diff ✅ Passed
-Included all 12 changed files ✅ Passed
-Git whitespace validation ✅ Passed
-Reconstructed original Phase 9 baseline ✅ Passed
-Verified baseline Git tree ✅ Passed
+Captured Phase 10 baseline ✅ Passed
+Reversed saved Phase 10 patch on separate copy ✅ Passed
+Matched prior Phase 9 source tree ✅ Passed
+Reapplied Phase 10 patch ✅ Passed
+Confirmed cumulative Phase 10 source ✅ Exact match
+Generated Phase 11 incremental diff ✅ Passed
+Included all 28 changed files ✅ Passed
+Git whitespace check ✅ Passed
+Reconstructed clean Phase 10 workspace ✅ Passed
 Executed git apply --check ✅ Passed
-Applied patch to clean baseline ✅ Passed
-Compared resulting tree with implemented project ✅ Exact match
-Private environment files included No
-Generated build directories included No
-Application dependencies included No
-Download the verified patch
-The patch includes the safe .env.example template and excludes private environment files.
+Applied Phase 11 patch ✅ Passed
+Compared resulting Git file tree ✅ Exact match
+Verified source tree identifiers
+Source state Git tree hash
+Phase 10 baseline 349053e99f0c3e9999d6922b8a84cf7ff3a88265
+Phase 11 completed a34fea88356561e073b4a44d53266a781f0d9dca
+These are verified Git tree identifiers from the isolated source snapshots.
+Patch exclusions
+The patch excludes:
 
-No GitHub push or external deployment was performed. 16. Windows 10 and VS Code instructions
-You can apply the patch if you want to test Phase 10 locally before the final Phase 12 ZIP.
+- node_modules
+- .next
+- Generated build output
+- Private environment files
+- Real credentials
+- Temporary browser tooling
+- Temporary article test records
+- Temporary test origins
+- Final ZIP files
+  Download
+  The patch is verified against the exact cumulative Phase 10 workspace. Compatibility with a separately maintained GitHub checkout depends on whether its source files and documentation match that baseline.
+
+12. Windows 10 and VS Code instructions
+    You may apply Phase 11 locally now if you want to review the changes before Phase 12.
+
+If you prefer to wait for the final complete ZIP, you do not need to manually assemble individual phase files.
 Step 1 — Download the patch
-Save portfolio-phase10.patch in your Windows Downloads folder.
+Save portfolio-phase11.patch in your Windows Downloads folder.
 Step 2 — Open the existing project
 
 1. Open VS Code.
 2. Select File → Open Folder.
-3. Open your existing Phase 9 portfolio folder.
+3. Open your existing cumulative Phase 10 portfolio directory.
 4. Select Terminal → New Terminal.
 5. Choose Command Prompt (CMD).
-   Make sure your terminal is inside the directory containing package.json.
-   Step 3 — Inspect your local Git state
+   Make sure the current directory contains package.json.
+   Step 3 — Check your current Git state
    git status
    git ls-files | findstr /I "README"
    dir /b README\*
 
-The patch uses your workspace's existing README.md filename.
+The supplied patch uses README.md.
 
-If your local repository has a differently capitalized README, preserve its existing filename and check patch compatibility before proceeding.
-Step 4 — Verify patch compatibility
-git apply --check "%USERPROFILE%\Downloads\portfolio-phase10.patch"
+Your GitHub repository currently uses README.MD. If your local project also contains that differently documented file, preserve your existing work and run the compatibility check before applying anything.
+Step 4 — Check patch compatibility
+git apply --check "%USERPROFILE%\Downloads\portfolio-phase11.patch"
 
-If no error appears, the patch is compatible with your existing files.
+If the command finishes without reporting an error, the patch is compatible with your current working files.
 
-If the command reports a conflict, preserve your local work and stop before applying the patch.
-Step 5 — Apply Phase 10
-git apply "%USERPROFILE%\Downloads\portfolio-phase10.patch"
+If it reports a conflict, stop before applying it. Avoid forcing the patch over existing changes.
+Step 5 — Apply Phase 11
+git apply "%USERPROFILE%\Downloads\portfolio-phase11.patch"
 git status
 
-Step 6 — Install dependencies if necessary
-No new application dependency was introduced.
-
-For a clean installation using Node.js 24 or newer:
+Step 6 — Install dependencies
+Use Node.js 24 or newer.
+node -v
+npm -v
 npm ci
 
-Step 7 — Prepare local environment variables
+Step 7 — Prepare environment variables
 if not exist .env.local copy .env.example .env.local
 code .env.local
 
-If you do not have Resend credentials yet, you can leave the private values empty.
+If you already have an .env.local file, retain its existing values and add SITE_URL when your production domain is confirmed.
 
-The rest of the portfolio will continue working, and real form submissions will return a configuration-unavailable response.
-Step 8 — Run all validation checks
+For local testing, you may leave the private credentials and production site URL empty.
+Step 8 — Run all verification commands
 npm run typecheck
 npm run lint
 npm run format:check
@@ -693,103 +754,107 @@ npm run test:content
 npm run test:contact
 npm run build
 
-The contact test suite uses mocked email responses and does not require a real Resend API key.
-Step 9 — Start the website
+Step 9 — Start development mode
 npm run dev
 
-Open the following addresses.
+Alternatively, after a successful production build:
+npm start
+
+Local review URLs
 Page Local URL
 Homepage http://localhost:3000
-Contact form http://localhost:3000/#connect
 About http://localhost:3000/about
+Skills http://localhost:3000/skills
+Experience http://localhost:3000/experience
+Journey http://localhost:3000/journey
 Projects http://localhost:3000/projects
 Blog http://localhost:3000/blog
 Resume http://localhost:3000/resume
-Press Ctrl+C to stop the development server. 17. Troubleshooting guide
-Problem Likely cause Recommended action
-Form reports unavailable Missing environment configuration Check all three environment variables
-HTTP 503 Missing or invalid configuration Correct .env.local and restart the server
-HTTP 502 Provider rejection or failed confirmation Check API key permissions, sender verification and Resend activity
-HTTP 422 Invalid fields or spam detection Review entered information and excessive links
-HTTP 413 Request too large Reduce the submitted content
-HTTP 415 Incorrect content type Send JSON
-Message accepted but absent from inbox Delivery delay, filtering or subsequent provider event Check Resend activity and the spam folder
-Environment changes have no effect locally Development server still running Restart the server
-Environment changes have no effect on Vercel Existing deployment uses previous configuration Create a new deployment
-Test suite fails after applying patch Local baseline or dependency mismatch Check Node version, run npm ci and review the reported error
-A timeout or lost provider response can leave delivery uncertain. Reviewing provider activity before retrying can help avoid duplicate emails. 18. Updated README
-The existing README.md now documents:
+Contact http://localhost:3000/#connect
+Robots http://localhost:3000/robots.txt
+Sitemap http://localhost:3000/sitemap.xml
+Custom 404 http://localhost:3000/missing
+Press Ctrl+C to stop the development server. 13. Remaining limitations and production requirements
+13.1 Required before public launch
+Requirement Current status
+Confirm production portfolio domain Pending
+Configure SITE_URL Pending
+Configure private Resend API key Pending
+Verify Resend sender domain Pending
+Configure CONTACT_FROM_EMAIL Pending
+Confirm actual email delivery Pending
+Configure production rate limiting Recommended before launch
+Apply production environment variables Pending
+Perform live deployment verification Pending
+The contact recipient remains configured in the environment template as mirazul.dev@gmail.com.
+13.2 Content still awaiting approved information
+Content Current handling
+Personal profile photograph No fabricated photograph
+Project screenshots Existing image placeholders
+Approved resume PDF Download hidden
+Blog articles Honest empty state
+Academic qualifications Hidden until supplied
+Programming Hero progress Unconfirmed details omitted
+Detailed personal project contributions Hidden where unavailable
+Production social sharing images Deferred
+These content limitations do not prevent the portfolio from running locally.
+13.3 Testing limitations
+The following have not been independently verified:
 
-- Phase 10 implementation
-- Contact form architecture
-- API endpoint behavior
-- Example request payload
-- Validation limits
-- HTTP response codes
-- Resend integration
-- Environment variable configuration
-- Local development instructions
-- Sender domain verification
-- Vercel environment configuration
-- Spam prevention
-- Rate-limiting limitations
-- Privacy considerations
-- Automated tests
-- Browser testing
-- Troubleshooting
-- Updated development roadmap
-  All previous phase documentation has been retained.
-
-The updated README is included in the incremental patch. 19. Known limitations and pending configuration
-Implemented and tested
-
-- Contact form interface
-- Client-side validation
-- Server-side validation
-- JSON request processing
-- Request body size enforcement
-- Honeypot rejection
-- Basic link-spam checks
-- Duplicate submission prevention
-- Mocked provider success and failure
-- Form preservation and reset behavior
-- Missing configuration handling
-- Production build
-- Responsive layouts
-- Theme compatibility
-- Client bundle inspection
-- Incremental patch application
-  Requires external credentials
-  Requirement Status
-  Resend account Awaiting your configuration
-  Verified sending domain Awaiting your configuration
-  Private Resend API key Awaiting your configuration
-  Configured sender address Awaiting your configuration
-  Recipient address ✅ Prepared
-  Vercel environment variables Deferred until deployment
-  Not yet tested or implemented
-- Real Resend email transmission
-- Actual inbox delivery
-- Real email reply workflow
-- Delivery-event webhooks
-- Distributed production rate limiting
-- Persistent request deduplication
-- Physical mobile devices
-- Windows 10 execution on your computer
+- Actual Windows 10 execution
+- Physical Android and iOS devices
 - Safari and Firefox
-- Formal accessibility audit
-  These limitations have been documented without presenting the mocked results as real delivery verification.
+- Manual screen-reader workflows
+- Formal WCAG compliance
+- Lighthouse performance scores
+- Real-world Core Web Vitals
+- Actual resume PDF downloads
+- Real project screenshot optimization
+- Live Resend email delivery
+- Production DNS and hosting behavior
+- Distributed rate-limiting behavior
+  The production build and Chromium tests establish a strong technical baseline for final verification. They do not establish every live production condition.
 
-20. Suggested Git commit
-    After applying and reviewing the patch locally, you can create the commit using the following commands.
-    git add .env.example README.md package.json src/app/api/contact src/components/home/contact-form.tsx src/components/home/previews.tsx src/data/contact.json src/data/navigation.json src/lib/send-contact.ts src/lib/validations/contact.ts tests/contact.ts tests/tsconfig.json
+14. Updated README
+    The existing canonical workspace README has been updated in place.
 
-git commit -m "feat: implement contact form and email integration"
+The documentation now includes:
 
+- Accurate project overview
+- Current technology stack
+- Updated folder structure
+- Windows installation instructions
+- Local development instructions
+- Production build commands
+- Existing contact configuration
+- SEO metadata architecture
+- Production site URL requirements
+- Sitemap behavior
+- Robots behavior
+- Accessibility improvements
+- Performance measurements
+- Automated test results
+- Browser verification
+- Production limitations
+- Patch instructions
+- Updated development roadmap
+  All previous useful phase documentation has been preserved.
+  Documentation links
+  View the existing GitHub README
+
+The downloadable README contains the new Phase 11 report. The GitHub version remains unchanged. 15. Suggested Git commit
+After applying and reviewing the patch locally, you can create the following commit.
+git add .env.example README.md src/app src/components src/data/contact.json src/data/pages.json src/lib/seo.ts src/lib/validations/contact.ts tests/content.ts
+
+git diff --cached --stat
+
+git commit -m "feat: polish portfolio for production readiness"
+
+Review the staged file list before committing, particularly if your local project contains unrelated changes.
 Recommended commit message
-feat: implement contact form and email integration
+feat: polish portfolio for production readiness
 
-The private .env.local file must remain outside the commit. 21. Updated 12-phase development roadmap
+No GitHub push was performed. 16. Updated 12-phase development roadmap
 Phase Scope Status
 1 Portfolio Analysis & Planning ✅ Completed
 2 Project Initialization & Tooling ✅ Completed
@@ -801,36 +866,44 @@ Phase Scope Status
 8 Projects Showcase & Dynamic Details ✅ Completed
 9 Blog & Resume Pages ✅ Completed
 10 Contact Form & Backend ✅ Completed
-11 Scope pending your approval ⏳ Pending approval
-12 Final verification and complete runnable ZIP Planned
-Overall development progress — 10 of 12 phases completed (83.3%).
+11 Final Polish, SEO, Accessibility & Performance Audit ✅ Completed
+12 Final Verification & Complete Runnable ZIP ⏳ Awaiting approval
+Overall development progress — 11 of 12 phases completed (91.7%).
 
-Two phases remain.
-Phase 10 final status
+Only the final verification and delivery phase remains.
+Phase 11 final status
 Deliverable Status
-Professional contact form ✅ Completed
-Existing homepage integration ✅ Completed
-Contact API endpoint ✅ Completed
-Shared Zod validation ✅ Completed
-Resend integration code ✅ Completed
-Environment template ✅ Completed
-Basic spam protection ✅ Completed
-Safe error handling ✅ Completed
-Loading and success states ✅ Completed
-Form preservation after failure ✅ Completed
-Existing project checks ✅ 5/5 passed
-Automated contact tests ✅ 11/11 passed
-Responsive browser combinations ✅ 10/10 passed
-API key bundle scan ✅ Passed
-README update ✅ Completed
+Existing cumulative project inspection ✅ Completed
+Phase 10 baseline verification ✅ Exact match
+Final UI polish ✅ Completed
+Explicit dark-first theme ✅ Completed
+Centralized metadata ✅ Completed
+Open Graph metadata ✅ Completed
+Twitter/X metadata ✅ Completed
+Configurable canonical URLs ✅ Completed
+Automatic sitemap ✅ Completed
+Robots configuration ✅ Completed
+Accessibility improvements ✅ Completed
+Automated desktop accessibility scans ✅ Completed
+Initial JavaScript reduction ✅ Measured at 14.9%
+Responsive browser testing ✅ 120/120 passed
+External HTTP link checks ✅ 11/11 returned 200
+Required project commands ✅ 6/6 passed
+Contact automated tests ✅ 11/11 passed
+Contact success and error browser flows ✅ Mocked tests passed
+Client secret exposure scan ✅ Passed
+Updated README ✅ Completed
 Incremental patch ✅ Generated and verified
-Real email delivery ⏳ Requires credentials and verification
+Production domain configuration ⏳ Requires confirmed domain
+Real email delivery ⏳ Requires credentials and testing
 GitHub push Not performed
 Deployment Not performed
-Final ZIP Reserved for Phase 12
-Your Phase 10 deliverable
-Your final delivery requirement remains unchanged. Phase 12 will provide one complete, runnable portfolio ZIP containing the cumulative source code, project data, configuration, environment template, package manifest, lockfile, tests and documentation.
+Final complete ZIP Reserved for Phase 12
+Your Phase 11 deliverables
+The cumulative portfolio workspace has been preserved for the final delivery phase.
 
-You will not need to manually assemble source files from the individual phase reports.
+Your original objective remains unchanged. Phase 12 will deliver one complete runnable portfolio ZIP containing the cumulative source code, JSON data, configuration, package lockfile, environment template, tests, documentation and local setup instructions.
 
-Phase 10 is complete. I have stopped here and will wait for your approval before beginning Phase 11.
+You will not need to manually assemble the previous phase implementations.
+
+Phase 11 is complete. I have stopped here and am waiting for your approval before beginning Phase 12 — Final Verification and Complete Runnable ZIP.
