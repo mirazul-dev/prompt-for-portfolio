@@ -1,88 +1,98 @@
-Phase 3 — JSON Architecture, TypeScript Types & Zod Validation
+Phase 4 — Design System & Theme Management
 Status: ✅ Successfully completed
 Project: Mirazul Islam — Personal Portfolio
-Current phase: Phase 3 of 12
+Current phase: Phase 4 of 12
 Next phase: Awaiting your approval
 
-The portfolio now has a centralized, type-safe content architecture with all eight JSON files, reusable TypeScript types, Zod validation schemas, data access helpers and automated content tests.
+The portfolio now has a reusable design system, functional theme switching, persistent theme preferences, locally hosted typography, responsive styling foundations and accessible UI components.
 
-All required checks passed successfully. The existing Phase 2 homepage and 404 page remain functional.
+All five required project checks passed. I also performed browser-based tests against the production build to verify theme switching, keyboard interaction, persistence, contrast and existing page functionality.
 
-No Phase 4 implementation has been started.
+The homepage remains a minimal placeholder. No Phase 5 implementation has been started.
 
-1. Download Phase 3 Project Update
-   This incremental patch contains the changes required to upgrade your existing Phase 2 project to Phase 3.
-   Property Details
-   Files created or modified 14
-   JSON content files 8
-   New dependencies 0
-   New npm test commands 1
-   Project records 4
-   Featured projects 3
-   Patch application verification ✅ Passed
-   Final ZIP Deferred to Phase 12
-   I verified the patch by applying it to a clean copy of the original Phase 2 project and comparing the resulting files with the completed Phase 3 project. They matched exactly.
+1. Download Phase 4 Project Update
+   This incremental Git patch upgrades your existing Phase 3 project to Phase 4.
 
-Repository access limitation: The connection to your GitHub repository failed certificate verification. I therefore used the existing local Phase 2 project as the implementation baseline. No changes have been pushed to GitHub.
+Property Details
+Files created or modified 14
+Reusable components 6
+Supported themes 2
+Semantic color tokens 10
+Locally hosted fonts 2
+New application dependencies 0
+Existing JSON files modified 0
+Package lockfile modified No
+Patch application verification ✅ Passed
+Final ZIP Deferred to Phase 12
+I verified the patch by applying it to a clean copy of the Phase 3 baseline and comparing the resulting files with the completed Phase 4 project. They matched exactly, including the binary font files.
 
-Instructions for applying the patch on Windows are provided in Section 11. 2. Initial Project Inspection
-Before modifying the project, I inspected the existing architecture and configuration.
+Repository limitation: GitHub certificate verification failed when I attempted to inspect the remote repository. I therefore continued from the existing local Phase 3 workspace. No changes were pushed to GitHub.
+
+Windows installation instructions are included in Section 12.
+
+2. Initial Project Inspection
+   Before modifying the project, I reviewed the existing architecture, installed packages, configuration files and implementation.
+
 File or directory Inspection result
-README.md Phase 2 documentation reviewed
-AGENTS.md Existing framework instructions reviewed
-package.json Dependencies and scripts verified
+README.md Phase 2 and Phase 3 documentation reviewed
+AGENTS.md Framework-specific instructions reviewed
+package.json Dependencies and npm scripts verified
 tsconfig.json Strict TypeScript and import aliases confirmed
-profile.json Existing authoritative information confirmed
-about.json Empty paragraphs
-skills.json Empty categories
-experience.json WebAppick employment confirmed
-education.json Empty array
-projects.json Empty array
-journey.json Empty milestones
-social-links.json Current professional URLs confirmed
-src/types/ No previous type implementation
-src/lib/ No previous data or validation implementation
-src/app/page.tsx Existing placeholder reviewed
-src/app/layout.tsx Existing metadata and layout reviewed
-src/app/not-found.tsx Existing 404 implementation reviewed
-2.1 Existing technology versions
-The installed dependencies were reused throughout this phase.
-Technology Installed version
-Node.js 24.24.0
-Next.js 16.5.3
-React 19.3.1
-TypeScript 6.0.3
-Tailwind CSS 4.3.5
-Zod 4.6.7
-ESLint 10.17.0
-Prettier 3.10.3
-No dependency reinstallation was necessary. The existing package lockfile remains unchanged. 3. Summary of Completed Work
-Task Status
-Inspect existing Phase 2 files ✅ Completed
-Preserve existing application configuration ✅ Completed
-Retain eight JSON files ✅ Completed
-Improve JSON content structures ✅ Completed
-Populate supported professional information ✅ Completed
-Separate professional and learning technologies ✅ Completed
-Add repository-supported projects ✅ Completed
-Create TypeScript types using z.infer ✅ Completed
-Create Zod validation schemas ✅ Completed
-Validate required fields ✅ Completed
-Validate optional and empty values ✅ Completed
-Validate email addresses and URLs ✅ Completed
-Validate date formats ✅ Completed
-Validate project slugs ✅ Completed
-Detect duplicate project slugs ✅ Completed
-Create centralized data helpers ✅ Completed
-Implement featured project filtering ✅ Completed
-Implement project lookup by slug ✅ Completed
-Connect existing homepage to validated data ✅ Completed
-Add automated content tests ✅ Completed
-Update README documentation ✅ Completed
-Update development roadmap ✅ Completed
-Verify production build ✅ Passed
-Verify Phase 2 functionality ✅ Passed 4. Final Folder Structure
-The project retains the approved Phase 2 foundation.
+next.config.ts Existing configuration preserved
+postcss.config.mjs Tailwind CSS 4 integration confirmed
+eslint.config.mjs Existing lint configuration preserved
+.prettierrc Existing formatting rules confirmed
+src/app/globals.css Original dark theme tokens reviewed
+src/app/layout.tsx Existing root layout reviewed
+src/app/page.tsx Minimal placeholder homepage confirmed
+src/app/not-found.tsx Existing custom 404 reviewed
+src/components/ No existing reusable components requiring replacement
+src/lib/data/ Phase 3 validated data access preserved
+src/data/ Eight existing JSON files preserved
+2.1 Dependency verification
+The following installed packages were confirmed before implementation.
+
+Package Installed version Phase 4 usage
+Next.js 16.5.3 App Router, fonts and image handling
+React 19.3.1 Component architecture
+TypeScript 6.0.3 Strict component types
+Tailwind CSS 4.3.5 CSS-first design system
+next-themes 0.4.6 Theme switching and persistence
+Lucide React 1.95.0 Theme and placeholder icons
+Motion 15.0.3 Already installed, unused in this phase
+Zod 4.6.7 Existing content validation
+No additional application dependencies or package reinstalls were required.
+
+3. Summary of Completed Work
+   Task Status
+   Inspect existing project architecture ✅ Completed
+   Preserve Phase 2 and Phase 3 functionality ✅ Completed
+   Establish semantic color tokens ✅ Completed
+   Preserve approved dark palette ✅ Completed
+   Create complementary light palette ✅ Completed
+   Configure Space Grotesk ✅ Completed
+   Configure Inter ✅ Completed
+   Configure responsive typography ✅ Completed
+   Configure theme provider ✅ Completed
+   Implement functional theme toggle ✅ Completed
+   Implement saved theme preferences ✅ Completed
+   Support system preference fallback ✅ Completed
+   Implement reusable Button ✅ Completed
+   Implement reusable Container ✅ Completed
+   Implement reusable SectionHeading ✅ Completed
+   Implement reusable ImagePlaceholder ✅ Completed
+   Configure focus indicators ✅ Completed
+   Configure reduced-motion behavior ✅ Completed
+   Verify text contrast ✅ Passed
+   Verify keyboard navigation ✅ Passed
+   Verify responsive foundations ✅ Passed
+   Update README ✅ Completed
+   Update development roadmap ✅ Completed
+   Run production build ✅ Passed
+   Verify incremental patch ✅ Passed
+4. Final Folder Structure
+   The following is the resulting Phase 4 structure.
+
 portfolio/
 │
 ├── public/
@@ -92,6 +102,12 @@ portfolio/
 │
 ├── src/
 │ ├── app/
+│ │ ├── fonts/
+│ │ │ ├── inter.woff2
+│ │ │ ├── inter-LICENSE.txt
+│ │ │ ├── space-grotesk.woff2
+│ │ │ └── space-grotesk-LICENSE.txt
+│ │ │
 │ │ ├── layout.tsx
 │ │ ├── page.tsx
 │ │ ├── globals.css
@@ -99,8 +115,18 @@ portfolio/
 │ │
 │ ├── components/
 │ │ ├── layout/
+│ │ │
+│ │ ├── providers/
+│ │ │ └── theme-provider.tsx
+│ │ │
 │ │ ├── shared/
+│ │ │ ├── container.tsx
+│ │ │ ├── section-heading.tsx
+│ │ │ └── image-placeholder.tsx
+│ │ │
 │ │ └── ui/
+│ │ ├── button.tsx
+│ │ └── theme-toggle.tsx
 │ │
 │ ├── data/
 │ │ ├── profile.json
@@ -139,484 +165,597 @@ portfolio/
 ├── postcss.config.mjs
 ├── tsconfig.json
 └── README.md
-Generated files, dependencies, build output and empty-directory markers are omitted from this diagram.
-4.1 New files
+Generated build files, dependencies and empty-directory markers are omitted.
+
+4.1 New implementation files
 File Responsibility
-src/lib/validations/index.ts All content validation schemas and validation error handling
-src/lib/data/index.ts Centralized JSON imports and reusable data helpers
-src/types/index.ts Reusable TypeScript types inferred from Zod
-tests/content.ts Automated content validation and helper tests
-tests/tsconfig.json TypeScript configuration for executing content tests
+theme-provider.tsx Global theme management
+theme-toggle.tsx Accessible theme switching
+button.tsx Reusable button variants
+container.tsx Consistent responsive content width
+section-heading.tsx Reusable section typography
+image-placeholder.tsx Responsive image handling and fallback
+inter.woff2 Local variable body font
+space-grotesk.woff2 Local variable heading font
+inter-LICENSE.txt Inter font license
+space-grotesk-LICENSE.txt Space Grotesk font license
 4.2 Modified files
 File Changes
-src/data/about.json Introduction, development journey, interests, strengths and goals
-src/data/skills.json Categorized skills with usage context
-src/data/experience.json Responsibilities and confirmed professional technology
-src/data/projects.json Four repository-supported projects
-src/data/journey.json Professional and learning milestones
-src/app/layout.tsx Uses validated profile data
-src/app/page.tsx Uses validated profile data
-package.json Added content testing command
-README.md Added Phase 3 documentation and roadmap
-The existing profile.json, education.json and social-links.json already had suitable content or empty states. They are now covered by the validation architecture without unnecessary modifications. 5. Implemented Content Architecture
-5.1 How everything works
-#chatgpt-mermaid-_r_2ri_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2ri_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ri_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ri_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_2ri_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2ri_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2ri_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2ri_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2ri_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2ri_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2ri_ p{margin:0;}#chatgpt-mermaid-_r_2ri_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2ri_ .label text,#chatgpt-mermaid-_r_2ri_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .node rect,#chatgpt-mermaid-_r_2ri_ .node circle,#chatgpt-mermaid-_r_2ri_ .node ellipse,#chatgpt-mermaid-_r_2ri_ .node polygon,#chatgpt-mermaid-_r_2ri_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .rough-node .label text,#chatgpt-mermaid-_r_2ri_ .node .label text,#chatgpt-mermaid-_r_2ri_ .image-shape .label,#chatgpt-mermaid-_r_2ri_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2ri_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .rough-node .label,#chatgpt-mermaid-_r_2ri_ .node .label,#chatgpt-mermaid-_r_2ri_ .image-shape .label,#chatgpt-mermaid-_r_2ri_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2ri_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2ri_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_2ri_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ri_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ri_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ri_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_2ri_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2ri_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ri_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2ri_ .icon-shape,#chatgpt-mermaid-_r_2ri_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ri_ .icon-shape p,#chatgpt-mermaid-_r_2ri_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_2ri_ .icon-shape .label rect,#chatgpt-mermaid-_r_2ri_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ri_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2ri_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2ri_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2ri_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2ri_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ri_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ri_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ri_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2ri_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2ri_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .node rect,#chatgpt-mermaid-_r_2ri_ .node circle,#chatgpt-mermaid-_r_2ri_ .node ellipse,#chatgpt-mermaid-_r_2ri_ .node polygon,#chatgpt-mermaid-_r_2ri_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2ri_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2ri_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2ri_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2ri_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ri_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Eight JSON filesZod validation schemasValid content?Typed data helpersFile and field errorInferred TypeScript typesExisting Server ComponentsFuture portfolio pagesAutomated content testsYesNo
-This structure separates the main responsibilities of the project.
-Layer Responsibility
-JSON Stores your actual portfolio information
-Zod Checks whether the information follows the expected structure
-TypeScript Helps developers use the validated information correctly
-Data helpers Retrieve and filter portfolio information
-React components Display the information
-Automated tests Check that important behaviors continue to work
-Simple example
-Suppose you change your professional email in profile.json.
+globals.css Semantic tokens, themes, responsive typography, focus and transitions
+layout.tsx Local fonts and theme provider integration
+page.tsx Minimal theme toggle for testing and visitor control
+README.md Phase 4 documentation and roadmap
+The existing 404 implementation, JSON files, validation schemas, package configuration and data helpers remain unchanged.
 
-The content architecture will:
+5. Complete Color System
+   5.1 Design direction
+   The implemented visual foundation follows the approved modern developer portfolio direction.
 
-1. Read the updated JSON.
-2. Validate the email address.
-3. Make the validated profile available through getProfile().
-4. Allow future components to display the updated email.
-   If the email address is invalid, validation reports the relevant file and field.
+Deep navy dark theme.
+Cool neutral light theme.
+Cyan primary accent.
+Blue supporting accent.
+High-contrast typography.
+Restrained borders.
+Minimal corner rounding.
+No decorative gradients.
+No unnecessary shadows.
+No glassmorphism or glowing effects.
+5.2 Semantic color tokens
+Token Dark theme Light theme Purpose
+--background #080D17 #F8FAFC Main page background
+--secondary #0D1422 #EEF3F8 Secondary surfaces
+--card #111B2B #FFFFFF Card backgrounds
+--foreground #F1F5F9 #0F172A Primary text
+--muted #B6C2D2 #475569 Supporting text
+--accent #22D3EE #0E7490 Primary accent
+--on-accent #080D17 #FFFFFF Text on filled accent buttons
+--brand #3B82F6 #1D4ED8 Supporting blue
+--border #29374A #D3DEE9 Decorative borders
+--control #73849B #718097 Interactive control outlines
+Additional token decisions
+Three practical distinctions have been introduced.
 
-You do not need to update individual components every time your personal information changes. 6. JSON Content Overview
-6.1 profile.json
-Your authoritative professional information remains unchanged.
+--on-accent
+
+Provides readable text inside filled buttons. Dark mode uses dark text against bright cyan, while light mode uses white text against deeper cyan.
+
+--border
+
+Provides subtle separation between future cards and sections.
+
+--control
+
+Provides stronger contrast for interactive controls, where visitors need to identify a button boundary.
+
+5.3 Implemented CSS variables
+The existing CSS-first Tailwind architecture has been preserved.
+
+:root {
+color-scheme: dark;
+
+--background: #080d17;
+--secondary: #0d1422;
+--card: #111b2b;
+
+--foreground: #f1f5f9;
+--muted: #b6c2d2;
+
+--accent: #22d3ee;
+--on-accent: #080d17;
+--brand: #3b82f6;
+
+--border: #29374a;
+--control: #73849b;
+}
+
+The light theme independently defines its own values.
+
+:root[data-theme="light"] {
+color-scheme: light;
+
+--background: #f8fafc;
+--secondary: #eef3f8;
+--card: #ffffff;
+
+--foreground: #0f172a;
+--muted: #475569;
+
+--accent: #0e7490;
+--on-accent: #ffffff;
+--brand: #1d4ed8;
+
+--border: #d3dee9;
+--control: #718097;
+}
+
+5.4 Tailwind utility classes
+Future components can use the following classes.
+
+Tailwind class Usage
+bg-background Main page background
+bg-secondary Secondary surface
+bg-card Card surface
+text-foreground Primary text
+text-muted Supporting text
+text-accent Interactive accent text
+bg-accent Primary button background
+text-on-accent Primary button text
+text-brand Supporting blue where contrast permits
+border-border Decorative border
+border-control Interactive boundary
+font-heading Space Grotesk
+font-sans Inter
+section-spacing Responsive section spacing
+Example usage
+
+<div className="border border-border bg-card text-foreground">
+  <h2>Section heading</h2>
+
+  <p className="text-muted">
+    Supporting description
+  </p>
+</div>
+
+The component automatically follows the active color theme.
+
+There is no need to repeat hexadecimal color values throughout future components.
+
+No tailwind.config.ts file was introduced.
+
+6. Typography System
+   6.1 Font selection
+   Font Usage Available weight range
+   Space Grotesk Headings and section titles 300–700
+   Inter Body text, buttons and interface elements 100–900
+   Arial Fallback System-provided
+   Sans-serif Final fallback System-provided
+   6.2 Responsive typography scale
+   The typography system uses CSS clamp() to make text sizes respond gradually to viewport width.
+
+Element Minimum size Maximum size Weight
+H1 36px 60px 600
+H2 28px 44px 600
+H3 22px 28px 600
+H4 20px 20px 600
+H5 18px 18px 600
+H6 16px 16px 600
+Body 16px 18px 400
+Button 14px 14px 600
+Additional typography settings
+Property Value
+Heading line height 1.2
+Body line height 1.65
+Heading letter spacing -0.03em
+Heading wrapping Balanced
+Long text overflow Safe wrapping
+The final homepage hero typography can receive a separate display scale during its designated phase.
+
+6.3 Font loading strategy
+I used Next.js next/font/local with locally stored variable WOFF2 files.
+
+import localFont from "next/font/local";
+
+const inter = localFont({
+src: "./fonts/inter.woff2",
+variable: "--inter",
+weight: "100 900",
+display: "swap",
+});
+
+const heading = localFont({
+src: "./fonts/space-grotesk.woff2",
+variable: "--space-grotesk",
+weight: "300 700",
+display: "swap",
+});
+
+Font asset sizes
+Font File size
+Inter 48,368 bytes
+Space Grotesk 22,288 bytes
+Combined 70,656 bytes
+Using variable fonts keeps the number of font files small while supporting multiple weights.
+
+Both font licenses are included in the project.
+
+Browser testing confirmed that both font files loaded successfully.
+
+The application does not require an external font service during page visits.
+
+7. Theme Management
+   7.1 Architecture
+   The implementation reuses your existing next-themes dependency.
+
+Root Layout
+ThemeProvider
+Saved preference?
+Use saved theme
+Read system preference
+Apply theme attribute
+Semantic CSS variables
+Portfolio components
+ThemeToggle
+Save visitor choice
+Yes
+No
+7.2 ThemeProvider
+The reusable provider is located at:
+
+src/components/providers/theme-provider.tsx
+
+Its implementation uses:
+
+<NextThemes
+attribute="data-theme"
+storageKey="portfolio-theme"
+defaultTheme="system"
+enableSystem
+
+> {children}
+> </NextThemes>
+
+Theme priority
+Situation Result
+Saved dark preference Dark theme
+Saved light preference Light theme
+No saved preference and dark system Dark theme
+No saved preference and light system Light theme
+Theme script unavailable Dark CSS foundation
+Important interpretation of your requirements
+You requested dark mode as the default and system preference as a fallback when no saved preference exists.
+
+I implemented dark as the base CSS theme and used the browser's system preference for first-time visitors without a saved selection.
+
+Consequently, a first-time visitor whose system is configured for light mode will see light mode. Visitors who explicitly choose dark mode will retain that choice regardless of their system preference.
+
+This behavior was tested in Chromium.
+
+7.3 ThemeToggle
+The reusable toggle is located at:
+
+src/components/ui/theme-toggle.tsx
+
+It provides:
+
+A sun icon when offering light mode.
+A moon icon when offering dark mode.
+A visible action label.
+Native button semantics.
+Keyboard support.
+Persistent preference storage.
+A minimum 44px interaction target.
+Accessible labels
+Current theme Button label
+Dark Switch to light mode
+Light Switch to dark mode
+The icons are decorative and hidden from assistive technology because the button already contains meaningful visible text.
+
+7.4 Theme persistence
+The selected preference is stored using the browser's local storage.
+
+Storage key:
+
+portfolio-theme
+Stored values:
+
+dark
+light
+A manual choice overrides the operating system preference.
+
+Reloading the page preserves the selection, provided the browser permits local storage.
+
+7.5 Theme flashing prevention
+The provider uses the next-themes initialization script to apply the selected theme before React hydration.
+
+The root HTML element also includes suppressHydrationWarning to accommodate the theme attribute applied by the provider.
+
+During browser testing, sampled reload frames consistently showed the expected theme background. No opposite-theme frame was observed.
+
+This is a successful result for the tested Chromium environment, although it cannot guarantee identical behavior on every device.
+
+8. Reusable UI Foundation Components
+   Six reusable components have been created.
+
+Component Type Responsibility
+ThemeProvider Client Component Theme context and persistence
+ThemeToggle Client Component Visitor theme selection
+Button Reusable component Button styles and interactions
+Container Server-compatible Responsive content width
+SectionHeading Server-compatible Consistent section headings
+ImagePlaceholder Client Component Image loading and error fallback
+Only components requiring interactive browser behavior have been explicitly marked with "use client".
+
+8.1 Button
+Location: src/components/ui/button.tsx
+
+Supported variants
+Variant Appearance Intended use
+primary Filled cyan Main actions
+secondary Card surface with visible boundary Supporting actions
+outline Transparent with visible outline Theme switch and tertiary actions
+Supported features
+Native button properties.
+Optional icon.
+Disabled state.
+Keyboard interaction.
+Visible focus indicator.
+Theme-aware colors.
+Minimum touch target.
+Configurable button type.
+Example usage
+import { Button } from "@/components/ui/button";
+
+Primary
+<Button>
+View Projects
+</Button>
+
+Secondary
+<Button variant="secondary">
+View Resume
+</Button>
+
+Outline
+<Button variant="outline">
+Learn More
+</Button>
+
+Disabled
+<Button disabled>
+Unavailable
+</Button>
+
+Optional icon
+import { ArrowRight } from "lucide-react";
+
+<Button icon={<ArrowRight size={18} />}>
+Continue
+</Button>
+
+These are component usage examples. The corresponding portfolio actions have not been implemented in this phase.
+
+8.2 Container
+Location: src/components/shared/container.tsx
+
+The Container provides consistent horizontal alignment across future website sections.
+
+Property Value
+Maximum outer width 1264px
+Maximum content width 1200px
+Mobile horizontal padding 20px
+Small tablet horizontal padding 24px
+Desktop horizontal padding 32px
+Alignment Centered
+Example usage
+import { Container } from "@/components/shared/container";
+
+<Container>
+  <p>Section content</p>
+</Container>
+
+Future sections can reuse this component without independently calculating page widths and margins.
+
+8.3 SectionHeading
+Location: src/components/shared/section-heading.tsx
+
+Supported properties
+Property Type Requirement
+heading string Required
+eyebrow string Optional
+description string Optional
+Example usage
+import { SectionHeading } from "@/components/shared/section-heading";
+
+<SectionHeading
+  eyebrow="Portfolio"
+  heading="Selected Projects"
+  description="A selection of development work."
+/>
+
+The component provides consistent:
+
+Heading hierarchy.
+Accent label styling.
+Supporting text color.
+Description width.
+Vertical spacing.
+Responsive heading sizes.
+It uses an h2 element to fit future section-level heading hierarchy.
+
+Actual portfolio copy will continue to come from the JSON content architecture.
+
+8.4 ImagePlaceholder
+Location: src/components/shared/image-placeholder.tsx
+
+This component handles unavailable images without displaying fabricated screenshots.
+
+Supported aspect ratios
+Property value Aspect ratio Future usage
+wide 16:9 Project screenshots
+standard 4:3 Supporting project images
+portrait 4:5 Personal photographs
+square 1:1 Square thumbnails and logos
+Example — Empty project screenshot
+<ImagePlaceholder
+  ratio="wide"
+  label="Screenshot unavailable"
+/>
+
+Example — Profile image
+<ImagePlaceholder
+  ratio="portrait"
+  image={profile.image}
+  label="Profile image unavailable"
+/>
+
+Example — Future project image
+<ImagePlaceholder
+  ratio="wide"
+  image={project.image}
+  label="Project screenshot unavailable"
+/>
+
+Image behavior
+Situation Result
+Missing image object Neutral placeholder
+Empty image source Neutral placeholder
+Image fails to load Neutral fallback
+Valid local image Next.js image rendering
+Valid external image Direct image rendering
+Optional label missing Icon-only visual fallback
+The component reserves its aspect ratio to reduce layout movement when an image loads.
+
+No fake photographs, project screenshots or generated product images were introduced.
+
+Adding actual images later
+When you supply a real project screenshot, it can be stored under:
+
+public/images/
+The corresponding JSON image field can then contain:
+
 {
-"name": "Mirazul Islam",
-"title": "Aspiring Software Engineer",
-"tagline": "Building modern web applications and growing as a software engineer.",
-"email": "mirazul.dev@gmail.com",
-"location": {
-"country": "Bangladesh"
-},
 "image": {
-"src": "",
-"alt": ""
+"src": "/images/example.webp",
+"alt": "Description of the actual screenshot"
 }
 }
-Validation
 
-- Name must contain meaningful text.
-- Professional title is required.
-- Tagline is required.
-- Email must have a valid format.
-- Country is required.
-- Profile image is optional.
-- Image URLs may remain empty.
-- A supplied image requires alternative text.
-  6.2 about.json
-  The About content now contains five main fields.
-  Field Purpose
-  introduction Short professional introduction
-  paragraphs Development and employment journey
-  interests Technical interests
-  strengths Supported development capabilities
-  goals Professional development direction
-  Current introduction
-  I’m an aspiring software engineer from Bangladesh with professional experience in frontend development.
+This is an example of the future content format. All existing portfolio image fields remain empty.
 
-Development journey
-At WebAppick, I built React interfaces and integrated REST APIs. I’m expanding my backend skills through projects and programming exercises.
+9. Responsive Design Foundations
+   The application uses a mobile-first approach with Tailwind's existing responsive breakpoints.
 
-This content distinguishes your professional frontend background from your developing backend capabilities.
-6.3 skills.json
-The implemented skill architecture separates technologies according to the context in which you have used them.
-Category Usage Skills
-Frontend development Professional React, reusable components, responsive interfaces, REST API integration
-Application development Project JavaScript, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, Firebase Authentication
-Backend learning Learning NestJS, TypeORM
-Supported usage classifications
-"professional" | "project" | "learning" | "academic"
-A future skill category can use one of these four values.
+9.1 Responsive breakpoints
+Breakpoint Width Intended usage
+Default Below 640px Mobile
+sm 640px Large mobile and small tablet
+md 768px Tablet
+lg 1024px Laptop
+xl 1280px Desktop
+2xl 1536px Large desktop
+9.2 Responsive section spacing
+A new CSS utility has been added.
 
-For example, the professional frontend category follows this structure:
-{
-"name": "Frontend development",
-"usage": "professional",
-"skills": [
-"React",
-"Reusable components",
-"Responsive interfaces",
-"REST API integration"
-]
+@utility section-spacing {
+padding-block: clamp(3.5rem, 8vw, 7rem);
 }
-Content integrity decisions
 
-- No arbitrary proficiency percentages.
-- No unsupported expertise levels.
-- No claim of professional backend employment.
-- No automatic addition of Next.js to your professional experience simply because this portfolio uses it.
-  6.4 experience.json
-  The confirmed employment record now includes responsibilities and technologies.
-  [
-  {
-  "company": "WebAppick",
-  "position": "Software Developer (Front-End)",
-  "startDate": "2024-09",
-  "endDate": "2025-08",
-  "responsibilities": [
-  "Built responsive interfaces and reusable components with React.",
-  "Integrated REST APIs.",
-  "Improved the user interface and maintained frontend consistency."
-  ],
-  "technologies": ["React"]
-  }
-  ]
-  Validation
-- Company name is required.
-- Position is required.
-- Start date is required.
-- End date is optional.
-- Dates must use YYYY-MM.
-- An end date cannot come before its start date.
-- Technologies can remain empty for a record where the stack has not been confirmed.
-  6.5 education.json
-  Current content:
-  []
-  Education information remains empty because no confirmed academic record was available.
+This supports approximately:
 
-The schema is ready to accept future records with the following fields.
-Field Requirement
-institution Required
-degreeOrCourse Required
-program Optional
-startDate Optional
-endDate Optional
-status Optional
-result Optional
-Supported education statuses include:
+56px minimum vertical padding.
+Fluid intermediate spacing.
+112px maximum vertical padding.
+Future usage:
 
-- planned
-- ongoing
-- completed
-- paused
-  An empty education array successfully passes validation.
-  6.6 projects.json
-  Four project records have been added using the repository information reviewed during Phase 1.
-  Current project inventory
-  Project Category Origin Featured
-  Zap Shift Full-Stack / Backend Unconfirmed Yes
-  EventHive Full-Stack / Backend Academic Yes
-  CourseNest Full-Stack / Backend Unconfirmed Yes
-  Backend-NestJS Learning / Practice Practice No
-  Featured project order
+<section className="section-spacing">
+  <Container>
+    {/* Future section content */}
+  </Container>
+</section>
 
-1. Zap Shift
-2. EventHive
-3. CourseNest
-   The order follows the JSON array, making it easy to rearrange later.
-   Project data structure
-   Field Purpose
-   name Project name
-   slug Unique project URL identifier
-   category Technical category
-   origin Academic, personal, professional or other context
-   summary Short project description
-   description More detailed explanation
-   technologies Repository-supported technologies
-   githubUrl Primary repository
-   serverGithubUrl Optional separate server repository
-   liveUrl Optional live application
-   apiUrl Optional API server
-   image Image source and alternative text
-   featured Featured project selection
-   features Supported functionality
-   contributions Confirmed individual contributions
-   Example project record
-   {
-   "name": "Zap Shift",
-   "slug": "zap-shift",
-   "category": "full-stack-backend",
-   "origin": "unconfirmed",
-   "summary": "A parcel delivery management application.",
-   "description": "The application supports parcel booking and provides separate dashboards for users, riders and administrators.",
-   "technologies": [
-   "React",
-   "Node.js",
-   "Express.js",
-   "MongoDB"
-   ],
-   "githubUrl": "https://github.com/mirazul-dev/zap-shift",
-   "liveUrl": "https://zap-shift-53715.web.app/",
-   "image": {
-   "src": "",
-   "alt": ""
-   },
-   "featured": true,
-   "features": [
-   "Parcel booking",
-   "Role-based dashboards"
-   ],
-   "contributions": []
-   }
-   Project-specific decisions
-   Zap Shift
+9.3 Responsive browser verification
+The existing placeholder page and theme toggle were tested at four viewport widths.
 
-- Recorded as a full-stack application.
-- Project origin remains unconfirmed.
-- Individual contributions remain empty.
-  EventHive
-- Preserves its assignment attribution.
-- Uses apiUrl for the backend server.
-- Does not present the API server as a frontend demonstration.
-  CourseNest
-- Includes separate client and server repository URLs.
-- Preserves the verified live application URL.
-- Academic or personal classification remains unconfirmed.
-  Backend-NestJS
-- Classified as learning and practice.
-- Excluded from featured projects.
-- Provides a genuine non-featured project for filtering tests.
-  Project publication limitation
-  The current minimal architecture treats every record in projects.json as available to the data helpers.
+Viewport Device category Horizontal overflow Button target
+320px Small mobile None detected ✅ Passed
+375px Standard mobile None detected ✅ Passed
+768px Tablet None detected ✅ Passed
+1440px Desktop None detected ✅ Passed
+These checks apply to the current foundation. Future full-page layouts will require additional responsive testing when they are implemented.
 
-There is currently no separate draft publication flag. Only information suitable for public use should be stored in this file.
+10. Accessibility and Motion
+    10.1 Accessibility improvements
+    Requirement Implementation
+    Semantic controls Native HTML buttons
+    Accessible theme action Visible descriptive labels
+    Keyboard interaction Tab, Enter and Space
+    Visible focus 3px accent outline
+    Focus separation 4px outline offset
+    Minimum touch targets 44px
+    Disabled state Native disabled behavior
+    Decorative icons Hidden from assistive technology
+    Readable typography Responsive sizes and comfortable line height
+    Image fallback Neutral icon with optional label
+    Reduced motion Media-query-controlled transitions
+    Theme-aware contrast Separate dark and light token values
+    10.2 Keyboard focus
+    The design system includes a global visible focus style.
 
-No project cards or project detail pages have been implemented.
-6.7 journey.json
-Two milestones have been added.
-Milestone Date Technologies
-Started at WebAppick September 2024 React
-Backend development practice Unconfirmed NestJS, TypeScript
-The backend learning date remains empty.
+:focus-visible {
+outline: 3px solid var(--accent);
+outline-offset: 4px;
+}
 
-The application will not need to invent dates to display future learning milestones.
-6.8 social-links.json
-Your latest approved contact details remain authoritative.
-Platform URL
-GitHub github.com/mirazul-dev
-LinkedIn linkedin.com/in/mirazul-dev
-Upwork upwork.com/freelancers/miraz
-The schema supports an optional icon identifier for future UI components.
+This allows keyboard users to identify the currently focused control.
 
-Your approved Upwork URL ending in /miraz has been preserved. 7. TypeScript Type Architecture
-7.1 Type definitions
-All reusable content types are centralized inside:
+Chromium testing confirmed that the theme toggle receives keyboard focus with the expected outline.
 
-src/types/index.ts
+10.3 Measured contrast results
+I calculated contrast ratios using the actual CSS color values returned by Chromium.
 
-The following nine types are available.
-Type Represents
-Profile Professional profile
-About Biography and interests
-Skills Skill categories and skills
-Experience Employment records
-Education Academic records
-Projects Complete project collection
-Project One individual project
-Journey Learning milestones
-SocialLinks Professional profile links
-The eight content files have nine types because individual projects also need a reusable standalone type.
-7.2 Why use z.infer?
-The project uses Zod schemas to derive TypeScript types.
+The tested combinations included:
 
-For example:
-export type Project = z.infer<
-typeof schemas.projectSchema
+Primary text against all three surfaces.
+Secondary text against all three surfaces.
+Cyan accent text against all three surfaces.
+Filled button text against its accent background.
+Interactive outlines against surrounding surfaces.
+Measurement Dark theme Light theme
+Minimum tested text contrast 9.56:1 4.80:1
+Interactive outline contrast Above 3:1 Above 3:1
+Text contrast check ✅ Passed ✅ Passed
+The supporting blue token is reserved for suitable decorative or independently contrast-checked uses.
 
-> ;
-> This creates a TypeScript type directly from the project's validation schema.
-> Benefits
+These results cover the tested color combinations and do not constitute a complete website accessibility certification.
 
-- One authoritative definition for each data structure.
-- Fewer duplicated interfaces.
-- Better TypeScript autocomplete.
-- Reduced risk of conflicting validation and type definitions.
-- Easier future content maintenance.
-  How changes propagate
-  #chatgpt-mermaid-_r_2ue_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2ue_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ue_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ue_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_2ue_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2ue_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2ue_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2ue_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2ue_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2ue_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2ue_ p{margin:0;}#chatgpt-mermaid-_r_2ue_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2ue_ .label text,#chatgpt-mermaid-_r_2ue_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .node rect,#chatgpt-mermaid-_r_2ue_ .node circle,#chatgpt-mermaid-_r_2ue_ .node ellipse,#chatgpt-mermaid-_r_2ue_ .node polygon,#chatgpt-mermaid-_r_2ue_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .rough-node .label text,#chatgpt-mermaid-_r_2ue_ .node .label text,#chatgpt-mermaid-_r_2ue_ .image-shape .label,#chatgpt-mermaid-_r_2ue_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2ue_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .rough-node .label,#chatgpt-mermaid-_r_2ue_ .node .label,#chatgpt-mermaid-_r_2ue_ .image-shape .label,#chatgpt-mermaid-_r_2ue_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2ue_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2ue_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_2ue_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ue_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ue_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ue_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_2ue_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2ue_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_2ue_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2ue_ .icon-shape,#chatgpt-mermaid-_r_2ue_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_2ue_ .icon-shape p,#chatgpt-mermaid-_r_2ue_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_2ue_ .icon-shape .label rect,#chatgpt-mermaid-_r_2ue_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_2ue_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2ue_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2ue_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2ue_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2ue_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ue_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ue_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_2ue_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2ue_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2ue_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .node rect,#chatgpt-mermaid-_r_2ue_ .node circle,#chatgpt-mermaid-_r_2ue_ .node ellipse,#chatgpt-mermaid-_r_2ue_ .node polygon,#chatgpt-mermaid-_r_2ue_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2ue_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2ue_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2ue_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2ue_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_2ue_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Update project schemaZod validationInferred Project typeData helpersFuture React componentsContent checks
-  When a new project field becomes necessary, the schema can be updated and the corresponding inferred type will follow.
+10.4 Motion and transitions
+The current foundation uses lightweight CSS transitions.
 
-No any types or unnecessary type assertions were introduced. 8. Zod Validation System
-All validation rules are centralized in:
+Property Duration
+Background color 150ms
+Text color 150ms
+Border color 150ms
+The transitions are applied only when the visitor has no reduced-motion preference.
 
-src/lib/validations/index.ts
-8.1 Implemented schemas
-Schema Purpose
-profileSchema Validate profile information
-aboutSchema Validate biography content
-skillsSchema Validate skill classifications
-experienceSchema Validate employment records
-educationSchema Validate academic records
-projectSchema Validate an individual project
-projectsSchema Validate project collection and unique slugs
-journeySchema Validate learning milestones
-socialLinksSchema Validate social profile records
-8.2 Validation behavior
-Input Expected behavior
-Valid professional email Accepted
-Invalid professional email Rejected
-Valid HTTP or HTTPS URL Accepted
-Invalid project URL Rejected
-Empty optional live URL Accepted
-Empty image URL Accepted
-Missing optional image Accepted
-Supplied image without alt text Rejected
-Empty education array Accepted
-Empty project collection Accepted
-Missing optional contribution list Accepted
-Duplicate project slugs Rejected
-Invalid project category Rejected
-Invalid date format Rejected
-Invalid calendar month Rejected
-End date before start date Rejected
-Unknown object properties Rejected
-8.3 Project slug validation
-Accepted examples
-zap-shift
-eventhive
-coursenest
-backend-nestjs
-Rejected examples
-Zap Shift
-EventHive
-course_nest
-backend--nestjs
-This ensures consistent future URLs such as:
-/projects/zap-shift
-/projects/eventhive
-/projects/coursenest
-The routes themselves remain deferred.
-8.4 Helpful validation errors
-A reusable validateContent() function is responsible for reporting validation errors.
+@media (prefers-reduced-motion: no-preference) {
+body,
+button,
+a {
+transition:
+background-color 150ms,
+color 150ms,
+border-color 150ms;
+}
+}
 
-It includes the JSON filename, array index where applicable, field name and validation message.
+When reduced motion was enabled during testing, the browser reported 0s transition duration for the body and button.
 
-For example, an invalid project slug produces an error in this format:
-projects.json.0.slug: Use lowercase words separated by single hyphens
-The meaning is:
-Part Meaning
-projects.json File containing the problem
-0 First project record
-slug Invalid field
-Remaining message Explanation of what needs correction
-This makes it easier to locate content errors while maintaining the portfolio in VS Code.
+No complex animations or page transitions were implemented.
 
-Malformed JSON syntax is caught earlier by the JSON importer, before Zod validation runs. 9. Centralized Data Access Helpers
-All data helpers are available through:
+11. Actual Testing and Validation Report
+    11.1 Required project checks
+    All required checks were executed against the final project files after removing the temporary component test route.
 
-src/lib/data/index.ts
-
-The eight files are imported and validated once when the module loads. The helpers then return the validated data.
-9.1 Available helpers
-Function Return value
-getProfile() Professional profile
-getAbout() About content
-getSkills() Skill categories
-getExperience() Employment records
-getEducation() Education records
-getProjects() All project records
-getFeaturedProjects() Featured projects only
-getProjectBySlug(slug) Matching project or undefined
-getJourney() Complete journey content
-getLearningMilestones() Learning milestone array
-getSocialLinks() Professional social profiles
-Total reusable data helpers: 11
-9.2 Example — Accessing profile information
-Future components can retrieve the validated profile using:
-import { getProfile } from "@/lib/data";
-
-const profile = getProfile();
-The component can then access:
-profile.name;
-profile.title;
-profile.tagline;
-profile.email;
-profile.location.country;
-This approach is already used in the existing homepage and layout.
-9.3 Example — Getting all projects
-import { getProjects } from "@/lib/data";
-
-const projects = getProjects();
-Current result:
-4 project records
-9.4 Example — Getting featured projects
-import { getFeaturedProjects } from "@/lib/data";
-
-const featuredProjects = getFeaturedProjects();
-Current tested result:
-Project Included
-Zap Shift Yes
-EventHive Yes
-CourseNest Yes
-Backend-NestJS No
-9.5 Example — Finding a project by slug
-import { getProjectBySlug } from "@/lib/data";
-
-const project = getProjectBySlug("eventhive");
-This returns the EventHive project record.
-
-An unknown slug returns undefined.
-const project = getProjectBySlug("unknown-project");
-Future dynamic routes can use this result to determine whether a project exists.
-9.6 Example — Explicit TypeScript type usage
-import { getProjectBySlug } from "@/lib/data";
-import type { Project } from "@/types";
-
-const project: Project | undefined =
-getProjectBySlug("zap-shift");
-The return type encourages developers to handle a missing project before accessing its properties. 10. Testing and Validation Report
-10.1 New automated testing command
-I added one npm command.
-npm run test:content
-This command compiles the content tests using the existing TypeScript installation and executes them through Node.js.
-
-No additional testing framework was required.
-
-The test implementation uses Node's built-in assertion utilities.
-10.2 Required quality checks
-All requested commands were executed successfully.
 Command Actual result Status
-npm run typecheck Type generation and strict TypeScript completed ✅ Passed
+npm run typecheck Strict TypeScript completed successfully ✅ Passed
 npm run lint No reported lint errors ✅ Passed
 npm run format:check All matched files correctly formatted ✅ Passed
 npm run test:content Four projects and three featured records verified ✅ Passed
 npm run build Production compilation and static generation completed ✅ Passed
-10.3 Additional content tests
-Test Result
-Import all eight JSON files ✅ Passed
-Validate all eight documents using Zod ✅ Passed
-Access profile information ✅ Passed
-Access About information ✅ Passed
-Access skill categories ✅ Passed
-Access experience records ✅ Passed
-Access education records ✅ Passed
-Access social links ✅ Passed
-Retrieve learning milestones ✅ Passed
-Featured project filtering ✅ Passed
-Look up all four projects by slug ✅ Passed
-Unknown slug returns undefined ✅ Passed
-Invalid email produces a field-specific error ✅ Passed
-Invalid slug produces a field-specific error ✅ Passed
-Duplicate project slug rejected ✅ Passed
-Invalid URL rejected ✅ Passed
-Invalid feature array rejected ✅ Passed
-Invalid month rejected ✅ Passed
-Reversed employment dates rejected ✅ Passed
-Empty education array accepted ✅ Passed
-Empty project array accepted ✅ Passed
-Missing optional image accepted ✅ Passed
-Missing optional contribution array accepted ✅ Passed
-Empty optional live URL accepted ✅ Passed
-10.4 Actual content test output
-
-> portfolio@0.1.0 test:content
-> tsc -p tests/tsconfig.json && node .next/content-tests/tests/content.js
-
+Actual content test output
 Content checks passed 4 projects, 3 featured
-10.5 Actual Prettier result
+Actual Prettier output
 Checking formatting...
 All matched files use Prettier code style!
-10.6 Actual production build result
+Actual final production build output
 Next.js 16.5.3 (Turbopack)
 
 Creating an optimized production build ...
-Compiled successfully in 448ms
+Compiled successfully in 788ms
 
 Running TypeScript ...
-Finished TypeScript in 3.0s
+Finished TypeScript in 3.6s
 
 Collecting page data using 4 workers ...
 Generating static pages using 4 workers (3/3)
@@ -626,139 +765,202 @@ Route (app)
 └ ○ /\_not-found
 
 ○ (Static) prerendered as static content
-The reported compilation time comes from the final build in the existing development workspace and should not be treated as a performance benchmark.
-10.7 Phase 2 regression testing
-I started the production server and tested both existing page states.
-npm start -- --hostname 127.0.0.1 -p 3148
-Test Actual result Status
-Homepage request HTTP 200 ✅ Passed
-Homepage name Mirazul Islam ✅ Passed
-Homepage title Aspiring Software Engineer ✅ Passed
-Unknown route HTTP 404 ✅ Passed
-Custom 404 content Return home ✅ Passed
-The production server was stopped after verification.
+The build timing represents this particular development workspace and should not be interpreted as a website performance score.
 
-The original Phase 2 application continues to function after the introduction of validated data helpers. 11. How to Apply Phase 3 on Windows and VS Code
-Because Phase 2 is already initialized, you should apply this update inside the existing project.
-Step 1 — Download the Phase 3 patch
-Save the patch linked at the beginning of this report in your Windows Downloads folder.
+11.2 Browser-based functional tests
+The application was tested using headless Chromium and Playwright against a locally running production server.
 
-The filename should be:
-portfolio-phase3.patch
+Browser test Result
+Homepage returns HTTP 200 ✅ Passed
+Existing professional name displays ✅ Passed
+Dark system preference loads dark theme ✅ Passed
+Light system preference loads light theme ✅ Passed
+Switch from dark to light ✅ Passed
+Switch from light to dark ✅ Passed
+Saved light preference survives reload ✅ Passed
+Saved dark preference survives reload ✅ Passed
+Saved preference overrides the system ✅ Passed
+Clearing saved preference restores system behavior ✅ Passed
+Keyboard Tab focuses toggle ✅ Passed
+Enter activates toggle ✅ Passed
+Space activates toggle ✅ Passed
+Accessible button label updates ✅ Passed
+Visible focus outline ✅ Passed
+Reduced-motion preference ✅ Passed
+Inter font loads ✅ Passed
+Space Grotesk font loads ✅ Passed
+Custom 404 returns HTTP 404 ✅ Passed
+Return home link works ✅ Passed
+Uncaught browser page errors None detected
+11.3 Theme reload checks
+During browser testing, the observed background colors remained consistent across the sampled reload frames.
+
+Test Observed background Result
+Saved light theme rgb(248, 250, 252) ✅ Passed
+Saved dark theme rgb(8, 13, 23) ✅ Passed
+Light system fallback rgb(248, 250, 252) ✅ Passed
+No obvious opposite-theme flash was observed in these samples.
+
+11.4 Reusable component tests
+I created a temporary local testing route to render and inspect the component foundations without adding them to the existing homepage.
+
+Component behavior Result
+Disabled button state ✅ Passed
+Empty image fallback ✅ Passed
+Failed image fallback ✅ Passed
+Broken image removed after failure ✅ Passed
+Wide 16:9 aspect ratio ✅ Passed
+Square 1:1 aspect ratio ✅ Passed
+The temporary testing route was removed before the final build.
+
+The delivered project contains only the existing homepage and custom 404 route.
+
+12. How to Apply Phase 4 on Windows and VS Code
+    Step 1 — Download the patch
+    Save the file linked at the beginning of this report in your Downloads folder.
+
 Step 2 — Open your existing project
-Open VS Code and select your existing portfolio directory.
+Open your Phase 3 portfolio folder in VS Code.
 
 Open the integrated terminal using Ctrl + `.
 
-Choose Command Prompt for the commands below.
-Step 3 — Check your Git status
-git status
-If you have additional local changes, review and preserve them before applying the update.
-Step 4 — Check patch compatibility
-git apply --check "%USERPROFILE%\Downloads\portfolio-phase3.patch"
-If no error appears, the patch is compatible with your existing files.
+Select Command Prompt as the terminal profile for the following commands.
 
-This check is especially important if your GitHub repository has received README or configuration updates since the original Phase 2 delivery.
-Step 5 — Apply Phase 3
-git apply "%USERPROFILE%\Downloads\portfolio-phase3.patch"
-Step 6 — Verify the changed files
+Step 3 — Check your current Git status
 git status
-You should see the new validation module, data module, types file, content tests and updated JSON files.
-Step 7 — Check the application
-Run the following commands individually:
+Preserve any additional local changes before applying the update.
+
+Step 4 — Verify patch compatibility
+git apply --check "%USERPROFILE%\Downloads\portfolio-phase4.patch"
+If the command completes without an error, the patch is compatible with your current project files.
+
+If it reports a conflict, preserve your local files and resolve the difference before applying.
+
+Step 5 — Apply Phase 4
+git apply "%USERPROFILE%\Downloads\portfolio-phase4.patch"
+The patch includes both local font files and their licenses.
+
+Step 6 — Verify changed files
+git status
+You should see the updated styling, layout, placeholder page, new components, font assets and README.
+
+Step 7 — Run the checks
 npm run typecheck
 npm run lint
 npm run format:check
 npm run test:content
 npm run build
-If your Phase 2 dependencies are already installed, you should not need to reinstall them.
-Step 8 — Start development
+Your Phase 3 dependencies are sufficient for Phase 4. No new installation is required if those dependencies are already installed.
+
+Step 8 — Start the development server
 npm run dev
-Open http://localhost:3000.
+Open:
 
-You should still see the same minimal Phase 2 homepage.
+http://localhost:3000
 
-This is intentional because Phase 3 changes the application's internal content architecture. 12. README Documentation
-The existing README.md has been updated with a new section titled:
-Phase 3 — JSON Architecture, TypeScript Types & Zod Validation
-The documentation contains:
+The homepage should display:
 
-- Completed implementation summary.
-- Updated folder structure.
-- All eight JSON file descriptions.
-- TypeScript type organization.
-- Zod validation organization.
-- Available helper functions.
-- Example TypeScript usage.
-- Content editing guidance.
-- Validation requirements.
-- Commands executed.
-- Actual testing results.
-- Known limitations.
-- Recommended Git commit message.
-- Updated development roadmap.
-  The existing Windows installation instructions from Phase 2 have been preserved.
+Mirazul Islam.
+Aspiring Software Engineer.
+Space Grotesk heading typography.
+Inter body typography.
+A functional theme toggle.
+The appropriate dark or light background.
+Step 9 — Manually verify theme persistence
+Switch to light mode.
+Refresh the browser.
+Confirm that light mode remains active.
+Switch to dark mode.
+Refresh again.
+Confirm that dark mode remains active.
+Press Tab to focus the toggle.
+Press Enter or Space to change the theme. 13. Issues Encountered and Resolutions
+Issue Resolution Status
+GitHub certificate verification failed Used the existing local Phase 3 baseline Remote access remains unavailable
+TypeScript identified a potentially undefined image object Added an explicit image guard ✅ Resolved
+Installed Chromium launcher lacked its browser executable Used an isolated Chromium test runtime outside the application ✅ Resolved
+Browser contrast test initially encountered shorthand CSS colors Corrected the temporary measurement script ✅ Resolved
+Need to test components without building portfolio pages Used a temporary route and removed it before delivery ✅ Resolved
+Font loading dependency on external services Included local variable fonts and licenses ✅ Resolved
+No additional browser testing packages were added to the portfolio project's dependencies.
 
-13. Remaining Issues and Limitations
-    13.1 Information awaiting confirmation
-    Information Current handling
-    Education records Empty array
-    Profile photograph Empty image fields
-    Project screenshots Empty image fields
-    Individual project contributions Empty arrays
-    Zap Shift project origin Unconfirmed
-    CourseNest project origin Unconfirmed
-    Backend learning start date Empty
-    Additional professional technologies Awaiting evidence
-    Additional project records Deferred until detailed review
-    Resume PDF Pending
-    13.2 Technical limitations
-    Item Current position
-    GitHub synchronization Git certificate verification prevented remote access
-    Link availability Zod checks URL format, not website availability
-    Image file existence Deferred until real assets are supplied
-    Project draft visibility No separate publication flag yet
-    Windows execution Instructions prepared, tests executed in the development workspace
-    npm proxy warning Existing workspace warning, no effect on completed checks
-    Production deployment Deferred
-    There are no unresolved TypeScript, ESLint, Prettier, content-test or production build failures in the implemented Phase 3 project.
-14. Scope Compliance
+Remaining limitations
+Direct Windows execution has not been verified on your personal computer.
+Browser testing was performed in Chromium. Firefox, Safari and physical mobile devices remain untested.
+Font files currently use Latin character coverage, which suits the existing English portfolio content.
+Actual photographs and screenshots remain unavailable.
+Image fallback behavior was tested, but real project images have not yet been supplied.
+Theme persistence requires browser storage access.
+The tested accessibility and contrast results cover the current foundations.
+No deployment or GitHub push has occurred.
+There are no unresolved TypeScript, ESLint, Prettier, content validation or production build errors.
+
+14. README Documentation
+    The existing README.md now includes:
+
+Phase 4 — Design System & Theme Management
+The documentation covers:
+
+Design direction.
+Dark and light semantic tokens.
+Typography and font loading.
+Responsive spacing conventions.
+Component responsibilities.
+Theme provider configuration.
+Theme persistence behavior.
+System preference fallback.
+Keyboard accessibility.
+Reduced-motion behavior.
+Image placeholder usage.
+Dependency decisions.
+Actual testing results.
+Known limitations.
+Updated development roadmap.
+The previous development instructions and Phase 3 content documentation have been preserved.
+
+15. Scope Compliance
     Feature Status
-    JSON content architecture ✅ Implemented
-    TypeScript types ✅ Implemented
-    Zod schemas ✅ Implemented
-    Data helpers ✅ Implemented
-    Content validation tests ✅ Implemented
-    README update ✅ Completed
-    Existing homepage design Preserved
+    Design tokens ✅ Implemented
+    Dark theme ✅ Implemented
+    Light theme ✅ Implemented
+    Theme preference persistence ✅ Implemented
+    Typography system ✅ Implemented
+    Reusable UI foundations ✅ Implemented
+    Image placeholders ✅ Implemented
+    Responsive foundations ✅ Implemented
+    Accessibility foundations ✅ Implemented
+    Existing homepage Preserved with theme control
     Existing 404 page Preserved
-    New homepage design Deferred
+    Existing JSON architecture Preserved
+    Complete homepage Deferred
     Header and navigation Deferred
     Footer Deferred
-    About and Skills UI Deferred
-    Project cards Deferred
-    Dynamic project pages Deferred
-    Animations Deferred
-    Theme toggle Deferred
-    Contact form Deferred
-    Email provider Deferred
+    Hero section Deferred
+    About and Skills sections Deferred
+    Project cards and detail pages Deferred
+    Blog and Resume Deferred
+    Contact form and email provider Deferred
     SEO implementation Deferred
-    Vercel deployment Deferred
+    Deployment Deferred
     Final ZIP Deferred
-15. Recommended Git Commit
-    After applying the patch and verifying the checks locally, use:
-    git add .
-    git commit -m "feat: add typed JSON content architecture and Zod validation"
-    Recommended commit message
-    feat: add typed JSON content architecture and Zod validation
-    No commit or remote push has been performed on your behalf.
-16. Updated Development Roadmap
+16. Recommended Git Commit
+    After applying the patch and verifying the changes locally, use:
+
+git add .
+
+git commit -m "feat: establish portfolio design system and theme management"
+
+Suggested commit message
+feat: establish portfolio design system and theme management
+No commit or remote push has been performed on your behalf.
+
+17. Updated Development Roadmap
     Phase Description Status
     01 Portfolio analysis and architecture ✅ Completed
     02 Project initialization and tooling ✅ Completed
     03 JSON architecture, TypeScript types and Zod validation ✅ Completed
-    04 Design system and theme management ⏳ Awaiting approval
-    05 Global layout and navigation Pending
+    04 Design system and theme management ✅ Completed
+    05 Global layout and navigation ⏳ Awaiting approval
     06 Homepage implementation Pending
     07 About, Skills, Experience and Journey Pending
     08 Projects and dynamic detail pages Pending
@@ -766,27 +968,25 @@ The documentation contains:
     10 Contact form and backend Pending
     11 SEO, accessibility and optimization Pending
     12 Final validation, preview, documentation and ZIP Pending
-    Phase 3 — Final Verdict
+    Phase 4 — Final Verdict
     Evaluation Result
-    Existing architecture preserved ✅
-    Eight JSON documents validated ✅
-    Nine reusable TypeScript types ✅
-    Eleven data helpers ✅
-    Four supported project records ✅
-    Three featured projects ✅
-    Professional and learning experience separated ✅
-    Empty optional content supported ✅
-    Automated validation tests ✅
+    Approved dark palette preserved ✅
+    Complementary light palette ✅
+    Ten semantic color tokens ✅
+    Two locally hosted variable fonts ✅
+    Six reusable components ✅
+    Persistent theme management ✅
+    Keyboard accessibility ✅
+    Reduced-motion support ✅
+    Measured text contrast ✅
+    Responsive foundation tests ✅
+    Phase 3 content regression tests ✅
     Production build ✅
-    Phase 2 regression checks ✅
     README documentation ✅
     Incremental patch verification ✅
-    Additional dependencies introduced None
-    Phase 3 is complete.
+    New application dependencies None
+    Phase 4 is complete.
 
-The portfolio now has a reliable content foundation that future React components can consume through simple, typed data helpers.
+The project is ready for Phase 5, where the existing design system can support the global header, desktop navigation, mobile navigation, footer and shared layout.
 
-Phase 4 will focus on the design system, typography, dark and light color themes, reusable UI foundations and image placeholders.
-
-I will stop here and wait for your approval before starting Phase 4.
-portfolio-phase3.patch
+I will stop here and wait for your approval before beginning Phase 5.
